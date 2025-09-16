@@ -1,0 +1,629 @@
+{
+  "info": {
+    "name": "Crypto Trading Bot API",
+    "description": "Complete API collection for the Django crypto trading bot backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "version": "1.0.0"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{access_token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000/api",
+      "type": "string"
+    },
+    {
+      "key": "access_token",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "refresh_token",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Register User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"user@example.com\",\n  \"username\": \"username\",\n  \"password\": \"password123\",\n  \"first_name\": \"John\",\n  \"last_name\": \"Doe\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/register/",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "register", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login User",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const response = pm.response.json();",
+                  "    if (response.success && response.data.tokens) {",
+                  "        pm.collectionVariables.set('access_token', response.data.tokens.access);",
+                  "        pm.collectionVariables.set('refresh_token', response.data.tokens.refresh);",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"user@example.com\",\n  \"password\": \"password123\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/login/",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "login", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Refresh Token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refresh\": \"{{refresh_token}}\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/token/refresh/",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "token", "refresh", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get User Profile",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/profile/",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "profile", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Profile",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"first_name\": \"John\",\n  \"last_name\": \"Doe\",\n  \"profile\": {\n    \"phone\": \"+1234567890\",\n    \"date_of_birth\": \"1990-01-01\",\n    \"address\": \"123 Main St\",\n    \"city\": \"New York\",\n    \"country\": \"USA\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/profile/detail/",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "profile", "detail", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Change Password",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"old_password\": \"password123\",\n  \"new_password\": \"newpassword123\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/change-password/",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "change-password", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get User Stats",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/stats/",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "stats", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Payment Methods",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/payment-methods/",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "payment-methods", ""]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Cryptocurrency",
+      "item": [
+        {
+          "name": "List Cryptocurrencies",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/crypto/cryptocurrencies/",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "cryptocurrencies", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Cryptocurrency Detail",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/crypto/cryptocurrencies/BTC/",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "cryptocurrencies", "BTC", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Crypto Price",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"symbol\": \"BTC\",\n  \"exchange\": \"binance\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/crypto/price/",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "price", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Market Data",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"symbols\": [\"BTC\", \"ETH\", \"ADA\"],\n  \"vs_currency\": \"USD\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/crypto/market/",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "market", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Crypto Analysis",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"symbol\": \"BTC\",\n  \"analysis_type\": \"technical\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/crypto/analysis/",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "analysis", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Historical Data",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"symbol\": \"BTC\",\n  \"days\": 30,\n  \"interval\": \"daily\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/crypto/historical/",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "historical", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Crypto News",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/crypto/news/",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "news", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Top Cryptocurrencies",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/crypto/top/?limit=10&vs_currency=USD",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "top", ""],
+              "query": [
+                {
+                  "key": "limit",
+                  "value": "10"
+                },
+                {
+                  "key": "vs_currency",
+                  "value": "USD"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Exchange Rates",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/crypto/exchange-rates/",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "exchange-rates", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Price Alerts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/crypto/alerts/",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "alerts", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Price Alert",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"cryptocurrency\": \"BTC\",\n  \"target_price\": 55000.00,\n  \"condition\": \"above\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/crypto/alerts/",
+              "host": ["{{base_url}}"],
+              "path": ["crypto", "alerts", ""]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Trading",
+      "item": [
+        {
+          "name": "List Trades",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/trading/trades/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "trades", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Trade",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"cryptocurrency\": \"BTC\",\n  \"trade_type\": \"buy\",\n  \"amount\": 0.5,\n  \"price\": 50000.00,\n  \"notes\": \"Long term investment\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/trading/trades/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "trades", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Trade Detail",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/trading/trades/1/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "trades", "1", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Execute Trade",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"cryptocurrency\": \"BTC\",\n  \"trade_type\": \"buy\",\n  \"amount\": 0.5,\n  \"price\": 50000.00,\n  \"exchange\": \"binance\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/trading/execute-trade/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "execute-trade", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Portfolio",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/trading/portfolio/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "portfolio", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Portfolio Summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/trading/portfolio/summary/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "portfolio", "summary", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Watchlist",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/trading/watchlist/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "watchlist", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Add to Watchlist",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"cryptocurrency\": \"ETH\",\n  \"target_price\": 3500.00,\n  \"notes\": \"Potential buy opportunity\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/trading/watchlist/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "watchlist", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Trading Sessions",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/trading/sessions/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "sessions", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Trading Strategies",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/trading/strategies/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "strategies", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Transactions",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/trading/transactions/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "transactions", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Deposit Funds",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"amount\": 5000.00,\n  \"currency\": \"USD\",\n  \"payment_method_id\": 1\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/trading/deposit/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "deposit", ""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Withdraw Funds",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"amount\": 2000.00,\n  \"currency\": \"USD\",\n  \"payment_method_id\": 1\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/trading/withdraw/",
+              "host": ["{{base_url}}"],
+              "path": ["trading", "withdraw", ""]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

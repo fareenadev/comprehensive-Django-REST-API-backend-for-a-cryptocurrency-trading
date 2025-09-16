@@ -1,0 +1,1580 @@
+INFO 2025-09-14 14:25:17,479 autoreload 21326 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 14:27:51,435 autoreload 21326 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/settings.py changed, reloading.
+INFO 2025-09-14 14:27:56,548 autoreload 29220 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 14:28:02,356 autoreload 29220 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/settings.py changed, reloading.
+INFO 2025-09-14 14:28:04,441 autoreload 29725 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 14:31:09,822 autoreload 40087 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 16:58:39,733 autoreload 2464 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 17:06:01,813 basehttp 2464 123145382891520 "HEAD /api/crypto/cryptocurrencies/ HTTP/1.1" 301 0
+INFO 2025-09-14 17:06:05,660 basehttp 2464 123145382891520 "HEAD /api/crypto/cryptocurrencies HTTP/1.1" 301 0
+INFO 2025-09-14 17:06:09,622 basehttp 2464 123145382891520 "HEAD /admin/ HTTP/1.1" 301 0
+INFO 2025-09-14 18:41:00,054 basehttp 2464 123145382891520 "HEAD /api/crypto/cryptocurrencies/ HTTP/1.1" 301 0
+INFO 2025-09-14 18:41:09,522 autoreload 2464 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/settings.py changed, reloading.
+INFO 2025-09-14 18:41:11,011 autoreload 17630 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 18:41:17,781 autoreload 18416 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-14 18:41:23,972 log 17630 123145461125120 Unauthorized: /api/crypto/cryptocurrencies/
+WARNING 2025-09-14 18:41:23,973 basehttp 17630 123145461125120 "HEAD /api/crypto/cryptocurrencies/ HTTP/1.1" 401 0
+WARNING 2025-09-14 18:41:27,841 log 17630 123145461125120 Method Not Allowed: /api/auth/login/
+WARNING 2025-09-14 18:41:27,841 basehttp 17630 123145461125120 "HEAD /api/auth/login/ HTTP/1.1" 405 0
+INFO 2025-09-14 18:41:33,225 basehttp 17630 123145461125120 "POST /api/auth/login/ HTTP/1.1" 200 804
+WARNING 2025-09-14 18:42:44,855 log 17630 123145461125120 Unauthorized: /api/crypto/cryptocurrencies/
+WARNING 2025-09-14 18:42:44,856 basehttp 17630 123145461125120 "GET /api/crypto/cryptocurrencies/ HTTP/1.1" 401 58
+INFO 2025-09-14 18:42:46,612 basehttp 17630 123145477914624 "POST /api/auth/login/ HTTP/1.1" 200 804
+INFO 2025-09-14 18:42:48,213 basehttp 17630 123145461125120 "GET /api/auth/profile/ HTTP/1.1" 200 257
+INFO 2025-09-14 18:42:49,941 basehttp 17630 123145477914624 "GET /api/trading/portfolio/ HTTP/1.1" 200 52
+INFO 2025-09-14 18:42:52,055 basehttp 17630 123145461125120 "GET /api/trading/portfolio/summary/ HTTP/1.1" 200 160
+INFO 2025-09-14 18:42:53,718 basehttp 17630 123145477914624 "GET /api/crypto/cryptocurrencies/ HTTP/1.1" 200 730
+ERROR 2025-09-14 18:42:55,459 services 17630 123145461125120 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-14 18:42:55,460 basehttp 17630 123145461125120 "GET /api/crypto/top/ HTTP/1.1" 200 26
+INFO 2025-09-14 18:43:08,975 autoreload 17630 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/settings.py changed, reloading.
+INFO 2025-09-14 18:43:11,124 autoreload 25496 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 20:15:16,062 basehttp 25496 123145537527808 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-14 20:15:28,077 basehttp 25496 123145537527808 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-14 20:15:54,542 autoreload 25496 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/settings.py changed, reloading.
+INFO 2025-09-14 20:15:58,136 autoreload 15133 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 20:16:56,713 basehttp 15133 123145400004608 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-14 20:16:58,714 basehttp 15133 123145400004608 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-14 20:17:09,409 basehttp 15133 123145400004608 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-14 20:18:29,512 basehttp 15133 123145400004608 "POST /api/auth/login/ HTTP/1.1" 200 804
+INFO 2025-09-14 20:18:55,437 basehttp 15133 123145400004608 "POST /api/auth/login/ HTTP/1.1" 200 804
+INFO 2025-09-14 20:18:57,552 basehttp 15133 123145416794112 "GET /api/auth/profile/ HTTP/1.1" 200 257
+INFO 2025-09-14 20:19:07,588 basehttp 15133 123145400004608 "GET /api/auth/profile/ HTTP/1.1" 200 257
+INFO 2025-09-14 20:19:21,725 basehttp 15133 123145400004608 "GET /api/trading/portfolio/ HTTP/1.1" 200 52
+WARNING 2025-09-14 20:19:25,387 log 15133 123145400004608 Unauthorized: /api/crypto/cryptocurrencies/
+WARNING 2025-09-14 20:19:25,388 basehttp 15133 123145400004608 "GET /api/crypto/cryptocurrencies/ HTTP/1.1" 401 58
+INFO 2025-09-14 20:19:32,716 basehttp 15133 123145400004608 "GET /api/crypto/cryptocurrencies/ HTTP/1.1" 200 730
+INFO 2025-09-14 20:20:15,885 basehttp 15133 123145400004608 "POST /api/auth/login/ HTTP/1.1" 200 804
+INFO 2025-09-14 20:20:17,421 basehttp 15133 123145416794112 "GET /api/auth/profile/ HTTP/1.1" 200 257
+INFO 2025-09-14 20:20:19,252 basehttp 15133 123145400004608 "POST /api/auth/login/ HTTP/1.1" 200 804
+INFO 2025-09-14 20:20:20,950 basehttp 15133 123145416794112 "GET /api/trading/portfolio/ HTTP/1.1" 200 52
+INFO 2025-09-14 20:20:23,029 basehttp 15133 123145433583616 "GET /api/trading/portfolio/summary/ HTTP/1.1" 200 160
+INFO 2025-09-14 20:20:24,734 basehttp 15133 123145416794112 "GET /api/crypto/cryptocurrencies/ HTTP/1.1" 200 730
+ERROR 2025-09-14 20:20:26,607 services 15133 123145433583616 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-14 20:20:26,608 basehttp 15133 123145433583616 "GET /api/crypto/top/ HTTP/1.1" 200 26
+INFO 2025-09-14 20:25:28,669 basehttp 15133 123145400004608 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-14 20:27:28,729 basehttp 15133 123145400004608 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2025-09-14 20:27:30,144 basehttp 15133 123145400004608 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-14 20:27:30,248 basehttp 15133 123145400004608 "OPTIONS /api/api/chat_sessions HTTP/1.1" 200 0
+WARNING 2025-09-14 20:27:30,256 log 15133 123145400004608 Not Found: /api/api/chat_sessions
+WARNING 2025-09-14 20:27:30,258 basehttp 15133 123145400004608 "GET /api/api/chat_sessions HTTP/1.1" 404 179
+INFO 2025-09-14 20:27:44,606 autoreload 15133 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-14 20:27:47,303 autoreload 52799 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 20:28:00,017 autoreload 52799 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-14 20:28:01,858 autoreload 53572 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 20:28:11,170 autoreload 53572 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-14 20:28:14,411 autoreload 54108 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-14 20:28:29,754 log 54108 123145371840512 Not Found: /api/api/chat_sessions
+WARNING 2025-09-14 20:28:29,756 basehttp 54108 123145371840512 "GET /api/api/chat_sessions HTTP/1.1" 404 179
+INFO 2025-09-14 20:28:32,916 autoreload 55219 140704326356864 Watching for file changes with StatReloader
+ERROR 2025-09-14 20:28:42,384 services 54108 123145388630016 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-14 20:28:42,385 basehttp 54108 123145388630016 "GET /api/crypto/top/ HTTP/1.1" 200 26
+INFO 2025-09-14 20:29:25,251 basehttp 54108 123145388630016 "POST /api/auth/login/ HTTP/1.1" 200 804
+ERROR 2025-09-14 20:29:27,046 services 54108 123145423282176 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-14 20:29:27,047 basehttp 54108 123145423282176 "GET /api/crypto/top/ HTTP/1.1" 200 26
+INFO 2025-09-14 20:29:28,685 basehttp 54108 123145440071680 "GET /api/crypto/cryptocurrencies/ HTTP/1.1" 200 730
+INFO 2025-09-14 20:29:30,456 basehttp 54108 123145423282176 "GET /api/crypto/news/ HTTP/1.1" 200 2
+INFO 2025-09-14 20:29:32,290 basehttp 54108 123145388630016 "POST /api/auth/login/ HTTP/1.1" 200 804
+INFO 2025-09-14 20:29:49,009 autoreload 54108 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-14 20:29:50,431 autoreload 60306 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 20:30:56,260 basehttp 60306 123145490518016 "OPTIONS /api/trading/portfolio/ HTTP/1.1" 200 0
+INFO 2025-09-14 20:30:57,926 basehttp 60306 123145490518016 "GET /api/trading/portfolio/ HTTP/1.1" 200 52
+INFO 2025-09-14 20:30:57,933 basehttp 60306 123145490518016 "OPTIONS /api/trading/portfolio/summary/ HTTP/1.1" 200 0
+INFO 2025-09-14 20:30:59,867 basehttp 60306 123145490518016 "GET /api/trading/portfolio/summary/ HTTP/1.1" 200 160
+WARNING 2025-09-14 20:30:59,873 log 60306 123145490518016 Unauthorized: /api/crypto/top/
+WARNING 2025-09-14 20:30:59,874 basehttp 60306 123145490518016 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 401 58
+WARNING 2025-09-14 20:31:18,604 log 60306 123145490518016 Not Found: /api/api/chat_sessions
+WARNING 2025-09-14 20:31:18,605 basehttp 60306 123145490518016 "GET /api/api/chat_sessions HTTP/1.1" 404 179
+INFO 2025-09-14 20:31:35,764 basehttp 60306 123145490518016 "GET /api/trading/portfolio/ HTTP/1.1" 200 52
+INFO 2025-09-14 20:31:37,871 basehttp 60306 123145490518016 "GET /api/trading/portfolio/summary/ HTTP/1.1" 200 160
+WARNING 2025-09-14 20:31:37,888 log 60306 123145490518016 Unauthorized: /api/crypto/top/
+WARNING 2025-09-14 20:31:37,889 basehttp 60306 123145490518016 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 401 58
+INFO 2025-09-14 20:33:41,098 basehttp 60306 123145490518016 "OPTIONS /api/chat_sessions HTTP/1.1" 200 0
+WARNING 2025-09-14 20:33:41,145 log 60306 123145490518016 Not Found: /api/chat_sessions
+WARNING 2025-09-14 20:33:41,147 basehttp 60306 123145490518016 "GET /api/chat_sessions HTTP/1.1" 404 179
+INFO 2025-09-14 20:33:42,799 basehttp 60306 123145507307520 "GET /api/auth/profile/ HTTP/1.1" 200 242
+WARNING 2025-09-14 20:34:01,218 log 60306 123145507307520 Not Found: /api/chat_sessions
+WARNING 2025-09-14 20:34:01,221 basehttp 60306 123145507307520 "GET /api/chat_sessions HTTP/1.1" 404 179
+INFO 2025-09-14 20:34:02,698 basehttp 60306 123145490518016 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-14 20:38:08,720 basehttp 60306 123145524097024 "POST /api/auth/login/ HTTP/1.1" 200 804
+INFO 2025-09-14 20:40:12,743 basehttp 60306 123145490518016 "GET /api/auth/profile/ HTTP/1.1" 200 242
+WARNING 2025-09-14 20:40:15,550 log 60306 123145490518016 Not Found: /api/chat_sessions
+WARNING 2025-09-14 20:40:15,550 basehttp 60306 123145490518016 "GET /api/chat_sessions HTTP/1.1" 404 179
+INFO 2025-09-14 20:41:38,806 basehttp 60306 123145507307520 "POST /api/auth/login/ HTTP/1.1" 200 804
+ERROR 2025-09-14 20:41:40,565 services 60306 123145524097024 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-14 20:41:40,570 basehttp 60306 123145524097024 "GET /api/crypto/top/ HTTP/1.1" 200 26
+INFO 2025-09-14 20:44:24,238 basehttp 60306 123145490518016 "GET /api/auth/profile/ HTTP/1.1" 200 242
+WARNING 2025-09-14 20:44:25,465 log 60306 123145490518016 Not Found: /api/chat_sessions
+WARNING 2025-09-14 20:44:25,466 basehttp 60306 123145490518016 "GET /api/chat_sessions HTTP/1.1" 404 179
+INFO 2025-09-14 20:44:59,467 basehttp 60306 123145490518016 "GET /api/trading/portfolio/ HTTP/1.1" 200 52
+INFO 2025-09-14 20:45:01,348 basehttp 60306 123145490518016 "GET /api/trading/portfolio/summary/ HTTP/1.1" 200 160
+INFO 2025-09-14 20:45:01,354 basehttp 60306 123145490518016 "OPTIONS /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 0
+ERROR 2025-09-14 20:45:02,966 services 60306 123145490518016 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-14 20:45:02,968 basehttp 60306 123145490518016 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 26
+WARNING 2025-09-14 20:45:11,258 log 60306 123145490518016 Not Found: /api/chat_sessions
+WARNING 2025-09-14 20:45:11,258 basehttp 60306 123145490518016 "GET /api/chat_sessions HTTP/1.1" 404 179
+INFO 2025-09-14 20:48:49,396 autoreload 60306 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/settings.py changed, reloading.
+INFO 2025-09-14 20:48:50,689 autoreload 19441 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 20:49:12,467 autoreload 19441 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/urls.py changed, reloading.
+INFO 2025-09-14 20:49:13,509 autoreload 20561 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 20:50:03,970 basehttp 20561 123145395871744 "GET /api/chat_sessions/ HTTP/1.1" 200 26
+INFO 2025-09-14 20:50:14,208 basehttp 20561 123145395871744 "POST /api/chat_sessions/create/ HTTP/1.1" 201 215
+INFO 2025-09-14 20:50:23,541 basehttp 20561 123145395871744 "POST /api/send_message/ HTTP/1.1" 200 632
+ERROR 2025-09-14 20:50:32,427 log 20561 123145395871744 Internal Server Error: /api/chat_sessions/1/
+Traceback (most recent call last):
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/rest_framework/response.py", line 70, in rendered_content
+    ret = renderer.render(self.data, accepted_media_type, context)
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/rest_framework/renderers.py", line 99, in render
+    ret = json.dumps(
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/rest_framework/utils/json.py", line 25, in dumps
+    return json.dumps(*args, **kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/json/__init__.py", line 234, in dumps
+    return cls(
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/json/encoder.py", line 199, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/json/encoder.py", line 257, in iterencode
+    return _iterencode(o, 0)
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/rest_framework/utils/encoders.py", line 67, in default
+    return super().default(obj)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type ChatMessage is not JSON serializable
+ERROR 2025-09-14 20:50:32,440 basehttp 20561 123145395871744 "GET /api/chat_sessions/1/ HTTP/1.1" 500 145
+ERROR 2025-09-14 20:50:40,799 log 20561 123145395871744 Internal Server Error: /api/chat_sessions/1/
+Traceback (most recent call last):
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/rest_framework/response.py", line 70, in rendered_content
+    ret = renderer.render(self.data, accepted_media_type, context)
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/rest_framework/renderers.py", line 99, in render
+    ret = json.dumps(
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/rest_framework/utils/json.py", line 25, in dumps
+    return json.dumps(*args, **kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/json/__init__.py", line 234, in dumps
+    return cls(
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/json/encoder.py", line 199, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/json/encoder.py", line 257, in iterencode
+    return _iterencode(o, 0)
+  File "/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/rest_framework/utils/encoders.py", line 67, in default
+    return super().default(obj)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type ChatMessage is not JSON serializable
+ERROR 2025-09-14 20:50:40,803 basehttp 20561 123145395871744 "GET /api/chat_sessions/1/ HTTP/1.1" 500 145
+INFO 2025-09-14 20:52:00,249 autoreload 20561 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/chat/serializers.py changed, reloading.
+INFO 2025-09-14 20:52:01,589 autoreload 32210 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 20:52:15,510 autoreload 32210 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/chat/serializers.py changed, reloading.
+INFO 2025-09-14 20:52:16,815 autoreload 32893 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-14 20:52:36,066 basehttp 32893 123145438547968 "GET /api/chat_sessions/1/ HTTP/1.1" 200 1145
+INFO 2025-09-14 20:52:44,045 basehttp 32893 123145438547968 "GET /api/chat_sessions/ HTTP/1.1" 200 571
+INFO 2025-09-14 20:53:53,989 basehttp 32893 123145438547968 "POST /api/auth/login/ HTTP/1.1" 200 804
+INFO 2025-09-14 20:53:55,840 basehttp 32893 123145438547968 "GET /api/chat_sessions/ HTTP/1.1" 200 571
+INFO 2025-09-14 20:53:58,073 basehttp 32893 123145438547968 "POST /api/chat_sessions/create/ HTTP/1.1" 201 214
+INFO 2025-09-14 20:54:00,203 basehttp 32893 123145438547968 "GET /api/chat_sessions/2/ HTTP/1.1" 200 214
+INFO 2025-09-14 20:54:02,282 basehttp 32893 123145438547968 "POST /api/send_message/ HTTP/1.1" 200 778
+INFO 2025-09-14 20:54:04,512 basehttp 32893 123145438547968 "GET /api/chat_sessions/2/ HTTP/1.1" 200 1424
+INFO 2025-09-14 20:54:06,213 basehttp 32893 123145438547968 "GET /api/templates/ HTTP/1.1" 200 52
+INFO 2025-09-14 20:54:08,027 basehttp 32893 123145438547968 "DELETE /api/chat_sessions/2/delete/ HTTP/1.1" 200 62
+INFO 2025-09-14 20:54:10,012 basehttp 32893 123145438547968 "GET /api/chat_sessions/ HTTP/1.1" 200 571
+INFO 2025-09-14 20:59:48,002 basehttp 32893 123145438547968 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-14 20:59:50,013 basehttp 32893 123145438547968 "GET /api/chat_sessions HTTP/1.1" 301 0
+INFO 2025-09-14 20:59:50,144 basehttp 32893 123145438547968 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+WARNING 2025-09-14 20:59:50,151 log 32893 123145438547968 Unauthorized: /api/chat_sessions/
+WARNING 2025-09-14 20:59:50,152 basehttp 32893 123145438547968 "GET /api/chat_sessions/ HTTP/1.1" 401 183
+INFO 2025-09-15 07:11:42,370 basehttp 32893 123145438547968 "POST /api/auth/login/ HTTP/1.1" 200 789
+WARNING 2025-09-15 07:11:44,089 log 32893 123145438547968 Unauthorized: /api/chat_sessions/
+WARNING 2025-09-15 07:11:44,090 basehttp 32893 123145438547968 "GET /api/chat_sessions/ HTTP/1.1" 401 183
+INFO 2025-09-15 07:11:55,330 basehttp 32893 123145438547968 "GET /api/auth/profile/ HTTP/1.1" 200 242
+WARNING 2025-09-15 07:11:57,458 log 32893 123145438547968 Unauthorized: /api/chat_sessions/
+WARNING 2025-09-15 07:11:57,459 basehttp 32893 123145438547968 "GET /api/chat_sessions/ HTTP/1.1" 401 183
+INFO 2025-09-15 07:15:19,617 basehttp 32893 123145438547968 "OPTIONS /api/stock_info HTTP/1.1" 200 0
+WARNING 2025-09-15 07:15:19,645 log 32893 123145438547968 Not Found: /api/stock_info
+WARNING 2025-09-15 07:15:19,646 basehttp 32893 123145438547968 "POST /api/stock_info HTTP/1.1" 404 179
+INFO 2025-09-15 07:15:23,063 autoreload 32893 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/chat/models.py changed, reloading.
+INFO 2025-09-15 07:15:26,534 autoreload 60472 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 07:15:58,859 basehttp 60472 123145482686464 "GET /api/auth/profile/ HTTP/1.1" 200 242
+WARNING 2025-09-15 07:16:01,283 log 60472 123145482686464 Unauthorized: /api/chat_sessions/
+WARNING 2025-09-15 07:16:01,284 basehttp 60472 123145482686464 "GET /api/chat_sessions/ HTTP/1.1" 401 183
+WARNING 2025-09-15 07:16:08,753 log 60472 123145482686464 Not Found: /api/stock_info
+WARNING 2025-09-15 07:16:08,754 basehttp 60472 123145482686464 "POST /api/stock_info HTTP/1.1" 404 179
+INFO 2025-09-15 07:16:29,709 basehttp 60472 123145482686464 "POST /api/auth/login/ HTTP/1.1" 200 789
+WARNING 2025-09-15 07:16:29,800 log 60472 123145482686464 Unauthorized: /api/chat_sessions/
+WARNING 2025-09-15 07:16:29,802 basehttp 60472 123145482686464 "GET /api/chat_sessions/ HTTP/1.1" 401 183
+INFO 2025-09-15 07:19:16,078 autoreload 60472 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/views.py changed, reloading.
+INFO 2025-09-15 07:19:17,511 autoreload 69933 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 07:19:40,577 autoreload 69933 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/urls.py changed, reloading.
+INFO 2025-09-15 07:19:41,772 autoreload 70736 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 07:19:57,215 autoreload 70736 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/urls.py changed, reloading.
+INFO 2025-09-15 07:19:59,181 autoreload 71312 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 07:20:11,005 autoreload 71312 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/urls.py changed, reloading.
+INFO 2025-09-15 07:20:12,775 autoreload 71821 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 07:20:20,030 autoreload 72325 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 07:20:26,366 basehttp 71821 123145402359808 "POST /api/auth/login/ HTTP/1.1" 200 804
+INFO 2025-09-15 07:20:34,504 basehttp 71821 123145402359808 "GET /api/chat_sessions/ HTTP/1.1" 200 571
+ERROR 2025-09-15 07:20:43,074 services 71821 123145402359808 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-15 07:20:48,008 basehttp 71821 123145402359808 "POST /api/stock_info/ HTTP/1.1" 200 152
+INFO 2025-09-15 07:21:01,169 autoreload 71821 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/views.py changed, reloading.
+INFO 2025-09-15 07:21:02,049 autoreload 75357 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 07:21:31,228 basehttp 75357 123145482334208 "POST /api/stock_info HTTP/1.1" 301 0
+INFO 2025-09-15 07:21:31,231 basehttp 75357 123145482334208 "OPTIONS /api/stock_info/ HTTP/1.1" 200 0
+WARNING 2025-09-15 07:21:31,249 log 75357 123145482334208 Unauthorized: /api/stock_info/
+WARNING 2025-09-15 07:21:31,250 basehttp 75357 123145482334208 "GET /api/stock_info/ HTTP/1.1" 401 183
+INFO 2025-09-15 07:22:34,606 basehttp 75357 123145482334208 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-15 07:22:36,730 basehttp 75357 123145482334208 "POST /api/auth/login/ HTTP/1.1" 200 789
+WARNING 2025-09-15 07:22:37,367 log 75357 123145482334208 Unauthorized: /api/chat_sessions/
+WARNING 2025-09-15 07:22:37,379 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 401 183
+INFO 2025-09-15 07:22:46,992 basehttp 75357 123145482334208 "POST /api/stock_info HTTP/1.1" 301 0
+WARNING 2025-09-15 07:22:47,032 log 75357 123145482334208 Unauthorized: /api/stock_info/
+WARNING 2025-09-15 07:22:47,032 basehttp 75357 123145482334208 "GET /api/stock_info/ HTTP/1.1" 401 183
+INFO 2025-09-15 07:23:36,441 basehttp 75357 123145482334208 "POST /api/stock_info HTTP/1.1" 301 0
+WARNING 2025-09-15 07:23:36,448 log 75357 123145482334208 Unauthorized: /api/stock_info/
+WARNING 2025-09-15 07:23:36,449 basehttp 75357 123145482334208 "GET /api/stock_info/ HTTP/1.1" 401 183
+INFO 2025-09-15 07:26:57,815 basehttp 75357 123145499123712 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 07:26:58,056 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 26
+INFO 2025-09-15 07:29:00,197 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 26
+INFO 2025-09-15 07:29:25,251 basehttp 75357 123145482334208 "OPTIONS /api/send_message/ HTTP/1.1" 200 0
+INFO 2025-09-15 07:29:27,465 basehttp 75357 123145482334208 "POST /api/send_message/ HTTP/1.1" 200 584
+INFO 2025-09-15 07:30:07,703 basehttp 75357 123145482334208 "POST /api/send_message/ HTTP/1.1" 200 576
+INFO 2025-09-15 07:30:22,955 basehttp 75357 123145482334208 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 07:30:26,718 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 539
+INFO 2025-09-15 07:30:38,113 basehttp 75357 123145482334208 "GET /api/trading/portfolio/ HTTP/1.1" 200 52
+INFO 2025-09-15 07:30:39,616 basehttp 75357 123145499123712 "GET /api/chat_sessions/ HTTP/1.1" 200 539
+INFO 2025-09-15 07:30:40,495 basehttp 75357 123145482334208 "GET /api/trading/portfolio/summary/ HTTP/1.1" 200 160
+ERROR 2025-09-15 07:30:43,040 services 75357 123145482334208 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-15 07:30:43,042 basehttp 75357 123145482334208 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 26
+INFO 2025-09-15 07:36:19,600 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 539
+INFO 2025-09-15 07:36:49,081 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 539
+INFO 2025-09-15 07:37:07,690 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 539
+INFO 2025-09-15 07:37:27,381 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 539
+INFO 2025-09-15 07:38:33,781 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 539
+INFO 2025-09-15 07:49:30,853 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 539
+INFO 2025-09-15 07:49:41,368 basehttp 75357 123145482334208 "POST /api/send_message/ HTTP/1.1" 200 585
+INFO 2025-09-15 07:54:53,833 basehttp 75357 123145482334208 "POST /api/send_message/ HTTP/1.1" 200 586
+INFO 2025-09-15 07:55:05,723 basehttp 75357 123145482334208 "POST /api/send_message/ HTTP/1.1" 200 586
+INFO 2025-09-15 08:01:04,624 basehttp 75357 123145482334208 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-15 08:01:07,001 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 545
+INFO 2025-09-15 08:01:21,686 basehttp 75357 123145482334208 "POST /api/send_message/ HTTP/1.1" 200 578
+INFO 2025-09-15 08:01:44,350 basehttp 75357 123145482334208 "POST /api/send_message/ HTTP/1.1" 200 578
+INFO 2025-09-15 08:03:33,128 basehttp 75357 123145482334208 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+INFO 2025-09-15 08:03:35,633 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 1056
+INFO 2025-09-15 08:04:00,647 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 1056
+INFO 2025-09-15 08:04:28,453 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 1056
+INFO 2025-09-15 08:04:49,789 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 1056
+ERROR 2025-09-15 08:05:04,329 services 75357 123145499123712 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-15 08:05:08,738 basehttp 75357 123145499123712 "POST /api/stock_info/ HTTP/1.1" 200 148
+INFO 2025-09-15 08:05:32,401 basehttp 75357 123145482334208 "GET /api/chat_sessions/ HTTP/1.1" 200 1056
+ERROR 2025-09-15 08:08:43,852 services 75357 123145482334208 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+ERROR 2025-09-15 08:08:49,221 services 75357 123145482334208 Error fetching price for BITCOIN/USDT from binance: binance does not have market symbol BITCOIN/USDT
+ERROR 2025-09-15 08:09:02,386 services 75357 123145482334208 Error getting coin ID for BITCOIN/USDT: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-15 08:09:02,390 basehttp 75357 123145482334208 "POST /api/stock_info/ HTTP/1.1" 200 120
+INFO 2025-09-15 08:09:04,745 basehttp 75357 123145482334208 "POST /api/send_message/ HTTP/1.1" 200 578
+INFO 2025-09-15 09:04:28,746 autoreload 75357 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:04:31,873 autoreload 96136 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:05:01,909 autoreload 96136 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:05:03,837 autoreload 97261 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:05:38,673 autoreload 97261 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:05:40,389 autoreload 98450 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:06:04,053 autoreload 98450 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:06:05,912 autoreload 99470 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:06:44,342 autoreload 99470 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:06:46,032 autoreload 1279 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:07:27,158 autoreload 1279 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/views.py changed, reloading.
+INFO 2025-09-15 09:07:29,480 autoreload 2876 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:07:43,459 autoreload 2876 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/urls.py changed, reloading.
+INFO 2025-09-15 09:07:45,689 autoreload 3368 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:08:10,071 basehttp 3368 123145554501632 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+WARNING 2025-09-15 09:08:10,157 log 3368 123145537712128 Unauthorized: /api/chat_sessions/
+WARNING 2025-09-15 09:08:10,160 log 3368 123145554501632 Unauthorized: /api/auth/profile/
+WARNING 2025-09-15 09:08:10,162 basehttp 3368 123145554501632 "GET /api/auth/profile/ HTTP/1.1" 401 183
+WARNING 2025-09-15 09:08:10,164 basehttp 3368 123145537712128 "GET /api/chat_sessions/ HTTP/1.1" 401 183
+WARNING 2025-09-15 09:12:59,337 log 3368 123145571291136 Unauthorized: /api/crypto/chart_data/
+WARNING 2025-09-15 09:12:59,339 basehttp 3368 123145571291136 "POST /api/crypto/chart_data/ HTTP/1.1" 401 183
+INFO 2025-09-15 09:13:05,503 basehttp 3368 123145571291136 "POST /api/auth/login/ HTTP/1.1" 200 804
+ERROR 2025-09-15 09:13:14,021 services 3368 123145571291136 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-15 09:13:14,021 services 3368 123145571291136 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 09:13:14,327 services 3368 123145571291136 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 09:13:25,922 services 3368 123145571291136 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:13:25,922 services 3368 123145571291136 CoinGecko failed for BTC, trying CCXT with binance
+ERROR 2025-09-15 09:13:25,973 services 3368 123145571291136 Error fetching CCXT price for BTC/USDT from binance: binance GET https://api.binance.com/api/v3/exchangeInfo
+WARNING 2025-09-15 09:13:25,974 log 3368 123145571291136 Not Found: /api/crypto/chart_data/
+WARNING 2025-09-15 09:13:25,974 basehttp 3368 123145571291136 "POST /api/crypto/chart_data/ HTTP/1.1" 404 62
+ERROR 2025-09-15 09:13:50,284 services 3368 123145555574784 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:14:01,588 services 3368 123145555574784 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:14:01,588 services 3368 123145555574784 CoinGecko failed for BTC, trying CCXT with binance
+ERROR 2025-09-15 09:14:01,646 services 3368 123145555574784 Error fetching CCXT price for BTC/USDT from binance: binance GET https://api.binance.com/api/v3/exchangeInfo
+INFO 2025-09-15 09:14:01,648 basehttp 3368 123145555574784 "POST /api/stock_info/ HTTP/1.1" 200 116
+ERROR 2025-09-15 09:14:36,847 services 3368 123145555574784 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:14:48,760 services 3368 123145555574784 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:14:48,760 services 3368 123145555574784 CoinGecko failed for ETH, trying CCXT with binance
+ERROR 2025-09-15 09:14:48,894 services 3368 123145555574784 Error fetching CCXT price for ETH/USDT from binance: binance GET https://api.binance.com/api/v3/exchangeInfo
+INFO 2025-09-15 09:14:48,906 basehttp 3368 123145555574784 - Broken pipe from ('127.0.0.1', 56372)
+WARNING 2025-09-15 09:18:16,886 log 3368 123145555574784 Unauthorized: /api/stock_info/
+WARNING 2025-09-15 09:18:16,886 basehttp 3368 123145555574784 "POST /api/stock_info/ HTTP/1.1" 401 183
+WARNING 2025-09-15 09:18:22,067 log 3368 123145555574784 Not Found: /api/auth/me/
+WARNING 2025-09-15 09:18:22,069 basehttp 3368 123145555574784 "GET /api/auth/me/ HTTP/1.1" 404 179
+INFO 2025-09-15 09:18:34,210 autoreload 30252 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 09:18:38,493 log 3368 123145555574784 Not Found: /api/auth/me/
+WARNING 2025-09-15 09:18:38,495 basehttp 3368 123145555574784 "GET /api/auth/me/ HTTP/1.1" 404 179
+WARNING 2025-09-15 09:18:53,306 log 3368 123145555574784 Not Found: /
+WARNING 2025-09-15 09:18:53,307 basehttp 3368 123145555574784 "GET / HTTP/1.1" 404 179
+INFO 2025-09-15 09:19:01,088 autoreload 31906 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:19:10,986 basehttp 3368 123145555574784 "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-09-15 09:19:18,545 basehttp 3368 123145555574784 "GET /admin/ HTTP/1.1" 302 0
+WARNING 2025-09-15 09:19:28,125 log 3368 123145555574784 Bad Request: /api/auth/register/
+WARNING 2025-09-15 09:19:28,126 basehttp 3368 123145555574784 "POST /api/auth/register/ HTTP/1.1" 400 48
+INFO 2025-09-15 09:19:37,775 basehttp 3368 123145555574784 "POST /api/auth/register/ HTTP/1.1" 201 814
+ERROR 2025-09-15 09:19:48,201 services 3368 123145555574784 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+ERROR 2025-09-15 09:19:50,333 services 3368 123145555574784 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-15 09:19:50,333 services 3368 123145555574784 CoinGecko failed for BTC, trying CCXT with binance
+ERROR 2025-09-15 09:19:50,639 services 3368 123145555574784 Error fetching CCXT price for BTC/USDT from binance: binance GET https://api.binance.com/api/v3/exchangeInfo
+INFO 2025-09-15 09:19:50,642 basehttp 3368 123145555574784 "POST /api/stock_info/ HTTP/1.1" 200 116
+INFO 2025-09-15 09:20:20,991 autoreload 3368 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:20:22,542 autoreload 36360 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:20:44,800 autoreload 36360 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:20:45,981 autoreload 37134 140704326356864 Watching for file changes with StatReloader
+ERROR 2025-09-15 09:20:56,960 services 37134 123145573908480 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+ERROR 2025-09-15 09:20:59,095 services 37134 123145573908480 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-15 09:20:59,096 services 37134 123145573908480 CoinGecko failed for BTC, trying CCXT with binance
+ERROR 2025-09-15 09:20:59,218 services 37134 123145573908480 Error fetching CCXT price for BTC/USDT from binance: binance GET https://api.binance.com/api/v3/exchangeInfo
+INFO 2025-09-15 09:20:59,221 basehttp 37134 123145573908480 "POST /api/stock_info/ HTTP/1.1" 200 116
+ERROR 2025-09-15 09:21:15,162 services 37134 123145573908480 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+ERROR 2025-09-15 09:21:17,258 services 37134 123145573908480 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+INFO 2025-09-15 09:21:17,258 services 37134 123145573908480 CoinGecko failed for BITCOIN, trying CCXT with binance
+ERROR 2025-09-15 09:21:17,364 services 37134 123145573908480 Error fetching CCXT price for BITCOIN/USDT from binance: binance GET https://api.binance.com/api/v3/exchangeInfo
+INFO 2025-09-15 09:21:17,365 basehttp 37134 123145573908480 "POST /api/stock_info/ HTTP/1.1" 200 120
+ERROR 2025-09-15 09:23:57,136 services 45348 140704326356864 Error getting coin ID for bitcoin: Cannot connect to host api.coingecko.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)')]
+ERROR 2025-09-15 09:24:08,679 services 45348 140704326356864 Error getting coin ID for bitcoin: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:24:44,225 autoreload 37134 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:24:45,752 autoreload 47706 140704326356864 Watching for file changes with StatReloader
+ERROR 2025-09-15 09:25:05,325 services 48621 140704326356864 Error getting coin ID for bitcoin: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:25:09,502 autoreload 47706 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:25:11,145 autoreload 49140 140704326356864 Watching for file changes with StatReloader
+ERROR 2025-09-15 09:25:18,388 services 48621 140704326356864 Error getting coin ID for bitcoin: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:26:00,537 autoreload 49140 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:26:02,682 autoreload 51184 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:26:34,190 autoreload 51184 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:26:36,101 autoreload 52343 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:27:41,395 autoreload 52343 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:27:43,014 autoreload 54635 140704326356864 Watching for file changes with StatReloader
+ERROR 2025-09-15 09:28:23,413 services 55571 140704326356864 Error fetching market data for bitcoin: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:29:01,438 autoreload 54635 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:29:03,144 autoreload 58158 140704326356864 Watching for file changes with StatReloader
+ERROR 2025-09-15 09:29:21,223 services 59040 140704326356864 Error getting coin ID for bitcoin: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:29:33,630 services 59040 140704326356864 Error fetching market data for bitcoin: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:29:57,012 autoreload 58158 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:29:58,356 autoreload 60883 140704326356864 Watching for file changes with StatReloader
+ERROR 2025-09-15 09:30:27,643 services 62899 140704326356864 Error getting coin ID for bitcoin: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:30:37,810 services 62899 140704326356864 Error fetching market data for bitcoin: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:31:00,395 services 60883 123145421262848 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:31:13,199 services 60883 123145421262848 Error fetching market data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:31:13,986 basehttp 60883 123145421262848 "POST /api/stock_info/ HTTP/1.1" 200 525
+ERROR 2025-09-15 09:32:00,643 services 60883 123145421262848 Error fetching market data for ETHEREUM: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:32:01,375 basehttp 60883 123145421262848 "POST /api/stock_info/ HTTP/1.1" 200 546
+ERROR 2025-09-15 09:32:26,656 services 60883 123145421262848 Error fetching market data for SOLANA: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:32:27,272 basehttp 60883 123145421262848 "POST /api/stock_info/ HTTP/1.1" 200 536
+ERROR 2025-09-15 09:32:50,198 services 60883 123145421262848 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:33:01,794 services 60883 123145421262848 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:33:01,794 services 60883 123145421262848 CoinGecko historical data failed for BITCOIN, trying CCXT
+ERROR 2025-09-15 09:33:01,955 services 60883 123145421262848 Error fetching CCXT historical data for BITCOIN/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 09:33:15,228 services 60883 123145421262848 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:33:27,683 services 60883 123145421262848 Error fetching CoinGecko price for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+WARNING 2025-09-15 09:33:28,259 log 60883 123145421262848 Not Found: /api/crypto/chart_data/
+WARNING 2025-09-15 09:33:28,260 basehttp 60883 123145421262848 "POST /api/crypto/chart_data/ HTTP/1.1" 404 66
+ERROR 2025-09-15 09:33:52,691 services 60883 123145421262848 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:34:06,397 services 60883 123145421262848 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:34:06,398 services 60883 123145421262848 CoinGecko historical data failed for BITCOIN, trying CCXT
+ERROR 2025-09-15 09:34:06,494 services 60883 123145421262848 Error fetching CCXT historical data for BITCOIN/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 09:34:18,419 services 60883 123145421262848 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:34:31,398 services 60883 123145421262848 Error fetching CoinGecko price for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+WARNING 2025-09-15 09:34:32,014 log 60883 123145421262848 Not Found: /api/crypto/chart_data/
+WARNING 2025-09-15 09:34:32,015 basehttp 60883 123145421262848 "POST /api/crypto/chart_data/ HTTP/1.1" 404 66
+INFO 2025-09-15 09:35:24,518 autoreload 60883 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:35:26,236 autoreload 76146 140704326356864 Watching for file changes with StatReloader
+ERROR 2025-09-15 09:36:00,812 services 76146 123145578811392 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:36:14,296 services 76146 123145578811392 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:36:27,819 services 76146 123145578811392 Error fetching CoinGecko price for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:36:28,497 basehttp 76146 123145578811392 "POST /api/crypto/chart_data/ HTTP/1.1" 200 1138
+INFO 2025-09-15 09:37:04,733 autoreload 76146 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/urls.py changed, reloading.
+INFO 2025-09-15 09:37:07,065 autoreload 80325 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:37:40,695 autoreload 80325 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 09:37:42,507 autoreload 81592 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 09:37:57,049 basehttp 81592 123145514647552 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-15 09:37:59,153 basehttp 81592 123145514647552 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-15 09:38:02,239 basehttp 81592 123145514647552 "GET /api/chat_sessions/ HTTP/1.1" 200 1056
+INFO 2025-09-15 09:38:09,679 basehttp 81592 123145514647552 "OPTIONS /api/stock_info/ HTTP/1.1" 200 0
+ERROR 2025-09-15 09:38:25,236 services 81592 123145514647552 Error fetching market data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:38:25,916 basehttp 81592 123145514647552 "POST /api/stock_info/ HTTP/1.1" 200 527
+INFO 2025-09-15 09:38:25,923 basehttp 81592 123145514647552 "OPTIONS /api/send_message/ HTTP/1.1" 200 0
+INFO 2025-09-15 09:38:28,299 basehttp 81592 123145514647552 "POST /api/send_message/ HTTP/1.1" 200 586
+INFO 2025-09-15 09:46:34,355 basehttp 81592 123145514647552 "OPTIONS /api/crypto/chart_data/ HTTP/1.1" 200 0
+ERROR 2025-09-15 09:46:47,894 services 81592 123145514647552 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:46:57,997 services 81592 123145514647552 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 09:47:10,387 services 81592 123145514647552 Error fetching CoinGecko price for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 09:47:10,981 basehttp 81592 123145514647552 "POST /api/crypto/chart_data/ HTTP/1.1" 200 2911
+INFO 2025-09-15 09:47:29,947 basehttp 81592 123145514647552 "POST /api/crypto/chart_data/ HTTP/1.1" 200 1149
+INFO 2025-09-15 10:04:55,133 autoreload 81592 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/settings.py changed, reloading.
+INFO 2025-09-15 10:04:58,681 autoreload 38959 140704326356864 Watching for file changes with StatReloader
+INFO 2025-09-15 10:05:16,634 autoreload 38959 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/urls.py changed, reloading.
+INFO 2025-09-15 10:05:18,181 autoreload 39675 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:08:27,969 ml_models 45833 140704326356864 XGBoost not available
+WARNING 2025-09-15 10:08:27,970 ml_models 45833 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:10:30,549 sentiment_analysis 45833 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:10:30,549 sentiment_analysis 45833 140704326356864 Feedparser not available
+INFO 2025-09-15 10:10:40,380 autoreload 39675 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/models.py changed, reloading.
+INFO 2025-09-15 10:10:42,102 autoreload 51392 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:10:45,446 ml_models 51392 123145363898368 XGBoost not available
+WARNING 2025-09-15 10:10:45,448 ml_models 51392 123145363898368 LightGBM not available
+WARNING 2025-09-15 10:10:49,551 sentiment_analysis 51392 123145363898368 Transformers library not available
+WARNING 2025-09-15 10:10:49,551 sentiment_analysis 51392 123145363898368 Feedparser not available
+INFO 2025-09-15 10:11:02,031 autoreload 51392 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/models.py changed, reloading.
+INFO 2025-09-15 10:11:04,294 autoreload 52123 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:11:09,526 ml_models 52123 123145364205568 XGBoost not available
+WARNING 2025-09-15 10:11:09,528 ml_models 52123 123145364205568 LightGBM not available
+WARNING 2025-09-15 10:11:13,581 sentiment_analysis 52123 123145364205568 Transformers library not available
+WARNING 2025-09-15 10:11:13,582 sentiment_analysis 52123 123145364205568 Feedparser not available
+INFO 2025-09-15 10:11:24,937 autoreload 52123 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/models.py changed, reloading.
+INFO 2025-09-15 10:11:26,617 autoreload 52978 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:11:29,874 ml_models 52978 123145522171904 XGBoost not available
+WARNING 2025-09-15 10:11:29,874 ml_models 52978 123145522171904 LightGBM not available
+WARNING 2025-09-15 10:11:33,383 sentiment_analysis 52978 123145522171904 Transformers library not available
+WARNING 2025-09-15 10:11:33,402 sentiment_analysis 52978 123145522171904 Feedparser not available
+INFO 2025-09-15 10:11:45,754 autoreload 52978 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/models.py changed, reloading.
+INFO 2025-09-15 10:11:47,622 autoreload 53689 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:11:50,939 ml_models 53689 123145496457216 XGBoost not available
+WARNING 2025-09-15 10:11:50,939 ml_models 53689 123145496457216 LightGBM not available
+WARNING 2025-09-15 10:11:54,192 sentiment_analysis 53689 123145496457216 Transformers library not available
+WARNING 2025-09-15 10:11:54,192 sentiment_analysis 53689 123145496457216 Feedparser not available
+INFO 2025-09-15 10:12:05,542 autoreload 53689 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/models.py changed, reloading.
+INFO 2025-09-15 10:12:07,279 autoreload 54303 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:12:11,106 ml_models 54303 140704326356864 XGBoost not available
+WARNING 2025-09-15 10:12:11,107 ml_models 54303 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:12:14,704 sentiment_analysis 54303 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:12:14,705 sentiment_analysis 54303 140704326356864 Feedparser not available
+INFO 2025-09-15 10:12:24,909 autoreload 54303 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/models.py changed, reloading.
+INFO 2025-09-15 10:12:27,191 autoreload 54993 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:12:31,197 ml_models 54993 140704326356864 XGBoost not available
+WARNING 2025-09-15 10:12:31,198 ml_models 54993 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:12:34,946 sentiment_analysis 54993 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:12:34,947 sentiment_analysis 54993 140704326356864 Feedparser not available
+INFO 2025-09-15 10:12:49,428 autoreload 54993 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/models.py changed, reloading.
+INFO 2025-09-15 10:12:51,863 autoreload 55957 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:12:55,813 ml_models 55957 140704326356864 XGBoost not available
+WARNING 2025-09-15 10:12:55,814 ml_models 55957 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:13:00,155 sentiment_analysis 55957 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:13:00,155 sentiment_analysis 55957 140704326356864 Feedparser not available
+WARNING 2025-09-15 10:13:00,911 ml_models 56197 140704326356864 XGBoost not available
+WARNING 2025-09-15 10:13:00,911 ml_models 56197 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:13:05,018 sentiment_analysis 56197 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:13:05,019 sentiment_analysis 56197 140704326356864 Feedparser not available
+WARNING 2025-09-15 10:13:17,636 ml_models 57083 140704326356864 XGBoost not available
+WARNING 2025-09-15 10:13:17,637 ml_models 57083 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:13:20,179 sentiment_analysis 57083 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:13:20,179 sentiment_analysis 57083 140704326356864 Feedparser not available
+INFO 2025-09-15 10:14:08,115 basehttp 55957 123145433534464 "GET /api/analysis/status/ HTTP/1.1" 200 494
+ERROR 2025-09-15 10:14:29,889 services 55957 123145433534464 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:14:30,512 feature_engineering 55957 123145433534464 Error calculating momentum features: 'close'
+ERROR 2025-09-15 10:14:30,513 feature_engineering 55957 123145433534464 Error calculating volatility features: 'close'
+ERROR 2025-09-15 10:14:30,513 feature_engineering 55957 123145433534464 Error calculating trend features: 'close'
+ERROR 2025-09-15 10:14:30,513 feature_engineering 55957 123145433534464 Error calculating liquidity features: 'volume'
+ERROR 2025-09-15 10:14:30,513 analysis_service 55957 123145433534464 Error calculating market metrics: 'close'
+ERROR 2025-09-15 10:14:30,514 analysis_service 55957 123145433534464 Error in history analysis for BITCOIN: 'close'
+ERROR 2025-09-15 10:14:30,515 log 55957 123145433534464 Internal Server Error: /api/analysis/history/
+ERROR 2025-09-15 10:14:30,516 basehttp 55957 123145433534464 "GET /api/analysis/history/?symbol=bitcoin&days=30 HTTP/1.1" 500 52
+ERROR 2025-09-15 10:14:51,945 services 55957 123145433534464 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:15:03,575 services 55957 123145433534464 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:15:04,142 feature_engineering 55957 123145433534464 Error calculating momentum features: 'close'
+ERROR 2025-09-15 10:15:04,142 feature_engineering 55957 123145433534464 Error calculating volatility features: 'close'
+ERROR 2025-09-15 10:15:04,143 feature_engineering 55957 123145433534464 Error calculating trend features: 'close'
+ERROR 2025-09-15 10:15:04,143 feature_engineering 55957 123145433534464 Error calculating liquidity features: 'volume'
+ERROR 2025-09-15 10:15:04,143 analysis_service 55957 123145433534464 Error calculating market metrics: 'close'
+ERROR 2025-09-15 10:15:04,144 analysis_service 55957 123145433534464 Error in history analysis for BITCOIN: 'close'
+ERROR 2025-09-15 10:15:04,147 log 55957 123145433534464 Internal Server Error: /api/analysis/history/
+ERROR 2025-09-15 10:15:04,148 basehttp 55957 123145433534464 "GET /api/analysis/history/?symbol=bitcoin&days=30 HTTP/1.1" 500 52
+ERROR 2025-09-15 10:15:39,844 services 62985 140704326356864 Error fetching CoinGecko historical data for bitcoin: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 10:16:07,137 autoreload 55957 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/analysis_service.py changed, reloading.
+INFO 2025-09-15 10:16:08,898 autoreload 65007 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:16:11,756 ml_models 65007 140704326356864 XGBoost not available
+WARNING 2025-09-15 10:16:11,756 ml_models 65007 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:16:15,860 sentiment_analysis 65007 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:16:15,861 sentiment_analysis 65007 140704326356864 Feedparser not available
+INFO 2025-09-15 10:16:25,201 autoreload 66208 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:16:28,183 ml_models 66208 123145355624448 XGBoost not available
+WARNING 2025-09-15 10:16:28,184 ml_models 66208 123145355624448 LightGBM not available
+WARNING 2025-09-15 10:16:31,227 sentiment_analysis 66208 123145355624448 Transformers library not available
+WARNING 2025-09-15 10:16:31,228 sentiment_analysis 66208 123145355624448 Feedparser not available
+ERROR 2025-09-15 10:16:46,991 services 65007 123145534017536 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:16:56,846 services 65007 123145534017536 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 10:16:57,543 basehttp 65007 123145534017536 "GET /api/analysis/history/?symbol=bitcoin&days=30 HTTP/1.1" 200 1569
+ERROR 2025-09-15 10:17:26,446 services 65007 123145534017536 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 10:17:26,917 basehttp 65007 123145534017536 "GET /api/analysis/explain/?symbol=bitcoin&days=30 HTTP/1.1" 200 1272
+ERROR 2025-09-15 10:17:57,572 services 65007 123145534017536 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:18:09,928 services 65007 123145534017536 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:18:10,631 feature_engineering 65007 123145534017536 Error calculating momentum features: 'close'
+ERROR 2025-09-15 10:18:10,631 feature_engineering 65007 123145534017536 Error calculating volatility features: 'close'
+ERROR 2025-09-15 10:18:10,632 feature_engineering 65007 123145534017536 Error calculating trend features: 'close'
+ERROR 2025-09-15 10:18:10,632 feature_engineering 65007 123145534017536 Error calculating liquidity features: 'volume'
+ERROR 2025-09-15 10:18:10,632 ml_models 65007 123145534017536 Error preparing features: 'close'
+ERROR 2025-09-15 10:18:10,635 log 65007 123145534017536 Internal Server Error: /api/analysis/potential/
+ERROR 2025-09-15 10:18:10,636 basehttp 65007 123145534017536 "GET /api/analysis/potential/?symbol=bitcoin&days=30 HTTP/1.1" 500 60
+ERROR 2025-09-15 10:18:35,861 services 65007 123145534017536 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:18:47,287 services 65007 123145534017536 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:18:47,937 feature_engineering 65007 123145534017536 Error calculating momentum features: 'close'
+ERROR 2025-09-15 10:18:47,938 feature_engineering 65007 123145534017536 Error calculating volatility features: 'close'
+ERROR 2025-09-15 10:18:47,938 feature_engineering 65007 123145534017536 Error calculating trend features: 'close'
+ERROR 2025-09-15 10:18:47,938 feature_engineering 65007 123145534017536 Error calculating liquidity features: 'volume'
+ERROR 2025-09-15 10:18:47,939 ml_models 65007 123145534017536 Error preparing features: 'close'
+ERROR 2025-09-15 10:18:47,941 log 65007 123145534017536 Internal Server Error: /api/analysis/potential/
+ERROR 2025-09-15 10:18:47,942 basehttp 65007 123145534017536 "GET /api/analysis/potential/?symbol=bitcoin&days=30 HTTP/1.1" 500 60
+ERROR 2025-09-15 10:19:27,546 services 65007 123145534017536 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:19:37,682 services 65007 123145534017536 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:19:38,270 feature_engineering 65007 123145534017536 Error calculating momentum features: 'close'
+ERROR 2025-09-15 10:19:38,270 feature_engineering 65007 123145534017536 Error calculating volatility features: 'close'
+ERROR 2025-09-15 10:19:38,270 feature_engineering 65007 123145534017536 Error calculating trend features: 'close'
+ERROR 2025-09-15 10:19:38,271 feature_engineering 65007 123145534017536 Error calculating liquidity features: 'volume'
+ERROR 2025-09-15 10:19:38,271 ml_models 65007 123145534017536 Error preparing features: 'close'
+ERROR 2025-09-15 10:19:38,273 log 65007 123145534017536 Internal Server Error: /api/analysis/potential/
+ERROR 2025-09-15 10:19:38,274 basehttp 65007 123145534017536 "GET /api/analysis/potential/?symbol=bitcoin&days=30 HTTP/1.1" 500 60
+WARNING 2025-09-15 10:19:49,284 log 65007 123145534017536 Unauthorized: /api/analysis/potential/
+WARNING 2025-09-15 10:19:49,285 basehttp 65007 123145534017536 "GET /api/analysis/potential/?symbol=bitcoin&days=30 HTTP/1.1" 401 183
+INFO 2025-09-15 10:19:58,972 basehttp 65007 123145534017536 "POST /api/auth/login/ HTTP/1.1" 200 804
+ERROR 2025-09-15 10:20:37,467 services 65007 123145534017536 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:20:38,063 feature_engineering 65007 123145534017536 Error calculating momentum features: 'close'
+ERROR 2025-09-15 10:20:38,064 feature_engineering 65007 123145534017536 Error calculating volatility features: 'close'
+ERROR 2025-09-15 10:20:38,064 feature_engineering 65007 123145534017536 Error calculating trend features: 'close'
+ERROR 2025-09-15 10:20:38,064 feature_engineering 65007 123145534017536 Error calculating liquidity features: 'volume'
+ERROR 2025-09-15 10:20:38,065 ml_models 65007 123145534017536 Error preparing features: 'close'
+ERROR 2025-09-15 10:20:38,066 log 65007 123145534017536 Internal Server Error: /api/analysis/potential/
+ERROR 2025-09-15 10:20:38,067 basehttp 65007 123145534017536 "GET /api/analysis/potential/?symbol=bitcoin&days=30 HTTP/1.1" 500 60
+ERROR 2025-09-15 10:21:02,330 services 65007 123145534017536 Error getting coin ID for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:21:13,451 services 65007 123145534017536 Error fetching CoinGecko historical data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:21:14,078 feature_engineering 65007 123145534017536 Error calculating momentum features: 'close'
+ERROR 2025-09-15 10:21:14,079 feature_engineering 65007 123145534017536 Error calculating volatility features: 'close'
+ERROR 2025-09-15 10:21:14,079 feature_engineering 65007 123145534017536 Error calculating trend features: 'close'
+ERROR 2025-09-15 10:21:14,079 feature_engineering 65007 123145534017536 Error calculating liquidity features: 'volume'
+ERROR 2025-09-15 10:21:14,079 ml_models 65007 123145534017536 Error preparing features: 'close'
+ERROR 2025-09-15 10:21:14,083 log 65007 123145534017536 Internal Server Error: /api/analysis/potential/
+ERROR 2025-09-15 10:21:14,085 basehttp 65007 123145534017536 "GET /api/analysis/potential/?symbol=bitcoin&days=30 HTTP/1.1" 500 60
+WARNING 2025-09-15 10:30:15,353 log 65007 123145534017536 Unauthorized: /api/analysis/potential/
+WARNING 2025-09-15 10:30:15,354 basehttp 65007 123145534017536 "POST /api/analysis/potential/ HTTP/1.1" 401 183
+WARNING 2025-09-15 10:30:19,820 log 65007 123145534017536 Bad Request: /api/auth/login/
+WARNING 2025-09-15 10:30:19,821 basehttp 65007 123145534017536 "POST /api/auth/login/ HTTP/1.1" 400 37
+WARNING 2025-09-15 10:30:27,447 log 65007 123145534017536 Bad Request: /api/auth/login/
+WARNING 2025-09-15 10:30:27,447 basehttp 65007 123145534017536 "POST /api/auth/login/ HTTP/1.1" 400 44
+INFO 2025-09-15 10:30:43,899 basehttp 65007 123145534017536 "POST /api/auth/login/ HTTP/1.1" 200 804
+WARNING 2025-09-15 10:30:55,908 log 65007 123145534017536 Method Not Allowed: /api/analysis/potential/
+WARNING 2025-09-15 10:30:55,909 basehttp 65007 123145534017536 "POST /api/analysis/potential/ HTTP/1.1" 405 41
+ERROR 2025-09-15 10:31:23,013 services 65007 123145534017536 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:31:23,833 feature_engineering 65007 123145534017536 Error calculating momentum features: 'close'
+ERROR 2025-09-15 10:31:23,834 feature_engineering 65007 123145534017536 Error calculating volatility features: 'close'
+ERROR 2025-09-15 10:31:23,834 feature_engineering 65007 123145534017536 Error calculating trend features: 'close'
+ERROR 2025-09-15 10:31:23,834 feature_engineering 65007 123145534017536 Error calculating liquidity features: 'volume'
+ERROR 2025-09-15 10:31:23,834 ml_models 65007 123145534017536 Error preparing features: 'close'
+ERROR 2025-09-15 10:31:23,841 log 65007 123145534017536 Internal Server Error: /api/analysis/potential/
+ERROR 2025-09-15 10:31:23,842 basehttp 65007 123145534017536 "GET /api/analysis/potential/?symbol=BTC&days=30 HTTP/1.1" 500 60
+WARNING 2025-09-15 10:31:37,201 ml_models 8538 140704326356864 LightGBM not available
+INFO 2025-09-15 10:32:47,264 autoreload 65007 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/ml_models.py changed, reloading.
+INFO 2025-09-15 10:32:48,755 autoreload 12020 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:32:54,236 ml_models 12020 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:32:55,418 sentiment_analysis 12020 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:32:55,419 sentiment_analysis 12020 140704326356864 Feedparser not available
+WARNING 2025-09-15 10:33:02,669 ml_models 13640 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:33:34,001 ml_models 16377 140704326356864 LightGBM not available
+INFO 2025-09-15 10:33:38,484 ml_models 16377 140704326356864 Model trained successfully. MAE: 0.0004, RMSE: 0.0006
+ERROR 2025-09-15 10:34:09,653 services 12020 123145455181824 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:34:10,277 feature_engineering 12020 123145455181824 Error calculating momentum features: 'close'
+ERROR 2025-09-15 10:34:10,277 feature_engineering 12020 123145455181824 Error calculating volatility features: 'close'
+ERROR 2025-09-15 10:34:10,277 feature_engineering 12020 123145455181824 Error calculating trend features: 'close'
+ERROR 2025-09-15 10:34:10,278 feature_engineering 12020 123145455181824 Error calculating liquidity features: 'volume'
+ERROR 2025-09-15 10:34:10,278 ml_models 12020 123145455181824 Error preparing features: 'close'
+ERROR 2025-09-15 10:34:10,281 log 12020 123145455181824 Internal Server Error: /api/analysis/potential/
+ERROR 2025-09-15 10:34:10,281 basehttp 12020 123145455181824 "GET /api/analysis/potential/?symbol=BTC&days=30 HTTP/1.1" 500 60
+WARNING 2025-09-15 10:34:58,295 ml_models 20288 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:34:59,049 sentiment_analysis 20288 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:34:59,050 sentiment_analysis 20288 140704326356864 Feedparser not available
+ERROR 2025-09-15 10:35:12,925 services 20288 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:35:27,264 feature_engineering 20288 140704326356864 Error calculating momentum features: 'close'
+ERROR 2025-09-15 10:35:27,264 feature_engineering 20288 140704326356864 Error calculating volatility features: 'close'
+ERROR 2025-09-15 10:35:27,264 feature_engineering 20288 140704326356864 Error calculating trend features: 'close'
+ERROR 2025-09-15 10:35:27,264 feature_engineering 20288 140704326356864 Error calculating liquidity features: 'volume'
+ERROR 2025-09-15 10:35:27,265 ml_models 20288 140704326356864 Error preparing features: 'close'
+INFO 2025-09-15 10:36:04,903 autoreload 12020 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/analysis_service.py changed, reloading.
+INFO 2025-09-15 10:36:06,919 autoreload 22926 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:36:12,510 ml_models 22926 123145462845440 LightGBM not available
+WARNING 2025-09-15 10:36:13,204 sentiment_analysis 22926 123145462845440 Transformers library not available
+WARNING 2025-09-15 10:36:13,204 sentiment_analysis 22926 123145462845440 Feedparser not available
+ERROR 2025-09-15 10:36:45,360 services 22926 123145482854400 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:36:57,962 services 22926 123145482854400 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:37:00,184 ml_models 22926 123145482854400 Error training model: 'NoneType' object is not subscriptable
+ERROR 2025-09-15 10:37:00,187 log 22926 123145482854400 Internal Server Error: /api/analysis/potential/
+ERROR 2025-09-15 10:37:00,188 basehttp 22926 123145482854400 "GET /api/analysis/potential/?symbol=BTC&days=30 HTTP/1.1" 500 60
+WARNING 2025-09-15 10:37:11,151 ml_models 26876 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:37:12,117 sentiment_analysis 26876 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:37:12,118 sentiment_analysis 26876 140704326356864 Feedparser not available
+ERROR 2025-09-15 10:37:28,254 services 26876 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:37:29,598 ml_models 26876 140704326356864 Error training model: 'NoneType' object is not subscriptable
+INFO 2025-09-15 10:37:51,277 autoreload 22926 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/ml_models.py changed, reloading.
+INFO 2025-09-15 10:37:52,809 autoreload 28440 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:37:57,909 ml_models 28440 123145522896896 LightGBM not available
+WARNING 2025-09-15 10:37:58,663 sentiment_analysis 28440 123145522896896 Transformers library not available
+WARNING 2025-09-15 10:37:58,664 sentiment_analysis 28440 123145522896896 Feedparser not available
+INFO 2025-09-15 10:38:28,703 autoreload 28440 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/ml_models.py changed, reloading.
+INFO 2025-09-15 10:38:30,583 autoreload 29833 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:38:35,626 ml_models 29833 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:38:36,243 sentiment_analysis 29833 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:38:36,243 sentiment_analysis 29833 140704326356864 Feedparser not available
+INFO 2025-09-15 10:46:39,996 autoreload 47081 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 10:46:44,611 ml_models 47081 140704326356864 LightGBM not available
+WARNING 2025-09-15 10:46:45,251 sentiment_analysis 47081 140704326356864 Transformers library not available
+WARNING 2025-09-15 10:46:45,252 sentiment_analysis 47081 140704326356864 Feedparser not available
+INFO 2025-09-15 10:46:56,670 basehttp 29833 123145381228544 "GET /api/analysis/status/ HTTP/1.1" 200 493
+ERROR 2025-09-15 10:47:20,509 services 29833 123145381228544 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 10:47:21,306 basehttp 29833 123145381228544 "GET /api/analysis/history/?symbol=BTC&days=90 HTTP/1.1" 200 1607
+ERROR 2025-09-15 10:47:43,166 services 29833 123145381228544 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:47:54,841 services 29833 123145381228544 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 10:47:56,959 ml_models 29833 123145381228544 Model trained successfully. MAE: 0.0003, RMSE: 0.0005
+INFO 2025-09-15 10:47:57,043 basehttp 29833 123145381228544 "GET /api/analysis/potential/?symbol=BTC&days=30 HTTP/1.1" 200 1069
+ERROR 2025-09-15 10:48:22,720 services 29833 123145381228544 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 10:48:36,901 services 29833 123145381228544 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 10:48:37,545 basehttp 29833 123145381228544 "GET /api/analysis/explain/?symbol=BTC&days=30 HTTP/1.1" 200 1240
+INFO 2025-09-15 11:04:27,292 autoreload 29833 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-15 11:04:30,964 autoreload 86706 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 11:04:37,080 ml_models 86706 140704326356864 LightGBM not available
+WARNING 2025-09-15 11:04:37,960 sentiment_analysis 86706 140704326356864 Transformers library not available
+WARNING 2025-09-15 11:04:37,960 sentiment_analysis 86706 140704326356864 Feedparser not available
+INFO 2025-09-15 11:04:54,357 autoreload 86706 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/urls.py changed, reloading.
+INFO 2025-09-15 11:04:56,148 autoreload 87679 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 11:05:00,318 ml_models 87679 140704326356864 LightGBM not available
+WARNING 2025-09-15 11:05:01,010 sentiment_analysis 87679 140704326356864 Transformers library not available
+WARNING 2025-09-15 11:05:01,011 sentiment_analysis 87679 140704326356864 Feedparser not available
+ERROR 2025-09-15 11:05:34,988 services 87679 123145469272064 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:05:35,563 services 87679 123145469272064 CoinGecko historical API error: 401
+INFO 2025-09-15 11:05:35,565 services 87679 123145469272064 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 11:05:35,697 services 87679 123145469272064 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:05:36,996 services 87679 123145469272064 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 11:05:37,612 basehttp 87679 123145469272064 "POST /api/analysis/advisor/ HTTP/1.1" 200 1379
+ERROR 2025-09-15 11:05:58,285 services 87679 123145469272064 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:06:00,401 services 87679 123145469272064 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:06:01,165 services 87679 123145469272064 CoinGecko historical API error: 401
+INFO 2025-09-15 11:06:01,166 services 87679 123145469272064 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 11:06:01,227 services 87679 123145469272064 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:06:01,261 financial_advisor 87679 123145469272064 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-15 11:06:01,265 basehttp 87679 123145469272064 "POST /api/analysis/advisor/ HTTP/1.1" 200 1133
+INFO 2025-09-15 11:06:12,355 basehttp 87679 123145469272064 "GET /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 200 326
+ERROR 2025-09-15 11:14:09,189 services 87679 123145469272064 CoinGecko historical API error: 401
+INFO 2025-09-15 11:14:09,190 services 87679 123145469272064 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 11:14:09,310 services 87679 123145469272064 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+INFO 2025-09-15 11:14:09,640 basehttp 87679 123145469272064 "POST /api/analysis/advisor/ HTTP/1.1" 200 1272
+WARNING 2025-09-15 11:14:21,834 log 87679 123145469272064 Bad Request: /api/analysis/advisor/
+WARNING 2025-09-15 11:14:21,835 basehttp 87679 123145469272064 "POST /api/analysis/advisor/ HTTP/1.1" 400 191
+INFO 2025-09-15 11:14:58,674 autoreload 87679 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/question_parser.py changed, reloading.
+INFO 2025-09-15 11:15:00,264 autoreload 12782 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 11:15:05,566 ml_models 12782 123145343258624 LightGBM not available
+WARNING 2025-09-15 11:15:06,466 sentiment_analysis 12782 123145343258624 Transformers library not available
+WARNING 2025-09-15 11:15:06,467 sentiment_analysis 12782 123145343258624 Feedparser not available
+ERROR 2025-09-15 11:15:28,291 services 12782 123145363267584 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:15:29,640 services 12782 123145363267584 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:15:40,385 services 12782 123145363267584 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:15:43,595 services 12782 123145363267584 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:15:44,306 services 12782 123145363267584 CoinGecko historical API error: 401
+INFO 2025-09-15 11:15:44,307 services 12782 123145363267584 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 11:15:44,648 services 12782 123145363267584 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:15:44,649 financial_advisor 12782 123145363267584 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-15 11:15:44,653 basehttp 12782 123145363267584 "POST /api/analysis/advisor/ HTTP/1.1" 200 1005
+ERROR 2025-09-15 11:16:25,544 services 12782 123145363267584 CoinGecko historical API error: 401
+INFO 2025-09-15 11:16:25,545 services 12782 123145363267584 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 11:16:25,650 services 12782 123145363267584 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:16:25,652 financial_advisor 12782 123145363267584 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-15 11:16:25,654 basehttp 12782 123145363267584 "POST /api/analysis/advisor/ HTTP/1.1" 200 1048
+INFO 2025-09-15 11:16:50,042 autoreload 12782 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/financial_advisor.py changed, reloading.
+INFO 2025-09-15 11:16:51,161 autoreload 17561 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 11:16:55,373 ml_models 17561 123145353080832 LightGBM not available
+WARNING 2025-09-15 11:16:56,054 sentiment_analysis 17561 123145353080832 Transformers library not available
+WARNING 2025-09-15 11:16:56,055 sentiment_analysis 17561 123145353080832 Feedparser not available
+WARNING 2025-09-15 11:17:38,084 log 17561 123145373089792 Unauthorized: /api/send_message/
+WARNING 2025-09-15 11:17:38,086 basehttp 17561 123145373089792 "POST /api/send_message/ HTTP/1.1" 401 183
+WARNING 2025-09-15 11:17:49,371 log 17561 123145373089792 Unauthorized: /api/send_message/
+WARNING 2025-09-15 11:17:49,376 basehttp 17561 123145373089792 "POST /api/send_message/ HTTP/1.1" 401 183
+INFO 2025-09-15 11:18:02,240 basehttp 17561 123145373089792 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-15 11:18:02,361 basehttp 17561 123145373089792 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+INFO 2025-09-15 11:18:05,159 basehttp 17561 123145373089792 "GET /api/chat_sessions/ HTTP/1.1" 200 1056
+INFO 2025-09-15 11:18:19,282 basehttp 17561 123145373089792 "POST /api/send_message/ HTTP/1.1" 200 604
+ERROR 2025-09-15 11:19:47,912 services 17561 123145373089792 Error fetching market data for BITCOIN: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 11:19:48,806 basehttp 17561 123145373089792 "POST /api/stock_info/ HTTP/1.1" 200 525
+INFO 2025-09-15 11:19:51,050 basehttp 17561 123145373089792 "POST /api/send_message/ HTTP/1.1" 200 586
+ERROR 2025-09-15 11:20:49,103 services 17561 123145373089792 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 11:21:00,510 basehttp 17561 123145373089792 "POST /api/stock_info/ HTTP/1.1" 200 541
+INFO 2025-09-15 11:21:02,859 basehttp 17561 123145373089792 "POST /api/send_message/ HTTP/1.1" 200 578
+WARNING 2025-09-15 11:41:16,549 log 17561 123145373089792 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-15 11:41:16,550 basehttp 17561 123145373089792 "POST /api/analysis/advisor/ HTTP/1.1" 401 183
+WARNING 2025-09-15 11:41:23,363 log 17561 123145373089792 Not Found: /auth/login/
+WARNING 2025-09-15 11:41:23,363 basehttp 17561 123145373089792 "POST /auth/login/ HTTP/1.1" 404 179
+WARNING 2025-09-15 11:42:03,699 log 17561 123145373089792 Not Found: /auth/login/
+WARNING 2025-09-15 11:42:03,701 basehttp 17561 123145373089792 "POST /auth/login/ HTTP/1.1" 404 179
+WARNING 2025-09-15 11:42:13,860 log 17561 123145373089792 Unauthorized: /api/analysis/status/
+WARNING 2025-09-15 11:42:13,861 basehttp 17561 123145373089792 "GET /api/analysis/status/ HTTP/1.1" 401 58
+WARNING 2025-09-15 11:43:18,184 ml_models 74385 140704326356864 LightGBM not available
+WARNING 2025-09-15 11:43:19,000 sentiment_analysis 74385 140704326356864 Transformers library not available
+WARNING 2025-09-15 11:43:19,000 sentiment_analysis 74385 140704326356864 Feedparser not available
+ERROR 2025-09-15 11:43:31,359 services 74385 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:43:32,111 services 74385 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:43:32,112 services 74385 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 11:43:32,287 services 74385 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:43:32,972 services 74385 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:43:44,286 services 74385 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:43:44,608 services 74385 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:43:56,791 services 74385 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:43:57,646 services 74385 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:43:58,167 services 74385 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:43:58,167 services 74385 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 11:43:58,237 services 74385 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:43:58,237 financial_advisor 74385 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 11:44:10,622 services 74385 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:44:22,001 services 74385 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:44:22,786 services 74385 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:44:22,787 services 74385 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 11:44:22,853 services 74385 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:44:22,854 financial_advisor 74385 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 11:44:34,698 services 74385 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:44:35,972 services 74385 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:44:47,152 services 74385 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:44:47,955 services 74385 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:44:47,956 services 74385 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 11:44:48,027 services 74385 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:44:48,623 services 74385 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:44:49,248 financial_advisor 74385 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+WARNING 2025-09-15 11:46:08,713 ml_models 80344 140704326356864 LightGBM not available
+WARNING 2025-09-15 11:46:09,825 sentiment_analysis 80344 140704326356864 Transformers library not available
+WARNING 2025-09-15 11:46:09,826 sentiment_analysis 80344 140704326356864 Feedparser not available
+ERROR 2025-09-15 11:46:36,052 services 80344 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:46:36,859 services 80344 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:46:36,860 services 80344 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 11:46:37,071 services 80344 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:46:38,668 services 80344 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:46:50,817 services 80344 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:46:51,303 services 80344 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:47:02,110 services 80344 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:47:03,058 services 80344 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:47:03,060 services 80344 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 11:47:03,253 services 80344 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:47:03,282 services 80344 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:47:04,159 financial_advisor 80344 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 11:47:16,402 services 80344 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:47:17,397 services 80344 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:47:17,398 services 80344 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 11:47:17,508 services 80344 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:47:17,508 financial_advisor 80344 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 11:47:30,546 services 80344 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:47:30,735 services 80344 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:47:42,764 services 80344 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:47:43,338 services 80344 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:47:43,340 services 80344 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 11:47:43,480 services 80344 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:47:43,481 services 80344 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:47:44,319 financial_advisor 80344 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+WARNING 2025-09-15 11:49:34,549 ml_models 87749 140704326356864 LightGBM not available
+WARNING 2025-09-15 11:49:35,503 sentiment_analysis 87749 140704326356864 Transformers library not available
+WARNING 2025-09-15 11:49:35,503 sentiment_analysis 87749 140704326356864 Feedparser not available
+ERROR 2025-09-15 11:49:49,366 services 87749 140704326356864 Error getting coin ID for None: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:49:49,594 services 87749 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 11:49:49,598 services 87749 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 11:49:49,598 services 87749 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 11:49:49,900 services 87749 140704326356864 Error getting coin ID for None: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:49:50,116 services 87749 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 11:49:50,120 services 87749 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 11:49:50,121 services 87749 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 11:49:50,121 financial_advisor 87749 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 11:50:02,709 services 87749 140704326356864 Error getting coin ID for None: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:50:02,868 services 87749 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 11:50:02,872 services 87749 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 11:50:02,872 services 87749 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 11:50:02,973 services 87749 140704326356864 Error getting coin ID for None: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:50:03,211 services 87749 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 11:50:03,218 services 87749 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 11:50:03,218 services 87749 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 11:50:03,219 financial_advisor 87749 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 11:50:13,382 services 87749 140704326356864 Error getting coin ID for None: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:50:13,696 services 87749 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 11:50:13,700 services 87749 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 11:50:13,700 services 87749 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 11:50:15,968 services 87749 140704326356864 Error getting coin ID for None: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:50:16,225 services 87749 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 11:50:16,231 services 87749 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 11:50:16,231 services 87749 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 11:50:16,232 financial_advisor 87749 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 11:50:26,957 services 87749 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:50:28,551 services 87749 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:50:40,336 services 87749 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:50:40,900 services 87749 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:50:40,901 services 87749 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 11:50:41,035 services 87749 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:50:41,036 services 87749 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:50:51,612 services 87749 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:50:52,953 services 87749 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:51:03,100 services 87749 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:51:03,765 services 87749 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:51:03,766 services 87749 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 11:51:03,894 services 87749 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:51:06,034 services 87749 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:51:06,724 financial_advisor 87749 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 11:51:27,646 services 87749 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:51:28,379 services 87749 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:51:28,381 services 87749 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 11:51:28,435 services 87749 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:51:28,436 financial_advisor 87749 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 11:51:39,938 services 87749 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:51:41,190 services 87749 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:51:52,642 services 87749 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:51:53,308 services 87749 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 11:51:53,884 services 87749 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 11:51:53,885 services 87749 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 11:51:53,969 services 87749 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 11:51:53,969 financial_advisor 87749 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-15 11:56:10,827 basehttp 17561 123145373089792 "OPTIONS /api/stock_info/ HTTP/1.1" 200 0
+ERROR 2025-09-15 11:56:26,085 services 17561 123145373089792 Error fetching market data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 11:56:26,872 basehttp 17561 123145373089792 "POST /api/stock_info/ HTTP/1.1" 200 546
+INFO 2025-09-15 11:56:26,893 basehttp 17561 123145373089792 "OPTIONS /api/send_message/ HTTP/1.1" 200 0
+INFO 2025-09-15 11:56:29,157 basehttp 17561 123145373089792 "POST /api/send_message/ HTTP/1.1" 200 578
+INFO 2025-09-15 11:56:42,070 basehttp 17561 123145373089792 "POST /api/send_message/ HTTP/1.1" 200 588
+WARNING 2025-09-15 12:03:39,755 ml_models 18083 140704326356864 LightGBM not available
+WARNING 2025-09-15 12:03:41,266 sentiment_analysis 18083 140704326356864 Transformers library not available
+WARNING 2025-09-15 12:03:41,266 sentiment_analysis 18083 140704326356864 Feedparser not available
+ERROR 2025-09-15 12:03:44,390 services 18083 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 12:03:44,592 services 18083 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 12:03:44,606 services 18083 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 12:03:44,607 services 18083 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 12:03:44,607 services 18083 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 12:03:44,865 services 18083 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 12:03:44,897 services 18083 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 12:03:44,918 services 18083 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 12:03:56,271 services 18083 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:03:57,756 services 18083 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:04:08,558 services 18083 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:04:10,875 services 18083 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:04:11,495 services 18083 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 12:04:11,496 services 18083 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 12:04:11,604 services 18083 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 12:04:21,300 services 18083 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:04:32,140 services 18083 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:04:32,940 services 18083 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 12:04:32,941 services 18083 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 12:04:32,996 services 18083 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 12:04:32,997 financial_advisor 18083 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+WARNING 2025-09-15 12:06:19,097 ml_models 23807 140704326356864 LightGBM not available
+WARNING 2025-09-15 12:06:20,062 sentiment_analysis 23807 140704326356864 Transformers library not available
+WARNING 2025-09-15 12:06:20,063 sentiment_analysis 23807 140704326356864 Feedparser not available
+ERROR 2025-09-15 12:06:33,082 services 23807 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 12:06:33,263 services 23807 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 12:06:33,272 services 23807 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 12:06:33,272 services 23807 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 12:06:35,807 services 23807 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 12:06:36,100 services 23807 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 12:06:36,113 services 23807 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 12:06:36,113 services 23807 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 12:06:47,085 services 23807 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:06:47,321 services 23807 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:06:58,768 services 23807 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:06:59,400 services 23807 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:06:59,967 services 23807 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 12:06:59,968 services 23807 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 12:07:00,176 services 23807 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 12:07:13,651 services 23807 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 12:07:16,525 services 23807 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 12:07:16,526 services 23807 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 12:07:16,644 services 23807 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 12:07:16,645 financial_advisor 23807 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-15 12:26:55,846 basehttp 17561 123145373089792 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-15 12:26:58,207 basehttp 17561 123145373089792 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-15 12:27:01,705 basehttp 17561 123145373089792 "GET /api/chat_sessions/ HTTP/1.1" 200 1586
+INFO 2025-09-15 12:27:15,134 basehttp 17561 123145373089792 "POST /api/send_message/ HTTP/1.1" 200 580
+ERROR 2025-09-15 12:27:59,279 services 17561 123145373089792 Error fetching market data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 12:28:00,445 basehttp 17561 123145373089792 "POST /api/stock_info/ HTTP/1.1" 200 546
+INFO 2025-09-15 12:28:03,178 basehttp 17561 123145373089792 "POST /api/send_message/ HTTP/1.1" 200 578
+WARNING 2025-09-15 13:04:44,976 ml_models 95203 140704326356864 LightGBM not available
+WARNING 2025-09-15 13:04:46,698 sentiment_analysis 95203 140704326356864 Transformers library not available
+WARNING 2025-09-15 13:04:46,698 sentiment_analysis 95203 140704326356864 Feedparser not available
+ERROR 2025-09-15 13:05:03,384 services 95203 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 13:05:04,260 services 95203 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 13:05:04,260 services 95203 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 13:05:04,462 services 95203 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 13:05:04,463 services 95203 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+WARNING 2025-09-15 13:12:44,003 ml_models 11544 140704326356864 LightGBM not available
+WARNING 2025-09-15 13:12:49,816 sentiment_analysis 11544 140704326356864 Transformers library not available
+WARNING 2025-09-15 13:12:49,817 sentiment_analysis 11544 140704326356864 Feedparser not available
+ERROR 2025-09-15 13:13:12,567 services 11544 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 13:13:15,383 services 11544 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 13:13:16,268 services 11544 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 13:13:16,270 services 11544 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 13:13:16,479 services 11544 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+WARNING 2025-09-15 13:15:06,537 log 17561 123145373089792 Not Found: /api/analysis/financial-advisor/
+WARNING 2025-09-15 13:15:06,541 basehttp 17561 123145373089792 "POST /api/analysis/financial-advisor/ HTTP/1.1" 404 179
+WARNING 2025-09-15 13:15:29,280 log 17561 123145373089792 Not Found: /api/analysis/financial-advisor/
+WARNING 2025-09-15 13:15:29,281 basehttp 17561 123145373089792 "POST /api/analysis/financial-advisor/ HTTP/1.1" 404 179
+WARNING 2025-09-15 13:15:51,882 log 17561 123145373089792 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-15 13:15:51,883 basehttp 17561 123145373089792 "POST /api/analysis/advisor/ HTTP/1.1" 401 183
+WARNING 2025-09-15 13:16:04,088 log 17561 123145373089792 Bad Request: /api/auth/login/
+WARNING 2025-09-15 13:16:04,089 basehttp 17561 123145373089792 "POST /api/auth/login/ HTTP/1.1" 400 37
+INFO 2025-09-15 13:16:18,488 basehttp 17561 123145373089792 "POST /api/auth/login/ HTTP/1.1" 200 802
+ERROR 2025-09-15 13:16:42,124 services 17561 123145373089792 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 13:16:44,289 services 17561 123145373089792 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 13:16:55,264 services 17561 123145373089792 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 13:16:55,951 services 17561 123145373089792 CoinGecko historical API error: 401
+INFO 2025-09-15 13:16:55,952 services 17561 123145373089792 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 13:16:56,113 services 17561 123145373089792 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 13:16:56,117 services 17561 123145373089792 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-15 13:16:56,864 basehttp 17561 123145373089792 "POST /api/analysis/advisor/ HTTP/1.1" 200 1200
+INFO 2025-09-15 13:17:17,931 autoreload 17561 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/question_parser.py changed, reloading.
+INFO 2025-09-15 13:17:20,808 autoreload 21419 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 13:17:29,891 ml_models 21419 123145438441472 LightGBM not available
+WARNING 2025-09-15 13:17:30,627 sentiment_analysis 21419 123145438441472 Transformers library not available
+WARNING 2025-09-15 13:17:30,628 sentiment_analysis 21419 123145438441472 Feedparser not available
+INFO 2025-09-15 14:03:31,527 basehttp 21419 123145458450432 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+WARNING 2025-09-15 14:03:31,634 log 21419 123145458450432 Unauthorized: /api/auth/profile/
+WARNING 2025-09-15 14:03:31,635 basehttp 21419 123145458450432 "GET /api/auth/profile/ HTTP/1.1" 401 183
+INFO 2025-09-15 14:03:43,056 basehttp 21419 123145458450432 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-15 14:03:45,547 basehttp 21419 123145458450432 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-15 14:03:46,634 basehttp 21419 123145458450432 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+INFO 2025-09-15 14:03:50,817 basehttp 21419 123145458450432 "GET /api/chat_sessions/ HTTP/1.1" 200 2098
+INFO 2025-09-15 14:57:26,865 basehttp 21419 123145458450432 "OPTIONS /api/send_message/ HTTP/1.1" 200 0
+INFO 2025-09-15 14:57:29,503 basehttp 21419 123145458450432 "POST /api/send_message/ HTTP/1.1" 200 580
+INFO 2025-09-15 14:58:49,162 basehttp 21419 123145475239936 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 14:58:50,844 basehttp 21419 123145475239936 "OPTIONS /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 200 0
+INFO 2025-09-15 14:58:50,871 basehttp 21419 123145458450432 "GET /api/chat_sessions/ HTTP/1.1" 200 2099
+INFO 2025-09-15 14:58:52,591 basehttp 21419 123145475239936 "GET /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 200 326
+INFO 2025-09-15 14:58:54,614 basehttp 21419 123145475239936 "OPTIONS /api/analysis/advisor/ HTTP/1.1" 200 0
+ERROR 2025-09-15 14:59:07,907 services 21419 123145475239936 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 14:59:09,755 services 21419 123145475239936 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 14:59:10,493 services 21419 123145475239936 CoinGecko historical API error: 401
+INFO 2025-09-15 14:59:10,493 services 21419 123145475239936 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 14:59:10,612 services 21419 123145475239936 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+INFO 2025-09-15 14:59:10,614 basehttp 21419 123145475239936 "POST /api/analysis/advisor/ HTTP/1.1" 200 1443
+WARNING 2025-09-15 14:59:38,203 log 21419 123145475239936 Bad Request: /api/analysis/advisor/
+WARNING 2025-09-15 14:59:38,209 basehttp 21419 123145475239936 "POST /api/analysis/advisor/ HTTP/1.1" 400 191
+WARNING 2025-09-15 14:59:53,763 log 21419 123145475239936 Bad Request: /api/analysis/advisor/
+WARNING 2025-09-15 14:59:53,782 basehttp 21419 123145475239936 "POST /api/analysis/advisor/ HTTP/1.1" 400 191
+INFO 2025-09-15 15:00:00,413 autoreload 21419 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/question_parser.py changed, reloading.
+INFO 2025-09-15 15:00:04,197 autoreload 33220 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 15:00:13,024 ml_models 33220 123145363730432 LightGBM not available
+WARNING 2025-09-15 15:00:14,322 sentiment_analysis 33220 123145363730432 Transformers library not available
+WARNING 2025-09-15 15:00:14,322 sentiment_analysis 33220 123145363730432 Feedparser not available
+INFO 2025-09-15 15:00:29,691 basehttp 33220 123145383739392 "GET /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 200 326
+WARNING 2025-09-15 15:02:15,570 ml_models 37684 140704326356864 LightGBM not available
+WARNING 2025-09-15 15:02:16,530 sentiment_analysis 37684 140704326356864 Transformers library not available
+WARNING 2025-09-15 15:02:16,531 sentiment_analysis 37684 140704326356864 Feedparser not available
+ERROR 2025-09-15 15:02:29,811 services 37684 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 15:02:30,569 services 37684 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 15:02:40,110 services 37684 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 15:02:40,112 services 37684 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 15:02:40,346 services 37684 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+INFO 2025-09-15 15:04:30,844 autoreload 33220 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/question_parser.py changed, reloading.
+INFO 2025-09-15 15:04:32,289 autoreload 42565 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 15:04:36,782 ml_models 42565 123145456566272 LightGBM not available
+WARNING 2025-09-15 15:04:37,342 sentiment_analysis 42565 123145456566272 Transformers library not available
+WARNING 2025-09-15 15:04:37,342 sentiment_analysis 42565 123145456566272 Feedparser not available
+WARNING 2025-09-15 15:05:31,249 log 42565 123145476575232 Unauthorized: /api/chat_sessions/
+WARNING 2025-09-15 15:05:31,250 basehttp 42565 123145476575232 "GET /api/chat_sessions/ HTTP/1.1" 401 183
+WARNING 2025-09-15 15:13:30,260 log 42565 123145476575232 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-15 15:13:30,269 basehttp 42565 123145476575232 "POST /api/analysis/advisor/ HTTP/1.1" 401 183
+WARNING 2025-09-15 15:13:39,711 log 42565 123145476575232 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-15 15:13:39,713 basehttp 42565 123145476575232 "POST /api/analysis/advisor/ HTTP/1.1" 401 183
+INFO 2025-09-15 15:13:53,252 basehttp 42565 123145476575232 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-15 15:13:56,799 basehttp 42565 123145476575232 "GET /api/chat_sessions/ HTTP/1.1" 200 2099
+INFO 2025-09-15 15:13:59,626 basehttp 42565 123145493364736 "GET /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 200 326
+ERROR 2025-09-15 15:14:14,633 services 42565 123145493364736 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 15:14:15,667 services 42565 123145493364736 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-15 15:14:16,586 services 42565 123145493364736 CoinGecko historical API error: 401
+INFO 2025-09-15 15:14:16,587 services 42565 123145493364736 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 15:14:16,802 services 42565 123145493364736 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+INFO 2025-09-15 15:14:16,804 basehttp 42565 123145493364736 "POST /api/analysis/advisor/ HTTP/1.1" 200 1445
+INFO 2025-09-15 15:16:22,226 autoreload 42565 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/financial_advisor.py changed, reloading.
+INFO 2025-09-15 15:16:24,699 autoreload 67336 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 15:16:33,014 ml_models 67336 123145462083584 LightGBM not available
+WARNING 2025-09-15 15:16:34,693 sentiment_analysis 67336 123145462083584 Transformers library not available
+WARNING 2025-09-15 15:16:34,694 sentiment_analysis 67336 123145462083584 Feedparser not available
+INFO 2025-09-15 15:17:08,223 basehttp 67336 123145482092544 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 15:17:10,761 basehttp 67336 123145498882048 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 15:17:12,570 basehttp 67336 123145482092544 "GET /api/chat_sessions/ HTTP/1.1" 200 2099
+INFO 2025-09-15 15:17:12,581 basehttp 67336 123145498882048 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 15:17:14,816 basehttp 67336 123145482092544 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 15:17:16,377 basehttp 67336 123145515671552 "GET /api/chat_sessions/ HTTP/1.1" 200 2099
+INFO 2025-09-15 15:17:16,530 basehttp 67336 123145498882048 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 15:17:19,340 basehttp 67336 123145498882048 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 15:17:21,104 basehttp 67336 123145482092544 "GET /api/chat_sessions/ HTTP/1.1" 200 2099
+INFO 2025-09-15 15:17:26,194 basehttp 67336 123145498882048 "GET /api/chat_sessions/ HTTP/1.1" 200 2099
+INFO 2025-09-15 15:17:30,390 basehttp 67336 123145482092544 "GET /api/chat_sessions/ HTTP/1.1" 200 2099
+INFO 2025-09-15 15:17:35,246 basehttp 67336 123145498882048 "GET /api/chat_sessions/ HTTP/1.1" 200 2099
+INFO 2025-09-15 15:18:23,535 autoreload 67336 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-15 15:18:25,778 autoreload 71549 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 15:18:31,867 ml_models 71549 123145353871360 LightGBM not available
+WARNING 2025-09-15 15:18:32,914 sentiment_analysis 71549 123145353871360 Transformers library not available
+WARNING 2025-09-15 15:18:32,914 sentiment_analysis 71549 123145353871360 Feedparser not available
+INFO 2025-09-15 15:18:54,099 autoreload 71549 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-15 15:18:55,935 autoreload 72592 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 15:19:00,999 ml_models 72592 123145394294784 LightGBM not available
+WARNING 2025-09-15 15:19:01,983 sentiment_analysis 72592 123145394294784 Transformers library not available
+WARNING 2025-09-15 15:19:01,983 sentiment_analysis 72592 123145394294784 Feedparser not available
+INFO 2025-09-15 15:26:30,285 autoreload 72592 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-15 15:26:31,631 autoreload 88011 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 15:26:35,044 ml_models 88011 140704326356864 LightGBM not available
+WARNING 2025-09-15 15:26:35,577 sentiment_analysis 88011 140704326356864 Transformers library not available
+WARNING 2025-09-15 15:26:35,578 sentiment_analysis 88011 140704326356864 Feedparser not available
+WARNING 2025-09-15 17:49:33,886 log 88011 123145573736448 Unauthorized: /api/analysis/suggestions/
+WARNING 2025-09-15 17:49:33,893 basehttp 88011 123145573736448 "GET /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 401 183
+WARNING 2025-09-15 17:49:43,364 log 88011 123145573736448 Unauthorized: /api/analysis/suggestions/
+WARNING 2025-09-15 17:49:43,365 basehttp 88011 123145573736448 "GET /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 401 183
+INFO 2025-09-15 17:49:56,996 basehttp 88011 123145573736448 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-15 17:49:58,988 basehttp 88011 123145573736448 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-15 17:49:59,099 basehttp 88011 123145573736448 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+INFO 2025-09-15 17:50:02,249 basehttp 88011 123145573736448 "GET /api/chat_sessions/ HTTP/1.1" 200 2099
+INFO 2025-09-15 17:50:16,530 basehttp 88011 123145573736448 "POST /api/send_message/ HTTP/1.1" 200 586
+INFO 2025-09-15 17:50:23,853 basehttp 88011 123145573736448 "GET /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 200 326
+INFO 2025-09-15 17:52:18,411 basehttp 88011 123145573736448 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2025-09-15 17:52:19,877 basehttp 88011 123145573736448 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 17:52:23,568 basehttp 88011 123145573736448 "GET /api/chat_sessions/ HTTP/1.1" 200 2618
+INFO 2025-09-15 17:56:23,946 basehttp 88011 123145573736448 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 17:56:26,705 basehttp 88011 123145573736448 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-15 17:56:30,352 basehttp 88011 123145590525952 "GET /api/chat_sessions/ HTTP/1.1" 200 2618
+INFO 2025-09-15 17:56:33,530 basehttp 88011 123145573736448 "GET /api/chat_sessions/ HTTP/1.1" 200 2618
+INFO 2025-09-15 18:00:55,122 basehttp 88011 123145573736448 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-15 18:00:58,553 basehttp 88011 123145573736448 "GET /api/chat_sessions/ HTTP/1.1" 200 2618
+INFO 2025-09-15 18:28:55,230 basehttp 88011 123145573736448 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-15 18:28:57,109 basehttp 88011 123145573736448 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-15 18:28:57,258 basehttp 88011 123145573736448 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+INFO 2025-09-15 18:29:00,524 basehttp 88011 123145573736448 "GET /api/chat_sessions/ HTTP/1.1" 200 2618
+INFO 2025-09-15 18:29:01,012 basehttp 88011 123145573736448 "OPTIONS /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 200 0
+INFO 2025-09-15 18:29:02,644 basehttp 88011 123145573736448 "GET /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 200 326
+WARNING 2025-09-15 19:43:11,494 log 88011 123145573736448 Unauthorized: /api/analysis/suggestions/
+WARNING 2025-09-15 19:43:11,495 basehttp 88011 123145573736448 "GET /api/analysis/suggestions/?symbol=BTC HTTP/1.1" 401 183
+WARNING 2025-09-15 21:01:43,592 ml_models 96943 140704326356864 LightGBM not available
+WARNING 2025-09-15 21:01:44,597 sentiment_analysis 96943 140704326356864 Transformers library not available
+WARNING 2025-09-15 21:01:44,599 sentiment_analysis 96943 140704326356864 Feedparser not available
+ERROR 2025-09-15 21:01:47,136 services 96943 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 21:01:47,376 services 96943 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 21:01:47,392 services 96943 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 21:01:47,392 services 96943 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 21:01:47,582 services 96943 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 21:01:47,714 services 96943 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 21:01:47,734 services 96943 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 21:01:47,734 services 96943 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 21:01:48,597 services 96943 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:01:48,607 services 96943 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 21:01:48,694 services 96943 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:01:50,004 services 96943 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:01:50,007 services 96943 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 21:01:50,036 services 96943 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:01:50,071 financial_advisor 96943 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 21:01:50,755 services 96943 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:01:50,756 services 96943 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 21:01:50,785 services 96943 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:01:51,529 services 96943 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:01:51,533 services 96943 140704326356864 CoinGecko historical data failed for ADA, trying CCXT
+ERROR 2025-09-15 21:01:51,556 services 96943 140704326356864 Error fetching CCXT historical data for ADA/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:01:51,981 financial_advisor 96943 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-15 21:03:26,141 autoreload 88011 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/question_parser.py changed, reloading.
+INFO 2025-09-15 21:03:28,111 autoreload 1363 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 21:03:32,913 ml_models 1363 140704326356864 LightGBM not available
+WARNING 2025-09-15 21:03:33,757 sentiment_analysis 1363 140704326356864 Transformers library not available
+WARNING 2025-09-15 21:03:33,757 sentiment_analysis 1363 140704326356864 Feedparser not available
+INFO 2025-09-15 21:05:17,126 basehttp 1363 123145403387904 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+WARNING 2025-09-15 21:05:17,214 log 1363 123145403387904 Unauthorized: /api/chat_sessions/
+WARNING 2025-09-15 21:05:17,216 basehttp 1363 123145403387904 "GET /api/chat_sessions/ HTTP/1.1" 401 183
+WARNING 2025-09-15 21:05:24,566 ml_models 5344 140704326356864 LightGBM not available
+WARNING 2025-09-15 21:05:25,330 sentiment_analysis 5344 140704326356864 Transformers library not available
+WARNING 2025-09-15 21:05:25,331 sentiment_analysis 5344 140704326356864 Feedparser not available
+ERROR 2025-09-15 21:05:27,406 services 5344 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 21:05:27,546 services 5344 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 21:05:27,554 services 5344 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 21:05:27,558 services 5344 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 21:05:27,559 services 5344 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 21:05:27,782 services 5344 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 21:05:27,801 services 5344 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 21:05:27,802 services 5344 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 21:05:28,462 services 5344 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:05:28,464 services 5344 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 21:05:28,551 services 5344 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:05:29,294 services 5344 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:05:29,295 services 5344 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 21:05:29,326 services 5344 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:05:29,380 financial_advisor 5344 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 21:05:29,937 services 5344 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:05:29,940 services 5344 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 21:05:29,967 services 5344 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:05:29,968 financial_advisor 5344 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 21:05:30,676 services 5344 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:05:30,677 services 5344 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 21:05:30,697 services 5344 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:05:31,013 services 5344 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 21:05:31,142 services 5344 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 21:05:31,153 services 5344 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 21:05:31,154 services 5344 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 21:05:31,157 services 5344 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 21:05:31,444 services 5344 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 21:05:31,461 services 5344 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 21:05:31,461 services 5344 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 21:05:31,462 financial_advisor 5344 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 21:05:32,135 services 5344 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:05:32,137 services 5344 140704326356864 CoinGecko historical data failed for ADA, trying CCXT
+ERROR 2025-09-15 21:05:32,157 services 5344 140704326356864 Error fetching CCXT historical data for ADA/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:05:32,158 financial_advisor 5344 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-15 21:09:53,616 autoreload 1363 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 21:09:55,367 autoreload 15173 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 21:10:00,395 ml_models 15173 140704326356864 LightGBM not available
+WARNING 2025-09-15 21:10:01,276 sentiment_analysis 15173 140704326356864 Transformers library not available
+WARNING 2025-09-15 21:10:01,276 sentiment_analysis 15173 140704326356864 Feedparser not available
+WARNING 2025-09-15 21:10:28,157 ml_models 16279 140704326356864 LightGBM not available
+WARNING 2025-09-15 21:10:29,001 sentiment_analysis 16279 140704326356864 Transformers library not available
+WARNING 2025-09-15 21:10:29,002 sentiment_analysis 16279 140704326356864 Feedparser not available
+ERROR 2025-09-15 21:10:31,411 services 16279 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 21:10:31,519 services 16279 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 21:10:31,530 services 16279 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 21:10:31,531 services 16279 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 21:10:31,531 services 16279 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 21:10:31,644 services 16279 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 21:10:31,653 services 16279 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 21:10:31,653 services 16279 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 21:10:32,534 services 16279 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:10:32,535 services 16279 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 21:10:32,634 services 16279 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:10:33,387 services 16279 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:10:33,389 services 16279 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 21:10:33,423 services 16279 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:10:33,789 financial_advisor 16279 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 21:10:34,439 services 16279 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:10:34,441 services 16279 140704326356864 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-15 21:10:34,460 services 16279 140704326356864 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:10:34,461 financial_advisor 16279 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 21:10:35,165 services 16279 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:10:35,166 services 16279 140704326356864 CoinGecko historical data failed for ETH, trying CCXT
+ERROR 2025-09-15 21:10:35,188 services 16279 140704326356864 Error fetching CCXT historical data for ETH/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:10:35,644 services 16279 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 21:10:35,748 services 16279 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 21:10:35,767 services 16279 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 21:10:35,769 services 16279 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 21:10:35,770 services 16279 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-15 21:10:35,880 services 16279 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-15 21:10:35,892 services 16279 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-15 21:10:35,892 services 16279 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-15 21:10:35,892 financial_advisor 16279 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-15 21:10:36,551 services 16279 140704326356864 CoinGecko historical API error: 401
+INFO 2025-09-15 21:10:36,573 services 16279 140704326356864 CoinGecko historical data failed for ADA, trying CCXT
+ERROR 2025-09-15 21:10:36,598 services 16279 140704326356864 Error fetching CCXT historical data for ADA/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+ERROR 2025-09-15 21:10:36,661 financial_advisor 16279 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+WARNING 2025-09-15 21:11:50,502 log 15173 123145584685056 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-15 21:11:50,503 basehttp 15173 123145584685056 "POST /api/analysis/advisor/ HTTP/1.1" 401 58
+INFO 2025-09-15 21:13:52,419 autoreload 15173 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-15 21:13:54,598 autoreload 23763 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-15 21:13:59,357 ml_models 23763 123145482260480 LightGBM not available
+WARNING 2025-09-15 21:14:00,238 sentiment_analysis 23763 123145482260480 Transformers library not available
+WARNING 2025-09-15 21:14:00,238 sentiment_analysis 23763 123145482260480 Feedparser not available
+INFO 2025-09-16 07:42:24,563 autoreload 23763 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/crypto/services.py changed, reloading.
+INFO 2025-09-16 07:42:27,546 autoreload 92483 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-16 07:42:36,553 ml_models 92483 123145433743360 LightGBM not available
+WARNING 2025-09-16 07:42:38,738 sentiment_analysis 92483 123145433743360 Transformers library not available
+WARNING 2025-09-16 07:42:38,739 sentiment_analysis 92483 123145433743360 Feedparser not available
+INFO 2025-09-16 07:43:21,327 basehttp 92483 123145453752320 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-16 07:43:23,314 basehttp 92483 123145453752320 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-16 07:43:23,577 basehttp 92483 123145453752320 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+INFO 2025-09-16 07:43:26,714 basehttp 92483 123145453752320 "GET /api/chat_sessions/ HTTP/1.1" 200 2618
+INFO 2025-09-16 07:43:39,858 basehttp 92483 123145453752320 "OPTIONS /api/send_message/ HTTP/1.1" 200 0
+INFO 2025-09-16 07:43:41,656 basehttp 92483 123145453752320 "POST /api/send_message/ HTTP/1.1" 200 592
+INFO 2025-09-16 07:43:52,064 basehttp 92483 123145453752320 "OPTIONS /api/chat_sessions/create/ HTTP/1.1" 200 0
+INFO 2025-09-16 07:43:53,986 basehttp 92483 123145453752320 "POST /api/chat_sessions/create/ HTTP/1.1" 201 206
+INFO 2025-09-16 07:43:54,898 basehttp 92483 123145470541824 "POST /api/chat_sessions/create/ HTTP/1.1" 201 206
+INFO 2025-09-16 07:43:56,052 basehttp 92483 123145487331328 "POST /api/chat_sessions/create/ HTTP/1.1" 201 207
+INFO 2025-09-16 07:43:56,201 basehttp 92483 123145504120832 "POST /api/chat_sessions/create/ HTTP/1.1" 201 207
+INFO 2025-09-16 07:44:15,452 basehttp 92483 123145453752320 "POST /api/send_message/ HTTP/1.1" 200 588
+INFO 2025-09-16 07:45:32,796 basehttp 92483 123145453752320 "GET /api/chat_sessions/ HTTP/1.1" 200 3630
+INFO 2025-09-16 07:46:03,961 basehttp 92483 123145453752320 "GET /api/chat_sessions/ HTTP/1.1" 200 3630
+INFO 2025-09-16 07:46:28,345 basehttp 92483 123145453752320 "GET /api/chat_sessions/ HTTP/1.1" 200 3630
+INFO 2025-09-16 07:48:04,041 basehttp 92483 123145453752320 "GET /api/chat_sessions/ HTTP/1.1" 200 3630
+WARNING 2025-09-16 07:48:28,125 log 92483 123145470541824 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-16 07:48:28,125 basehttp 92483 123145470541824 "POST /api/analysis/advisor/ HTTP/1.1" 401 58
+INFO 2025-09-16 07:48:48,983 basehttp 92483 123145453752320 "GET /api/chat_sessions/ HTTP/1.1" 200 3630
+INFO 2025-09-16 07:49:40,639 basehttp 92483 123145453752320 "GET /api/chat_sessions/ HTTP/1.1" 200 3630
+INFO 2025-09-16 07:50:05,927 basehttp 92483 123145453752320 "GET /api/chat_sessions/ HTTP/1.1" 200 3630
+INFO 2025-09-16 07:50:36,066 basehttp 92483 123145453752320 - Broken pipe from ('127.0.0.1', 61986)
+INFO 2025-09-16 08:24:59,076 basehttp 92483 123145453752320 "GET /api/chat_sessions/ HTTP/1.1" 200 3630
+INFO 2025-09-16 08:25:49,775 basehttp 92483 123145453752320 "GET /api/chat_sessions/ HTTP/1.1" 200 3630
+INFO 2025-09-16 08:26:19,086 basehttp 92483 123145453752320 "OPTIONS /api/analysis/advisor/ HTTP/1.1" 200 0
+WARNING 2025-09-16 08:26:20,979 log 92483 123145453752320 Bad Request: /api/analysis/advisor/
+WARNING 2025-09-16 08:26:20,980 basehttp 92483 123145453752320 "POST /api/analysis/advisor/ HTTP/1.1" 400 191
+WARNING 2025-09-16 08:26:32,197 log 92483 123145470541824 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-16 08:26:32,197 basehttp 92483 123145470541824 "POST /api/analysis/advisor/ HTTP/1.1" 401 58
+INFO 2025-09-16 08:27:14,334 autoreload 92483 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/question_parser.py changed, reloading.
+INFO 2025-09-16 08:27:16,537 autoreload 18156 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-16 08:27:22,765 ml_models 18156 123145420918784 LightGBM not available
+WARNING 2025-09-16 08:27:23,878 sentiment_analysis 18156 123145420918784 Transformers library not available
+WARNING 2025-09-16 08:27:23,879 sentiment_analysis 18156 123145420918784 Feedparser not available
+ERROR 2025-09-16 08:28:05,070 services 18156 123145440927744 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 08:28:05,855 services 18156 123145440927744 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 08:28:06,476 services 18156 123145440927744 CoinGecko historical API error: 401
+INFO 2025-09-16 08:28:06,478 services 18156 123145440927744 CoinGecko historical data failed for BTC, trying CCXT
+ERROR 2025-09-16 08:28:06,779 services 18156 123145440927744 Error fetching CCXT historical data for BTC/USDT: binance GET https://api.binance.com/api/v3/exchangeInfo
+INFO 2025-09-16 08:28:06,782 basehttp 18156 123145440927744 "POST /api/analysis/advisor/ HTTP/1.1" 200 1183
+INFO 2025-09-16 08:28:42,961 basehttp 18156 123145440927744 "POST /api/send_message/ HTTP/1.1" 200 783
+INFO 2025-09-16 08:29:15,113 autoreload 18156 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/question_parser.py changed, reloading.
+INFO 2025-09-16 08:29:16,444 autoreload 22349 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-16 08:29:20,437 ml_models 22349 123145355665408 LightGBM not available
+WARNING 2025-09-16 08:29:21,029 sentiment_analysis 22349 123145355665408 Transformers library not available
+WARNING 2025-09-16 08:29:21,029 sentiment_analysis 22349 123145355665408 Feedparser not available
+INFO 2025-09-16 08:33:22,880 basehttp 22349 123145375674368 "OPTIONS /api/trading/portfolio/ HTTP/1.1" 200 0
+INFO 2025-09-16 08:33:25,111 basehttp 22349 123145375674368 "GET /api/trading/portfolio/ HTTP/1.1" 200 52
+INFO 2025-09-16 08:33:25,129 basehttp 22349 123145375674368 "OPTIONS /api/trading/portfolio/summary/ HTTP/1.1" 200 0
+INFO 2025-09-16 08:33:27,739 basehttp 22349 123145375674368 "GET /api/trading/portfolio/summary/ HTTP/1.1" 200 160
+INFO 2025-09-16 08:33:27,748 basehttp 22349 123145375674368 "OPTIONS /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 0
+INFO 2025-09-16 08:33:30,200 basehttp 22349 123145375674368 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 2880
+INFO 2025-09-16 08:33:34,178 basehttp 22349 123145392463872 "GET /api/chat_sessions/ HTTP/1.1" 200 3812
+WARNING 2025-09-16 08:38:46,633 ml_models 41772 140704326356864 LightGBM not available
+WARNING 2025-09-16 08:38:47,634 sentiment_analysis 41772 140704326356864 Transformers library not available
+WARNING 2025-09-16 08:38:47,635 sentiment_analysis 41772 140704326356864 Feedparser not available
+ERROR 2025-09-16 08:38:51,920 services 41772 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-16 08:38:52,196 services 41772 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-16 08:38:52,206 services 41772 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-16 08:38:52,206 services 41772 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-16 08:38:52,207 services 41772 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-16 08:38:52,404 services 41772 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-16 08:38:52,412 services 41772 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-16 08:38:52,413 services 41772 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+WARNING 2025-09-16 09:01:12,647 log 22349 123145375674368 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-16 09:01:12,647 basehttp 22349 123145375674368 "POST /api/analysis/advisor/ HTTP/1.1" 401 183
+INFO 2025-09-16 09:01:18,711 basehttp 22349 123145375674368 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-16 09:01:23,857 basehttp 22349 123145375674368 "GET /api/chat_sessions/ HTTP/1.1" 200 3812
+ERROR 2025-09-16 09:01:25,992 services 22349 123145392463872 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-16 09:01:26,229 services 22349 123145392463872 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-16 09:01:26,240 services 22349 123145392463872 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-16 09:01:26,240 services 22349 123145392463872 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-16 09:01:26,241 services 22349 123145392463872 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-16 09:01:26,465 services 22349 123145392463872 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-16 09:01:26,473 services 22349 123145392463872 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-16 09:01:26,474 services 22349 123145392463872 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+INFO 2025-09-16 09:01:26,476 basehttp 22349 123145392463872 "POST /api/analysis/advisor/ HTTP/1.1" 200 3104
+INFO 2025-09-16 09:09:24,517 autoreload 22349 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/financial_advisor.py changed, reloading.
+INFO 2025-09-16 09:09:26,737 autoreload 6039 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-16 09:09:32,563 ml_models 6039 123145479254016 LightGBM not available
+WARNING 2025-09-16 09:09:33,642 sentiment_analysis 6039 123145479254016 Transformers library not available
+WARNING 2025-09-16 09:09:33,644 sentiment_analysis 6039 123145479254016 Feedparser not available
+WARNING 2025-09-16 09:12:08,129 ml_models 11462 140704326356864 LightGBM not available
+WARNING 2025-09-16 09:12:09,046 sentiment_analysis 11462 140704326356864 Transformers library not available
+WARNING 2025-09-16 09:12:09,046 sentiment_analysis 11462 140704326356864 Feedparser not available
+ERROR 2025-09-16 09:12:11,841 services 11462 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-16 09:12:12,285 services 11462 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-16 09:12:12,297 services 11462 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-16 09:12:12,297 services 11462 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-16 09:12:12,298 services 11462 140704326356864 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-16 09:12:12,516 services 11462 140704326356864 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-16 09:12:12,526 services 11462 140704326356864 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-16 09:12:12,527 services 11462 140704326356864 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-16 09:16:24,661 services 6039 123145499262976 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 09:16:25,751 services 6039 123145499262976 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 09:16:27,931 ml_models 6039 123145499262976 Model trained successfully. MAE: 0.0003, RMSE: 0.0005
+INFO 2025-09-16 09:16:27,976 basehttp 6039 123145499262976 "POST /api/analysis/advisor/ HTTP/1.1" 200 1498
+INFO 2025-09-16 09:21:03,948 autoreload 6039 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/response_generator.py changed, reloading.
+INFO 2025-09-16 09:21:06,049 autoreload 30256 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-16 09:21:12,431 ml_models 30256 123145498025984 LightGBM not available
+WARNING 2025-09-16 09:21:13,455 sentiment_analysis 30256 123145498025984 Transformers library not available
+WARNING 2025-09-16 09:21:13,456 sentiment_analysis 30256 123145498025984 Feedparser not available
+WARNING 2025-09-16 09:26:15,898 ml_models 40513 140704326356864 LightGBM not available
+WARNING 2025-09-16 09:26:17,149 sentiment_analysis 40513 140704326356864 Transformers library not available
+WARNING 2025-09-16 09:26:17,151 sentiment_analysis 40513 140704326356864 Feedparser not available
+ERROR 2025-09-16 09:26:31,624 services 40513 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 09:26:33,410 services 40513 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 09:26:37,338 ml_models 40513 140704326356864 Model trained successfully. MAE: 0.0004, RMSE: 0.0005
+ERROR 2025-09-16 09:36:48,207 services 30256 123145518034944 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 09:36:50,022 ml_models 30256 123145518034944 Model trained successfully. MAE: 0.0003, RMSE: 0.0005
+ERROR 2025-09-16 09:36:50,062 services 30256 123145518034944 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 09:36:50,957 basehttp 30256 123145518034944 "POST /api/analysis/advisor/ HTTP/1.1" 200 1485
+INFO 2025-09-16 09:45:14,570 basehttp 30256 123145518034944 "OPTIONS /api/stock_info/ HTTP/1.1" 200 0
+ERROR 2025-09-16 09:45:29,227 services 30256 123145518034944 Error fetching market data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 09:45:29,929 basehttp 30256 123145518034944 "POST /api/stock_info/ HTTP/1.1" 200 544
+INFO 2025-09-16 09:45:32,212 basehttp 30256 123145518034944 "POST /api/send_message/ HTTP/1.1" 200 601
+INFO 2025-09-16 09:46:29,524 basehttp 30256 123145518034944 "GET /api/trading/portfolio/ HTTP/1.1" 200 52
+INFO 2025-09-16 09:46:32,162 basehttp 30256 123145518034944 "GET /api/trading/portfolio/summary/ HTTP/1.1" 200 160
+ERROR 2025-09-16 09:46:46,501 services 30256 123145518034944 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 09:46:46,503 basehttp 30256 123145518034944 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 26
+INFO 2025-09-16 09:47:17,616 basehttp 30256 123145518034944 "GET /api/chat_sessions/ HTTP/1.1" 200 4149
+INFO 2025-09-16 09:47:40,742 autoreload 30256 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/question_parser.py changed, reloading.
+INFO 2025-09-16 09:47:44,283 autoreload 85109 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-16 09:47:49,502 ml_models 85109 140704326356864 LightGBM not available
+WARNING 2025-09-16 09:47:50,251 sentiment_analysis 85109 140704326356864 Transformers library not available
+WARNING 2025-09-16 09:47:50,252 sentiment_analysis 85109 140704326356864 Feedparser not available
+WARNING 2025-09-16 09:49:15,645 ml_models 88043 140704326356864 LightGBM not available
+WARNING 2025-09-16 09:49:17,157 sentiment_analysis 88043 140704326356864 Transformers library not available
+WARNING 2025-09-16 09:49:17,158 sentiment_analysis 88043 140704326356864 Feedparser not available
+ERROR 2025-09-16 09:49:33,332 services 88043 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 09:49:33,729 services 85109 123145406062592 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 09:49:35,030 services 85109 123145406062592 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 09:49:35,741 ml_models 88043 140704326356864 Model trained successfully. MAE: 0.0003, RMSE: 0.0005
+ERROR 2025-09-16 09:49:35,792 services 88043 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 09:49:37,071 financial_advisor 88043 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-16 09:49:47,993 ml_models 85109 123145406062592 Model trained successfully. MAE: 0.0003, RMSE: 0.0005
+ERROR 2025-09-16 09:49:48,041 financial_advisor 85109 123145406062592 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-16 09:49:48,044 basehttp 85109 123145406062592 "POST /api/analysis/advisor/ HTTP/1.1" 200 1323
+INFO 2025-09-16 09:50:23,066 autoreload 85109 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/question_parser.py changed, reloading.
+INFO 2025-09-16 09:50:28,170 autoreload 90695 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-16 09:50:35,684 ml_models 90695 123145355177984 LightGBM not available
+WARNING 2025-09-16 09:50:36,832 sentiment_analysis 90695 123145355177984 Transformers library not available
+WARNING 2025-09-16 09:50:36,833 sentiment_analysis 90695 123145355177984 Feedparser not available
+INFO 2025-09-16 09:51:21,006 basehttp 90695 123145375186944 "GET /api/chat_sessions/ HTTP/1.1" 200 4149
+WARNING 2025-09-16 10:01:11,047 ml_models 13273 140704326356864 LightGBM not available
+WARNING 2025-09-16 10:01:12,618 sentiment_analysis 13273 140704326356864 Transformers library not available
+WARNING 2025-09-16 10:01:12,620 sentiment_analysis 13273 140704326356864 Feedparser not available
+ERROR 2025-09-16 10:01:27,596 services 13273 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 10:01:32,703 ml_models 13273 140704326356864 Model trained successfully. MAE: 0.0003, RMSE: 0.0005
+ERROR 2025-09-16 10:01:32,774 services 13273 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 10:01:33,571 financial_advisor 13273 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+WARNING 2025-09-16 10:02:48,408 log 90695 123145375186944 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-16 10:02:48,409 basehttp 90695 123145375186944 "POST /api/analysis/advisor/ HTTP/1.1" 401 183
+INFO 2025-09-16 10:03:02,804 basehttp 90695 123145375186944 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-16 10:03:08,632 basehttp 90695 123145375186944 "GET /api/chat_sessions/ HTTP/1.1" 200 4149
+ERROR 2025-09-16 10:03:33,474 services 90695 123145375186944 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 10:03:36,832 services 90695 123145375186944 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 10:03:46,929 services 90695 123145375186944 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 10:03:49,376 services 90695 123145375186944 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 10:03:51,100 ml_models 90695 123145375186944 Model trained successfully. MAE: 0.0003, RMSE: 0.0005
+ERROR 2025-09-16 10:03:51,146 financial_advisor 90695 123145375186944 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-16 10:03:51,148 basehttp 90695 123145375186944 "POST /api/analysis/advisor/ HTTP/1.1" 200 1705
+INFO 2025-09-16 10:13:12,477 autoreload 90695 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/financial_advisor.py changed, reloading.
+INFO 2025-09-16 10:13:15,121 autoreload 38100 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-16 10:13:24,129 ml_models 38100 123145560825856 LightGBM not available
+WARNING 2025-09-16 10:13:25,259 sentiment_analysis 38100 123145560825856 Transformers library not available
+WARNING 2025-09-16 10:13:25,260 sentiment_analysis 38100 123145560825856 Feedparser not available
+WARNING 2025-09-16 10:18:33,805 ml_models 48373 140704326356864 LightGBM not available
+WARNING 2025-09-16 10:18:35,650 sentiment_analysis 48373 140704326356864 Transformers library not available
+WARNING 2025-09-16 10:18:35,650 sentiment_analysis 48373 140704326356864 Feedparser not available
+WARNING 2025-09-16 10:18:38,534 advanced_ml_stack 48373 140704326356864 LightGBM not available
+WARNING 2025-09-16 10:18:38,534 advanced_ml_stack 48373 140704326356864 CatBoost not available
+WARNING 2025-09-16 10:18:38,535 advanced_ml_stack 48373 140704326356864 NGBoost not available
+WARNING 2025-09-16 10:18:38,639 signal_stack 48373 140704326356864 FastText not available for language detection
+WARNING 2025-09-16 10:18:38,640 signal_stack 48373 140704326356864 Transformers library not available
+WARNING 2025-09-16 10:18:38,641 signal_stack 48373 140704326356864 Sentence-transformers not available
+WARNING 2025-09-16 10:18:40,798 signal_stack 48373 140704326356864 Scikit-learn not available
+INFO 2025-09-16 10:18:40,800 signal_stack 48373 140704326356864 Signal stack models loaded successfully
+ERROR 2025-09-16 10:18:52,833 services 48373 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 10:18:54,413 services 48373 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 10:19:23,343 ml_models 48373 140704326356864 Model trained successfully. MAE: 0.0004, RMSE: 0.0005
+INFO 2025-09-16 10:19:23,398 financial_advisor 48373 140704326356864 Using enhanced signal stack for ETH prediction over 3 days
+INFO 2025-09-16 10:19:23,399 advanced_ml_stack 48373 140704326356864 Generating comprehensive prediction for ETH over 3 days
+ERROR 2025-09-16 10:19:35,438 services 48373 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 10:19:42,380 signal_stack 48373 140704326356864 Generating enhanced prediction for ETH over 3 days
+INFO 2025-09-16 10:19:42,381 signal_stack 48373 140704326356864 Deduplication: 31 → 31 messages
+INFO 2025-09-16 10:19:42,383 signal_stack 48373 140704326356864 Ingestion complete: 40 raw → 31 clean messages
+ERROR 2025-09-16 10:19:42,410 signal_stack 48373 140704326356864 Error creating bucket features: integer division or modulo by zero
+INFO 2025-09-16 10:19:42,460 advanced_ml_stack 48373 140704326356864 Initialized 2 base models
+INFO 2025-09-16 10:19:42,460 advanced_ml_stack 48373 140704326356864 Initialized 3 quantile models
+ERROR 2025-09-16 10:20:42,393 financial_advisor 48373 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-16 10:21:15,597 ml_models 48373 140704326356864 Model trained successfully. MAE: 0.0004, RMSE: 0.0005
+INFO 2025-09-16 10:21:15,743 financial_advisor 48373 140704326356864 Using enhanced signal stack for BTC prediction over 7 days
+INFO 2025-09-16 10:21:15,743 advanced_ml_stack 48373 140704326356864 Generating comprehensive prediction for BTC over 7 days
+ERROR 2025-09-16 10:21:29,069 services 48373 140704326356864 Error getting coin ID for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 10:21:40,893 services 48373 140704326356864 Error fetching CoinGecko historical data for BTC: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 10:21:42,110 signal_stack 48373 140704326356864 Generating enhanced prediction for BTC over 7 days
+INFO 2025-09-16 10:21:42,113 signal_stack 48373 140704326356864 Deduplication: 31 → 31 messages
+INFO 2025-09-16 10:21:42,114 signal_stack 48373 140704326356864 Ingestion complete: 40 raw → 31 clean messages
+ERROR 2025-09-16 10:21:42,118 signal_stack 48373 140704326356864 Error creating bucket features: integer division or modulo by zero
+INFO 2025-09-16 10:21:42,159 advanced_ml_stack 48373 140704326356864 Initialized 2 base models
+INFO 2025-09-16 10:21:42,160 advanced_ml_stack 48373 140704326356864 Initialized 3 quantile models
+ERROR 2025-09-16 10:22:56,747 financial_advisor 48373 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+ERROR 2025-09-16 10:23:08,399 services 48373 140704326356864 Error getting coin ID for SOL: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 10:23:08,756 services 48373 140704326356864 Error getting coin ID for SOL: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 10:23:20,579 services 48373 140704326356864 Error fetching CoinGecko historical data for SOL: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 10:23:43,169 ml_models 48373 140704326356864 Model trained successfully. MAE: 0.0004, RMSE: 0.0006
+ERROR 2025-09-16 10:23:43,332 services 48373 140704326356864 Error fetching CoinGecko historical data for SOL: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 10:23:44,204 financial_advisor 48373 140704326356864 Using enhanced signal stack for SOL prediction over 5 days
+INFO 2025-09-16 10:23:44,204 advanced_ml_stack 48373 140704326356864 Generating comprehensive prediction for SOL over 5 days
+ERROR 2025-09-16 10:23:55,770 services 48373 140704326356864 Error getting coin ID for SOL: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 10:24:09,959 services 48373 140704326356864 Error fetching CoinGecko historical data for SOL: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 10:24:11,040 signal_stack 48373 140704326356864 Generating enhanced prediction for SOL over 5 days
+INFO 2025-09-16 10:24:11,042 signal_stack 48373 140704326356864 Deduplication: 31 → 31 messages
+INFO 2025-09-16 10:24:11,042 signal_stack 48373 140704326356864 Ingestion complete: 40 raw → 31 clean messages
+ERROR 2025-09-16 10:24:11,044 signal_stack 48373 140704326356864 Error creating bucket features: integer division or modulo by zero
+INFO 2025-09-16 10:24:11,064 advanced_ml_stack 48373 140704326356864 Initialized 2 base models
+INFO 2025-09-16 10:24:11,065 advanced_ml_stack 48373 140704326356864 Initialized 3 quantile models
+ERROR 2025-09-16 10:24:39,185 financial_advisor 48373 140704326356864 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-16 11:03:38,633 basehttp 38100 123145580834816 "OPTIONS /api/analysis/advisor/ HTTP/1.1" 200 0
+WARNING 2025-09-16 11:03:38,718 log 38100 123145580834816 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-16 11:03:38,720 basehttp 38100 123145580834816 "POST /api/analysis/advisor/ HTTP/1.1" 401 183
+INFO 2025-09-16 11:03:43,081 basehttp 38100 123145580834816 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-16 11:03:45,522 basehttp 38100 123145580834816 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-16 11:03:45,594 basehttp 38100 123145580834816 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+WARNING 2025-09-16 11:03:49,567 advanced_ml_stack 38100 123145597624320 LightGBM not available
+WARNING 2025-09-16 11:03:49,569 advanced_ml_stack 38100 123145597624320 CatBoost not available
+WARNING 2025-09-16 11:03:49,570 advanced_ml_stack 38100 123145597624320 NGBoost not available
+WARNING 2025-09-16 11:03:49,720 signal_stack 38100 123145597624320 FastText not available for language detection
+WARNING 2025-09-16 11:03:49,721 signal_stack 38100 123145597624320 Transformers library not available
+WARNING 2025-09-16 11:03:49,722 signal_stack 38100 123145597624320 Sentence-transformers not available
+WARNING 2025-09-16 11:03:49,797 signal_stack 38100 123145597624320 Scikit-learn not available
+INFO 2025-09-16 11:03:49,799 signal_stack 38100 123145597624320 Signal stack models loaded successfully
+INFO 2025-09-16 11:03:51,203 basehttp 38100 123145580834816 "GET /api/chat_sessions/ HTTP/1.1" 200 4149
+ERROR 2025-09-16 11:04:00,600 services 38100 123145597624320 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 11:04:03,224 services 38100 123145597624320 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 11:04:06,399 ml_models 38100 123145597624320 Model trained successfully. MAE: 0.0003, RMSE: 0.0005
+INFO 2025-09-16 11:04:06,445 financial_advisor 38100 123145597624320 Using enhanced signal stack for ETH prediction over 3 days
+INFO 2025-09-16 11:04:06,445 advanced_ml_stack 38100 123145597624320 Generating comprehensive prediction for ETH over 3 days
+ERROR 2025-09-16 11:04:20,025 services 38100 123145597624320 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 11:04:32,769 services 38100 123145597624320 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 11:04:33,601 signal_stack 38100 123145597624320 Generating enhanced prediction for ETH over 3 days
+INFO 2025-09-16 11:04:33,601 signal_stack 38100 123145597624320 Deduplication: 31 → 31 messages
+INFO 2025-09-16 11:04:33,602 signal_stack 38100 123145597624320 Ingestion complete: 40 raw → 31 clean messages
+ERROR 2025-09-16 11:04:33,605 signal_stack 38100 123145597624320 Error creating bucket features: integer division or modulo by zero
+INFO 2025-09-16 11:04:33,626 advanced_ml_stack 38100 123145597624320 Initialized 2 base models
+INFO 2025-09-16 11:04:33,627 advanced_ml_stack 38100 123145597624320 Initialized 3 quantile models
+ERROR 2025-09-16 11:04:43,560 financial_advisor 38100 123145597624320 Error generating recommendations: '>' not supported between instances of 'NoneType' and 'int'
+INFO 2025-09-16 11:04:43,566 basehttp 38100 123145597624320 "POST /api/analysis/advisor/ HTTP/1.1" 200 2108
+INFO 2025-09-16 11:17:29,687 signal_stack 38100 123145577615360 Signal stack models loaded successfully
+ERROR 2025-09-16 11:17:30,219 services 38100 123145577615360 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-16 11:17:30,440 services 38100 123145577615360 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-16 11:17:30,448 services 38100 123145577615360 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-16 11:17:30,448 services 38100 123145577615360 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+ERROR 2025-09-16 11:17:30,449 services 38100 123145577615360 Error getting coin ID for None: 'NoneType' object has no attribute 'upper'
+ERROR 2025-09-16 11:17:30,708 services 38100 123145577615360 Error getting coin ID for None (sync): 'NoneType' object has no attribute 'upper'
+INFO 2025-09-16 11:17:30,717 services 38100 123145577615360 CoinGecko historical data failed for None, trying CCXT
+ERROR 2025-09-16 11:17:30,717 services 38100 123145577615360 Error fetching CCXT historical data for None: argument of type 'NoneType' is not iterable
+INFO 2025-09-16 11:17:30,719 basehttp 38100 123145577615360 "POST /api/analysis/advisor/ HTTP/1.1" 200 3843
+INFO 2025-09-16 11:19:24,744 autoreload 38100 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/financial_advisor.py changed, reloading.
+INFO 2025-09-16 11:19:27,207 autoreload 75285 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-16 11:19:32,909 ml_models 75285 140704326356864 LightGBM not available
+WARNING 2025-09-16 11:19:33,895 sentiment_analysis 75285 140704326356864 Transformers library not available
+WARNING 2025-09-16 11:19:33,895 sentiment_analysis 75285 140704326356864 Feedparser not available
+WARNING 2025-09-16 11:28:00,402 ml_models 92833 140704326356864 LightGBM not available
+WARNING 2025-09-16 11:28:02,243 sentiment_analysis 92833 140704326356864 Transformers library not available
+WARNING 2025-09-16 11:28:02,243 sentiment_analysis 92833 140704326356864 Feedparser not available
+WARNING 2025-09-16 11:28:05,454 advanced_ml_stack 92833 140704326356864 LightGBM not available
+WARNING 2025-09-16 11:28:05,454 advanced_ml_stack 92833 140704326356864 CatBoost not available
+WARNING 2025-09-16 11:28:05,455 advanced_ml_stack 92833 140704326356864 NGBoost not available
+WARNING 2025-09-16 11:28:05,522 signal_stack 92833 140704326356864 FastText not available for language detection
+WARNING 2025-09-16 11:28:05,522 signal_stack 92833 140704326356864 Transformers library not available
+WARNING 2025-09-16 11:28:05,522 signal_stack 92833 140704326356864 Sentence-transformers not available
+WARNING 2025-09-16 11:28:05,584 signal_stack 92833 140704326356864 Scikit-learn not available
+INFO 2025-09-16 11:30:09,781 basehttp 75285 123145519775744 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-16 11:30:15,691 basehttp 75285 123145519775744 "GET /api/chat_sessions/ HTTP/1.1" 200 4149
+WARNING 2025-09-16 11:30:22,844 advanced_ml_stack 75285 123145519775744 LightGBM not available
+WARNING 2025-09-16 11:30:22,845 advanced_ml_stack 75285 123145519775744 CatBoost not available
+WARNING 2025-09-16 11:30:22,845 advanced_ml_stack 75285 123145519775744 NGBoost not available
+WARNING 2025-09-16 11:30:22,906 signal_stack 75285 123145519775744 FastText not available for language detection
+WARNING 2025-09-16 11:30:22,906 signal_stack 75285 123145519775744 Transformers library not available
+WARNING 2025-09-16 11:30:22,907 signal_stack 75285 123145519775744 Sentence-transformers not available
+WARNING 2025-09-16 11:30:22,935 signal_stack 75285 123145519775744 Scikit-learn not available
+WARNING 2025-09-16 11:30:22,953 enhanced_response_generator 75285 123145519775744 Matplotlib/Seaborn not available for plotting
+INFO 2025-09-16 11:30:22,953 signal_stack 75285 123145519775744 Signal stack models loaded successfully
+ERROR 2025-09-16 11:30:34,364 services 75285 123145519775744 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 11:30:36,844 ml_models 75285 123145519775744 Model trained successfully. MAE: 0.0003, RMSE: 0.0005
+ERROR 2025-09-16 11:30:36,889 services 75285 123145519775744 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 11:30:37,684 basehttp 75285 123145519775744 "POST /api/analysis/advisor/ HTTP/1.1" 200 1458
+INFO 2025-09-16 11:31:05,486 basehttp 75285 123145519775744 "OPTIONS /api/send_message/ HTTP/1.1" 200 0
+INFO 2025-09-16 11:31:08,577 basehttp 75285 123145519775744 "POST /api/send_message/ HTTP/1.1" 200 573
+ERROR 2025-09-16 11:31:46,692 services 75285 123145519775744 Error fetching market data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 11:31:47,579 basehttp 75285 123145519775744 "POST /api/stock_info/ HTTP/1.1" 200 543
+INFO 2025-09-16 11:31:50,050 basehttp 75285 123145519775744 "POST /api/send_message/ HTTP/1.1" 200 601
+INFO 2025-09-16 11:33:39,302 basehttp 75285 123145519775744 "GET /api/chat_sessions/ HTTP/1.1" 200 4149
+INFO 2025-09-16 11:33:55,218 autoreload 75285 140704326356864 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/question_parser.py changed, reloading.
+INFO 2025-09-16 11:33:56,990 autoreload 6095 140704326356864 Watching for file changes with StatReloader
+WARNING 2025-09-16 11:34:01,819 ml_models 6095 123145490915328 LightGBM not available
+WARNING 2025-09-16 11:34:02,686 sentiment_analysis 6095 123145490915328 Transformers library not available
+WARNING 2025-09-16 11:34:02,687 sentiment_analysis 6095 123145490915328 Feedparser not available
+WARNING 2025-09-16 11:35:46,685 ml_models 9861 140704326356864 LightGBM not available
+WARNING 2025-09-16 11:35:47,319 sentiment_analysis 9861 140704326356864 Transformers library not available
+WARNING 2025-09-16 11:35:47,320 sentiment_analysis 9861 140704326356864 Feedparser not available
+WARNING 2025-09-16 11:35:48,905 advanced_ml_stack 9861 140704326356864 LightGBM not available
+WARNING 2025-09-16 11:35:48,905 advanced_ml_stack 9861 140704326356864 CatBoost not available
+WARNING 2025-09-16 11:35:48,906 advanced_ml_stack 9861 140704326356864 NGBoost not available
+WARNING 2025-09-16 11:35:48,962 signal_stack 9861 140704326356864 FastText not available for language detection
+WARNING 2025-09-16 11:35:48,963 signal_stack 9861 140704326356864 Transformers library not available
+WARNING 2025-09-16 11:35:48,964 signal_stack 9861 140704326356864 Sentence-transformers not available
+WARNING 2025-09-16 11:35:48,987 signal_stack 9861 140704326356864 Scikit-learn not available
+WARNING 2025-09-16 11:35:48,991 enhanced_response_generator 9861 140704326356864 Matplotlib/Seaborn not available for plotting
+INFO 2025-09-16 11:35:48,991 signal_stack 9861 140704326356864 Signal stack models loaded successfully
+INFO 2025-09-16 11:35:52,272 ml_models 9861 140704326356864 Model trained successfully. MAE: 0.0003, RMSE: 0.0005
+INFO 2025-09-16 11:35:52,349 financial_advisor 9861 140704326356864 Using enhanced signal stack for ETH prediction over 3 days
+INFO 2025-09-16 11:35:52,349 advanced_ml_stack 9861 140704326356864 Generating comprehensive prediction for ETH over 3 days
+ERROR 2025-09-16 11:36:04,612 services 9861 140704326356864 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 11:36:17,096 services 9861 140704326356864 Error fetching CoinGecko historical data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 11:36:18,353 signal_stack 9861 140704326356864 Generating enhanced prediction for ETH over 3 days
+INFO 2025-09-16 11:36:18,354 signal_stack 9861 140704326356864 Deduplication: 31 → 31 messages
+INFO 2025-09-16 11:36:18,354 signal_stack 9861 140704326356864 Ingestion complete: 40 raw → 31 clean messages
+ERROR 2025-09-16 11:36:18,358 signal_stack 9861 140704326356864 Error creating bucket features: integer division or modulo by zero
+INFO 2025-09-16 11:36:18,378 advanced_ml_stack 9861 140704326356864 Initialized 2 base models
+INFO 2025-09-16 11:36:18,378 advanced_ml_stack 9861 140704326356864 Initialized 3 quantile models
+INFO 2025-09-16 11:37:25,924 basehttp 6095 123145510924288 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-16 11:37:31,369 basehttp 6095 123145510924288 "GET /api/chat_sessions/ HTTP/1.1" 200 4149
+ERROR 2025-09-16 11:37:49,738 services 6095 123145510924288 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 11:38:01,174 services 6095 123145510924288 Error fetching market data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 11:38:01,953 basehttp 6095 123145510924288 "POST /api/stock_info/ HTTP/1.1" 200 543
+INFO 2025-09-16 11:38:04,819 basehttp 6095 123145510924288 "POST /api/send_message/ HTTP/1.1" 200 595
+ERROR 2025-09-16 11:38:40,559 services 6095 123145510924288 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 11:38:54,088 services 6095 123145510924288 Error fetching market data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 11:38:55,041 basehttp 6095 123145510924288 "POST /api/stock_info/ HTTP/1.1" 200 543
+INFO 2025-09-16 11:38:57,654 basehttp 6095 123145510924288 "POST /api/send_message/ HTTP/1.1" 200 595
+ERROR 2025-09-16 11:39:56,456 services 6095 123145510924288 Error getting coin ID for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+ERROR 2025-09-16 11:40:06,281 services 6095 123145510924288 Error fetching market data for ETH: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 11:40:07,082 basehttp 6095 123145510924288 "POST /api/stock_info/ HTTP/1.1" 200 545
+INFO 2025-09-16 11:40:10,576 basehttp 6095 123145510924288 "POST /api/send_message/ HTTP/1.1" 200 591
+INFO 2025-09-16 12:21:30,560 basehttp 6095 123145510924288 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2025-09-16 12:21:32,573 basehttp 6095 123145510924288 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-16 12:21:41,122 basehttp 6095 123145510924288 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:27:12,992 basehttp 6095 123145510924288 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-16 12:27:20,880 basehttp 6095 123145510924288 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:27:22,148 basehttp 6095 123145510924288 "OPTIONS /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 0
+INFO 2025-09-16 12:27:25,557 basehttp 6095 123145510924288 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 2869
+INFO 2025-09-16 12:42:28,892 basehttp 6095 123145510924288 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2025-09-16 12:42:30,881 basehttp 6095 123145510924288 "GET /api/auth/profile/ HTTP/1.1" 200 242
+INFO 2025-09-16 12:42:31,038 basehttp 6095 123145510924288 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+INFO 2025-09-16 12:42:36,659 basehttp 6095 123145510924288 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:42:39,831 basehttp 6095 123145510924288 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-16 12:42:41,805 basehttp 6095 123145510924288 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-16 12:42:44,933 basehttp 6095 123145545576448 "OPTIONS /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 0
+INFO 2025-09-16 12:42:47,022 basehttp 6095 123145510924288 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:42:47,544 basehttp 6095 123145545576448 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 2869
+WARNING 2025-09-16 12:44:11,980 log 6095 123145510924288 Bad Request: /api/auth/login/
+WARNING 2025-09-16 12:44:11,984 log 6095 123145562365952 Bad Request: /api/auth/login/
+WARNING 2025-09-16 12:44:11,991 basehttp 6095 123145510924288 "POST /api/auth/login/ HTTP/1.1" 400 86
+WARNING 2025-09-16 12:44:11,992 log 6095 123145579155456 Bad Request: /api/auth/login/
+WARNING 2025-09-16 12:44:11,996 basehttp 6095 123145562365952 "POST /api/auth/login/ HTTP/1.1" 400 86
+WARNING 2025-09-16 12:44:12,002 log 6095 123145595944960 Bad Request: /api/auth/login/
+WARNING 2025-09-16 12:44:12,004 basehttp 6095 123145579155456 "POST /api/auth/login/ HTTP/1.1" 400 86
+WARNING 2025-09-16 12:44:12,010 basehttp 6095 123145595944960 "POST /api/auth/login/ HTTP/1.1" 400 86
+INFO 2025-09-16 12:44:14,120 basehttp 6095 123145545576448 "POST /api/auth/login/ HTTP/1.1" 200 789
+WARNING 2025-09-16 12:44:14,873 log 6095 123145579155456 Bad Request: /api/auth/login/
+WARNING 2025-09-16 12:44:14,876 log 6095 123145562365952 Bad Request: /api/auth/login/
+WARNING 2025-09-16 12:44:14,879 log 6095 123145510924288 Bad Request: /api/auth/login/
+WARNING 2025-09-16 12:44:14,880 basehttp 6095 123145579155456 "POST /api/auth/login/ HTTP/1.1" 400 86
+WARNING 2025-09-16 12:44:14,882 basehttp 6095 123145562365952 "POST /api/auth/login/ HTTP/1.1" 400 86
+WARNING 2025-09-16 12:44:14,883 basehttp 6095 123145510924288 "POST /api/auth/login/ HTTP/1.1" 400 86
+INFO 2025-09-16 12:44:17,031 basehttp 6095 123145595944960 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-16 12:44:19,404 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+WARNING 2025-09-16 12:44:20,771 log 6095 123145510924288 Bad Request: /api/auth/login/
+WARNING 2025-09-16 12:44:20,773 log 6095 123145562365952 Bad Request: /api/auth/login/
+WARNING 2025-09-16 12:44:20,774 basehttp 6095 123145510924288 "POST /api/auth/login/ HTTP/1.1" 400 86
+WARNING 2025-09-16 12:44:20,778 basehttp 6095 123145562365952 "POST /api/auth/login/ HTTP/1.1" 400 86
+INFO 2025-09-16 12:44:22,848 basehttp 6095 123145545576448 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-16 12:44:24,510 basehttp 6095 123145595944960 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:44:29,557 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+ERROR 2025-09-16 12:44:50,102 services 6095 123145545576448 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 12:44:50,103 basehttp 6095 123145545576448 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 26
+ERROR 2025-09-16 12:45:03,774 services 6095 123145595944960 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 12:45:03,776 basehttp 6095 123145595944960 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 26
+ERROR 2025-09-16 12:45:09,688 services 6095 123145545576448 Error fetching top cryptos: Cannot connect to host api.coingecko.com:443 ssl:default [Timeout while contacting DNS servers]
+INFO 2025-09-16 12:45:09,692 basehttp 6095 123145545576448 "GET /api/crypto/top/?limit=10&vs_currency=USD HTTP/1.1" 200 26
+INFO 2025-09-16 12:47:53,341 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:48:00,328 basehttp 6095 123145595944960 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:48:05,345 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:48:32,106 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:48:37,921 basehttp 6095 123145595944960 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:48:43,317 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:49:14,451 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:49:19,850 basehttp 6095 123145595944960 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:49:24,901 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:49:45,994 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:49:51,294 basehttp 6095 123145595944960 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:49:56,520 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:50:17,302 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:50:23,272 basehttp 6095 123145595944960 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-16 12:50:29,219 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
