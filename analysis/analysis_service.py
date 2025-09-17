@@ -50,23 +50,39 @@ class TradingAnalysisService:
             if not historical_data or 'error' in historical_data:
                 return {'error': f'Could not fetch historical data for {symbol}'}
             
-            # Convert to DataFrame - handle the CoinGecko format
+            # Convert to DataFrame - handle both CoinGecko and CCXT formats
             data = historical_data['data']
+            source = historical_data.get('source', 'coingecko')
+            
             if isinstance(data, dict) and 'timestamps' in data:
-                # CoinGecko format: separate arrays for timestamps, closes, volumes, etc.
-                df = pd.DataFrame({
-                    'timestamp': data['timestamps'],
-                    'close': data['closes'],
-                    'volume': data.get('volumes', [0] * len(data['closes'])),
-                    'market_cap': data.get('market_caps', [0] * len(data['closes']))
-                })
-                # Add OHLC data (using close as approximation for open, high, low)
-                df['open'] = df['close'].shift(1).fillna(df['close'])
-                df['high'] = df['close']  # Simplified - would need actual high data
-                df['low'] = df['close']   # Simplified - would need actual low data
+                # Check if we have full OHLCV data (from CCXT) or just close data (from CoinGecko)
+                if 'opens' in data and 'highs' in data and 'lows' in data:
+                    # Full OHLCV data from CCXT - use it directly
+                    df = pd.DataFrame({
+                        'timestamp': data['timestamps'],
+                        'open': data['opens'],
+                        'high': data['highs'],
+                        'low': data['lows'],
+                        'close': data['closes'],
+                        'volume': data['volumes']
+                    })
+                    logger.info(f"Using full OHLCV data from {source} for {symbol}")
+                else:
+                    # CoinGecko format: only close prices and volumes
+                    df = pd.DataFrame({
+                        'timestamp': data['timestamps'],
+                        'close': data['closes'],
+                        'volume': data.get('volumes', [0] * len(data['closes'])),
+                        'market_cap': data.get('market_caps', [0] * len(data['closes']))
+                    })
+                    # Add OHLC data (using close as approximation)
+                    df['open'] = df['close'].shift(1).fillna(df['close'])
+                    df['high'] = df['close'] * 1.001  # Add small variance for high
+                    df['low'] = df['close'] * 0.999   # Add small variance for low
+                    logger.info(f"Using approximated OHLC data from {source} for {symbol}")
             else:
-                # Standard OHLCV format
-                df = pd.DataFrame(data)
+                # Standard OHLCV format (list of lists)
+                df = pd.DataFrame(data, columns=['timestamp', 'open', 'high', 'low', 'close', 'volume'])
             
             if len(df) == 0:
                 return {'error': 'No historical data available'}
@@ -252,23 +268,39 @@ class TradingAnalysisService:
             if not historical_data or 'error' in historical_data:
                 return {'error': f'Could not fetch historical data for {symbol}'}
             
-            # Convert to DataFrame - handle the CoinGecko format
+            # Convert to DataFrame - handle both CoinGecko and CCXT formats
             data = historical_data['data']
+            source = historical_data.get('source', 'coingecko')
+            
             if isinstance(data, dict) and 'timestamps' in data:
-                # CoinGecko format: separate arrays for timestamps, closes, volumes, etc.
-                df = pd.DataFrame({
-                    'timestamp': data['timestamps'],
-                    'close': data['closes'],
-                    'volume': data.get('volumes', [0] * len(data['closes'])),
-                    'market_cap': data.get('market_caps', [0] * len(data['closes']))
-                })
-                # Add OHLC data (using close as approximation for open, high, low)
-                df['open'] = df['close'].shift(1).fillna(df['close'])
-                df['high'] = df['close']  # Simplified - would need actual high data
-                df['low'] = df['close']   # Simplified - would need actual low data
+                # Check if we have full OHLCV data (from CCXT) or just close data (from CoinGecko)
+                if 'opens' in data and 'highs' in data and 'lows' in data:
+                    # Full OHLCV data from CCXT - use it directly
+                    df = pd.DataFrame({
+                        'timestamp': data['timestamps'],
+                        'open': data['opens'],
+                        'high': data['highs'],
+                        'low': data['lows'],
+                        'close': data['closes'],
+                        'volume': data['volumes']
+                    })
+                    logger.info(f"Using full OHLCV data from {source} for {symbol}")
+                else:
+                    # CoinGecko format: only close prices and volumes
+                    df = pd.DataFrame({
+                        'timestamp': data['timestamps'],
+                        'close': data['closes'],
+                        'volume': data.get('volumes', [0] * len(data['closes'])),
+                        'market_cap': data.get('market_caps', [0] * len(data['closes']))
+                    })
+                    # Add OHLC data (using close as approximation)
+                    df['open'] = df['close'].shift(1).fillna(df['close'])
+                    df['high'] = df['close'] * 1.001  # Add small variance for high
+                    df['low'] = df['close'] * 0.999   # Add small variance for low
+                    logger.info(f"Using approximated OHLC data from {source} for {symbol}")
             else:
-                # Standard OHLCV format
-                df = pd.DataFrame(data)
+                # Standard OHLCV format (list of lists)
+                df = pd.DataFrame(data, columns=['timestamp', 'open', 'high', 'low', 'close', 'volume'])
             
             if len(df) == 0:
                 return {'error': 'No historical data available'}

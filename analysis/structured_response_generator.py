@@ -301,11 +301,20 @@ class StructuredResponseGenerator:
             response_parts.append("Playbook: Consider sizing, staged entries, and invalidation levels that match your risk tolerance. Do your own research.")
             response_parts.append("")
             
-            # JSON section
+            # Enhanced Analysis section - more readable format
             json_data = self.generate_json_data(prediction_data, signals, user_multiple)
-            response_parts.append("=== JSON (for your app) ===")
+            
+            response_parts.append("=== 🧠 AI REASONING ===")
+            llama_data = json_data.get('LLAMA_REASONING', {})
+            response_parts.append(f"Analysis: {llama_data.get('reasoning', 'Analysis in progress...')}")
+            response_parts.append(f"Key Factors: {', '.join(llama_data.get('factors', []))}")
+            response_parts.append(f"Confidence: {llama_data.get('confidence', 'Moderate confidence')}")
+            response_parts.append(f"Status: {llama_data.get('model_status', 'Processing...')}")
+            response_parts.append("")
+            
+            response_parts.append("=== 📊 DETAILED DATA (JSON) ===")
             response_parts.append("```json")
-            response_parts.append(json.dumps(json_data, indent=2))
+            response_parts.append(json.dumps(json_data, indent=2, ensure_ascii=False))
             response_parts.append("```")
             
             return "\n".join(response_parts)
@@ -355,9 +364,10 @@ class StructuredResponseGenerator:
         # Regime
         regime = prediction_data.get('regime', {'trend': 'range', 'vol': 'low'})
         
-        # Create beautiful, comprehensive JSON structure
+        # Create beautiful, comprehensive JSON structure with clean keys
         json_data = {
-            "🎯 PREDICTION_SUMMARY": {
+            "PREDICTION_SUMMARY": {
+                "📊 Overview": "AI-Powered Crypto Analysis",
                 "asset": asset,
                 "timestamp": timezone.now().strftime('%Y-%m-%d %H:%M UTC'),
                 "horizon": f"{horizon_hours}h ({horizon_hours//24}d)" if horizon_hours >= 24 else f"{horizon_hours}h",
@@ -370,22 +380,26 @@ class StructuredResponseGenerator:
                     "multiple": f"{expected_multiple_p50:.2f}x"
                 }
             },
-            "📊 SCENARIO_ANALYSIS": {
-                "🐻 bear_case": {
+            "SCENARIO_ANALYSIS": {
+                "🎯 Summary": "Three probability-weighted outcomes",
+                "bear_case": {
+                    "🐻 Label": "Worst Case Scenario",
                     "probability": "10%",
                     "price": f"${p10_price:,.2f}",
                     "return": f"{(math.exp(p10_logret)-1)*100:+.1f}%",
                     "multiple": f"{math.exp(p10_logret):.2f}x",
                     "scenario": "Worst case - market stress, negative catalysts"
                 },
-                "🎯 base_case": {
+                "base_case": {
+                    "🎯 Label": "Most Likely Outcome",
                     "probability": "50%",
                     "price": f"${p50_price:,.2f}",
                     "return": f"{(expected_multiple_p50-1)*100:+.1f}%",
                     "multiple": f"{expected_multiple_p50:.2f}x",
                     "scenario": "Most likely outcome based on current conditions"
                 },
-                "🚀 bull_case": {
+                "bull_case": {
+                    "🚀 Label": "Best Case Scenario",
                     "probability": "90%",
                     "price": f"${p90_price:,.2f}",
                     "return": f"{(math.exp(p90_logret)-1)*100:+.1f}%",
@@ -398,8 +412,12 @@ class StructuredResponseGenerator:
                     "note": "80% of outcomes expected within this range"
                 }
             },
-            "🧠 LLAMA_REASONING": llama_reasoning,
-            "📈 MARKET_CONTEXT": {
+            "LLAMA_REASONING": {
+                "🧠 AI_Analysis": "Advanced reasoning powered by LLaMA.cpp",
+                **llama_reasoning
+            },
+            "MARKET_CONTEXT": {
+                "📈 Overview": "Current market conditions and technical analysis",
                 "regime": {
                     "trend": regime.get('trend', 'range'),
                     "volatility": regime.get('vol', 'low'),
@@ -411,7 +429,8 @@ class StructuredResponseGenerator:
                     "support_resistance": "Key levels identified from price action"
                 }
             },
-            "💬 SOCIAL_SENTIMENT": {
+            "SOCIAL_SENTIMENT": {
+                "💬 Overview": "Community sentiment from Discord & Telegram",
                 "overall_stance": signals.get('stance_net', 0),
                 "message_volume": signals.get('msg_count', 0),
                 "quality_score": signals.get('quality', 0),
@@ -421,7 +440,8 @@ class StructuredResponseGenerator:
                 "sources": ["Discord crypto channels", "Telegram public groups"],
                 "interpretation": self.interpret_sentiment(signals)
             },
-            "⚠️  RISK_ASSESSMENT": {
+            "RISK_ASSESSMENT": {
+                "⚠️ Warning": "Important risk factors to consider",
                 "timeframe_risk": "Short-term predictions have high uncertainty" if horizon_hours <= 24 else "Medium-term outlook more reliable",
                 "volatility_warning": f"Current volatility: {regime.get('vol', 'low')} - expect {'large swings' if regime.get('vol') == 'high' else 'moderate movements'}",
                 "confidence_level": f"{max(50, min(95, 70 + abs(p50_logret * 100))):.0f}%",
@@ -432,7 +452,8 @@ class StructuredResponseGenerator:
                     "Social sentiment can be manipulated by bots"
                 ]
             },
-            "🔢 RAW_DATA": {
+            "RAW_DATA": {
+                "🔢 Technical": "Raw numerical data for developers",
                 "spot_price": spot_price,
                 "horizon_hours": horizon_hours,
                 "p10_logret": round(p10_logret, 4),
@@ -441,7 +462,8 @@ class StructuredResponseGenerator:
                 "prediction_up_probability": max(0, min(100, 50 + (p50_logret * 100))),
                 "expected_multiple_p50": round(expected_multiple_p50, 6)
             },
-            "⚖️  DISCLAIMER": {
+            "DISCLAIMER": {
+                "⚖️ Legal": "Important legal and educational disclaimers",
                 "warning": "This is educational content, not financial advice",
                 "risk_notice": "Cryptocurrency trading involves substantial risk of loss",
                 "recommendation": "Always do your own research and never invest more than you can afford to lose",

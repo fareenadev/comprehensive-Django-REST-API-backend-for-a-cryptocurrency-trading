@@ -10,6 +10,7 @@ from datetime import datetime, timedelta
 import logging
 import joblib
 import os
+import asyncio
 from sklearn.model_selection import TimeSeriesSplit
 from sklearn.metrics import mean_absolute_error, mean_squared_error
 from sklearn.preprocessing import StandardScaler
@@ -20,6 +21,14 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.base import BaseEstimator, RegressorMixin
 
 logger = logging.getLogger(__name__)
+
+# Import crypto service
+try:
+    from crypto.services import CryptoDataService
+    CRYPTO_SERVICE_AVAILABLE = True
+except ImportError:
+    logger.warning("CryptoDataService not available")
+    CRYPTO_SERVICE_AVAILABLE = False
 
 # Check for optional dependencies
 try:
@@ -326,6 +335,12 @@ class EnhancedSignalStack:
         from .enhanced_response_generator import EnhancedResponseGenerator, PredictionVisualizer
         
         self.signal_pipeline = SignalStackPipeline()
+        
+        # Initialize crypto service for real price data
+        if CRYPTO_SERVICE_AVAILABLE:
+            self.crypto_service = CryptoDataService()
+        else:
+            self.crypto_service = None
         self.analysis_service = TradingAnalysisService()
         self.ml_stack = StackedCryptoPredictor()
         self.enhanced_response_generator = EnhancedResponseGenerator()
@@ -546,17 +561,12 @@ class EnhancedSignalStack:
                                      question_type: str) -> Dict[str, Any]:
         """Generate final comprehensive response with enhanced features"""
         try:
-            # Prepare market data for enhanced response
-            market_data = {
-                'current_price': social_features.get('current_price', 4500),
-                'market_cap': 500000000000,  # Simulated market cap
-                'volume_24h': 15000000000,   # Simulated 24h volume
-                'price_change_24h': np.random.normal(0, 3),  # Simulated 24h change
-                'rsi': 50 + np.random.normal(0, 15),  # Simulated RSI
-                'macd_signal': np.random.normal(0, 0.01),  # Simulated MACD
-                'volatility_30d': 0.3 + np.random.normal(0, 0.1),  # Simulated volatility
-                'market_regime': 'ranging'
-            }
+            # Get real market data using crypto service
+            market_data = await self._get_real_market_data(symbol)
+            
+            # Merge with social features if available
+            if 'current_price' in social_features:
+                market_data['current_price'] = social_features['current_price']
             
             # Use enhanced response generator
             enhanced_response = await self.enhanced_response_generator.generate_comprehensive_response(
@@ -595,4 +605,80 @@ class EnhancedSignalStack:
             return {
                 'success': False,
                 'error': str(e)
+            }
+    
+    async def _get_real_market_data(self, symbol: str) -> Dict[str, Any]:
+        """Get real market data using CoinGecko → CCXT fallback"""
+        try:
+            if self.crypto_service:
+                # Get current price using the fallback system
+                price_data = await self.crypto_service.get_crypto_price(symbol)
+                
+                if price_data and 'error' not in price_data:
+                    current_price = price_data.get('usd', price_data.get('price', 3000))
+                    market_cap = price_data.get('usd_market_cap', 500000000000)
+                    volume_24h = price_data.get('usd_24h_vol', 15000000000)
+                    price_change_24h = price_data.get('usd_24h_change', 0)
+                    
+                    # Get additional technical data if available
+                    try:
+                        historical_data = await self.crypto_service.get_historical_data(symbol, limit=30)
+                        if historical_data and 'error' not in historical_data:
+                            data = historical_data['data']
+                            if isinstance(data, dict) and 'closes' in data:
+                                closes = data['closes'][-30:]  # Last 30 days
+                                if len(closes) > 1:
+                                    returns = np.diff(np.log(closes))
+                                    volatility_30d = np.std(returns) * np.sqrt(365)  # Annualized
+                                else:
+                                    volatility_30d = 0.3
+                            else:
+                                volatility_30d = 0.3
+                        else:
+                            volatility_30d = 0.3
+                    except Exception as e:
+                        logger.warning(f"Could not get historical data for volatility: {e}")
+                        volatility_30d = 0.3
+                    
+                    return {
+                        'current_price': current_price,
+                        'market_cap': market_cap,
+                        'volume_24h': volume_24h,
+                        'price_change_24h': price_change_24h,
+                        'volatility_30d': volatility_30d,
+                        'rsi': 50 + np.random.normal(0, 15),  # TODO: Calculate real RSI
+                        'macd_signal': np.random.normal(0, 0.01),  # TODO: Calculate real MACD
+                        'market_regime': 'ranging',  # TODO: Detect real market regime
+                        'data_source': price_data.get('source', 'coingecko')
+                    }
+                else:
+                    logger.warning(f"Failed to get price data for {symbol}: {price_data}")
+            
+            # Fallback to simulated data
+            logger.warning(f"Using simulated market data for {symbol}")
+            return {
+                'current_price': 3000,  # Default fallback price
+                'market_cap': 500000000000,
+                'volume_24h': 15000000000,
+                'price_change_24h': np.random.normal(0, 3),
+                'rsi': 50 + np.random.normal(0, 15),
+                'macd_signal': np.random.normal(0, 0.01),
+                'volatility_30d': 0.3 + np.random.normal(0, 0.1),
+                'market_regime': 'ranging',
+                'data_source': 'simulated'
+            }
+            
+        except Exception as e:
+            logger.error(f"Error getting real market data for {symbol}: {e}")
+            # Return fallback data
+            return {
+                'current_price': 3000,
+                'market_cap': 500000000000,
+                'volume_24h': 15000000000,
+                'price_change_24h': 0,
+                'rsi': 50,
+                'macd_signal': 0,
+                'volatility_30d': 0.3,
+                'market_regime': 'ranging',
+                'data_source': 'fallback'
             }
