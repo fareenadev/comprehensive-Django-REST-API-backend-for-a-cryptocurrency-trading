@@ -3,6 +3,7 @@ Structured Response Generator
 Creates the exact response format with Quick Take, Scenario Map, and JSON output
 """
 
+import json
 import math
 import logging
 from typing import Dict, Any, Optional
