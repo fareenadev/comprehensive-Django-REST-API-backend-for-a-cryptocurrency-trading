@@ -17,9 +17,10 @@ from .analysis_service import TradingAnalysisService
 from .models import OHLCVData, TechnicalIndicators, MarketMetrics, PredictionResult, MarketSentiment, MarketExplanation
 from .simple_model_cache import get_model_cache
 from .structured_response_generator import get_response_generator
-from .bert_batch_processor import BERTProcessorService
-from model_llm.llama_extractor import LLaMAService
-from collectors.models import TextFeatures, TAFeatures
+# Temporarily comment out to avoid import errors during deployment
+# from .bert_batch_processor import BERTProcessorService
+# from model_llm.llama_extractor import LLaMAService
+# from collectors.models import TextFeatures, TAFeatures
 
 logger = logging.getLogger(__name__)
 
@@ -743,17 +744,9 @@ def complete_prediction(request):
         # Get current price (mock for now - replace with real API)
         spot_price = 2847.32  # Mock ETH price
         
-        # Get latest text features
-        latest_text_features = TextFeatures.objects.filter(
-            asset=asset,
-            bucket_type='1h'
-        ).order_by('-bucket_ts').first()
-        
-        # Get latest TA features  
-        latest_ta_features = TAFeatures.objects.filter(
-            asset=asset,
-            bucket_type='1h'
-        ).order_by('-bucket_ts').first()
+        # Mock features for now (replace with real data when collectors are ready)
+        latest_text_features = None  # TextFeatures.objects.filter(asset=asset, bucket_type='1h').order_by('-bucket_ts').first()
+        latest_ta_features = None    # TAFeatures.objects.filter(asset=asset, bucket_type='1h').order_by('-bucket_ts').first()
         
         # Mock ML predictions (replace with real models)
         # In production, this would use your trained LightGBM/XGBoost models
@@ -844,9 +837,9 @@ def signals_latest(request):
     try:
         asset = request.GET.get('asset', 'ETH').upper()
         
-        # Get latest features
-        latest_text = TextFeatures.objects.filter(asset=asset).order_by('-bucket_ts').first()
-        latest_ta = TAFeatures.objects.filter(asset=asset).order_by('-bucket_ts').first()
+        # Mock features for now (replace with real data when collectors are ready)
+        latest_text = None  # TextFeatures.objects.filter(asset=asset).order_by('-bucket_ts').first()
+        latest_ta = None    # TAFeatures.objects.filter(asset=asset).order_by('-bucket_ts').first()
         
         signals = {
             'asset': asset,
@@ -916,9 +909,9 @@ def health_check(request):
             health_status['models']['cache_available'] = False
             health_status['models']['error'] = str(e)
         
-        # Check LLaMA service
+        # Check LLaMA service (commented out to avoid import errors)
         try:
-            llama_service = LLaMAService()
+            # llama_service = LLaMAService()
             # This would check if LLaMA.cpp server is running
             health_status['models']['llama_available'] = False  # Mock for now
         except Exception as e:

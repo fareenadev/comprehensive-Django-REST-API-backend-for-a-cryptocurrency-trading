@@ -7,7 +7,7 @@ import json
 import logging
 import asyncio
 import aiohttp
-from typing import Dict, Optional, Any
+from typing import Dict, Optional, Any, List
 from django.conf import settings
 import re
 

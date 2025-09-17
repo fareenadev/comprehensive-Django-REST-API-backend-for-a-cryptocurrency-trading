@@ -11,7 +11,8 @@ from django.utils import timezone
 import json
 import re
 
-from collectors.models import RawMessage, TextFeatures
+# Temporarily comment out to avoid import errors during deployment
+# from collectors.models import RawMessage, TextFeatures
 
 logger = logging.getLogger(__name__)
 
