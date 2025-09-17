@@ -193,9 +193,31 @@ CORS_ALLOWED_ORIGINS = [
     "https://cryptobot.vulcantech.co"
 ]
 
-CORS_ALLOW_CREDENTIALS = True
+# Allow all origins for mobile apps (React Native doesn't send Origin header)
+CORS_ALLOW_ALL_ORIGINS = True
 
-CORS_ALLOW_ALL_ORIGINS = DEBUG  # Only in development
+# Additional CORS settings for mobile apps
+CORS_ALLOW_CREDENTIALS = True
+CORS_ALLOW_HEADERS = [
+    'accept',
+    'accept-encoding',
+    'authorization',
+    'content-type',
+    'dnt',
+    'origin',
+    'user-agent',
+    'x-csrftoken',
+    'x-requested-with',
+]
+
+CORS_ALLOW_METHODS = [
+    'DELETE',
+    'GET',
+    'OPTIONS',
+    'PATCH',
+    'POST',
+    'PUT',
+]
 
 # Celery Configuration
 CELERY_BROKER_URL = env('REDIS_URL', default='redis://localhost:6379/0')
