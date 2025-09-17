@@ -22,4 +22,9 @@ urlpatterns = [
     path('models/download/', views.download_single_model, name='download-single-model'),
     path('models/status/', views.model_status, name='model-status'),
     path('models/cleanup/', views.cleanup_models, name='cleanup-models'),
+    
+    # Complete prediction pipeline
+    path('predict/', views.complete_prediction, name='complete-prediction'),
+    path('signals/latest/', views.signals_latest, name='signals-latest'),
+    path('health/', views.health_check, name='health-check'),
 ]

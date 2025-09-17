@@ -14,6 +14,7 @@ from .question_parser import QuestionParser
 from .response_generator import ResponseGenerator
 from .social_scanner import SocialSentimentPredictor
 from .advanced_ml_stack import EnhancedSignalStack
+from .structured_response_generator import get_response_generator
 
 logger = logging.getLogger(__name__)
 
@@ -111,17 +112,24 @@ class FinancialAdvisor:
                     symbol, target_multiplier, timeframe_days, analysis_data
                 )
             elif question_type == 'what_multiplier':
-                response = await self._answer_what_multiplier(
-                    symbol, timeframe_days, analysis_data
+                # Use new structured format for multiplier questions
+                response = await self._answer_with_structured_format(
+                    symbol, timeframe_days, None
                 )
             elif question_type == 'when_multiplier':
                 response = await self._answer_when_multiplier(
                     symbol, target_multiplier, analysis_data
                 )
             else:
-                response = await self._answer_general_question(
-                    symbol, timeframe_days, analysis_data, question
-                )
+                # Check if it's a price question and use structured format
+                if any(word in question.lower() for word in ['price', 'worth', 'cost', 'how much']):
+                    response = await self._answer_with_structured_format(
+                        symbol, timeframe_days, None
+                    )
+                else:
+                    response = await self._answer_general_question(
+                        symbol, timeframe_days, analysis_data, question
+                    )
             
             # Add context and recommendations
             response['recommendations'] = self._generate_recommendations(
@@ -714,4 +722,98 @@ class FinancialAdvisor:
             
         except Exception as e:
             logger.error(f"Error answering crypto recommendation: {e}")
+            return {'success': False, 'error': str(e)}
+    
+    async def _answer_with_structured_format(self, symbol: str, timeframe_days: int, user_multiple: Optional[float] = None) -> Dict[str, Any]:
+        """
+        Answer with the new structured format including Discord/Telegram sentiment
+        """
+        try:
+            logger.info(f"Generating structured prediction for {symbol}, {timeframe_days} days, {user_multiple}x")
+            
+            # Get current price (replace with real API)
+            current_price = 2847.32 if symbol == 'ETH' else 45000.0  # Mock prices
+            
+            # Mock prediction data (replace with real ML models)
+            horizon_hours = timeframe_days * 24
+            
+            # Generate mock predictions based on timeframe
+            if timeframe_days <= 3:
+                # Short-term: smaller moves
+                p10_logret = -0.05
+                p50_logret = 0.008  
+                p90_logret = 0.08
+                prediction_up_pct = 58.0
+            elif timeframe_days <= 7:
+                # Medium-term: moderate moves
+                p10_logret = -0.08
+                p50_logret = 0.014
+                p90_logret = 0.12
+                prediction_up_pct = 63.4
+            else:
+                # Long-term: larger potential moves
+                p10_logret = -0.15
+                p50_logret = 0.025
+                p90_logret = 0.20
+                prediction_up_pct = 67.0
+            
+            prediction_data = {
+                'asset': symbol,
+                'as_of_utc': datetime.now().strftime('%Y-%m-%d %H:%M UTC'),
+                'spot': current_price,
+                'horizon_hours': horizon_hours,
+                'prediction_up_pct': prediction_up_pct,
+                'p10_logret': p10_logret,
+                'p50_logret': p50_logret,
+                'p90_logret': p90_logret,
+                'regime': {
+                    'trend': 'range',
+                    'vol': 'low'
+                }
+            }
+            
+            # Mock signals data (replace with real Discord/Telegram analysis)
+            signals = {
+                'stance_net': 0.24,  # Slightly bullish
+                'msg_count': 1247,   # Number of messages analyzed
+                'quality': 0.73,     # Quality score
+                'hype_fear': 0.15,   # Mild hype
+                'topics': ['price', 'trading', 'technology'],
+                'events': ['marketing', 'upgrade'],
+                'technicals': {
+                    'rsi_14': 62.4,
+                    'macd_histogram': 0.8,
+                    'volume_shock_zscore': 1.2,
+                }
+            }
+            
+            # Generate structured response
+            structured_generator = get_response_generator()
+            
+            # Generate the response in your specified format
+            full_response = structured_generator.generate_structured_response(
+                prediction_data, signals, user_multiple
+            )
+            
+            # Also generate compact format
+            compact_response = structured_generator.generate_compact_response(
+                prediction_data, signals, user_multiple
+            )
+            
+            return {
+                'success': True,
+                'question_type': 'structured_prediction',
+                'answer': full_response,
+                'compact_answer': compact_response,
+                'confidence': 'medium',
+                'data': {
+                    'prediction': prediction_data,
+                    'signals': signals,
+                    'json_output': structured_generator.generate_json_data(prediction_data, signals, user_multiple)
+                },
+                'timestamp': datetime.now().isoformat()
+            }
+            
+        except Exception as e:
+            logger.error(f"Error generating structured response: {e}")
             return {'success': False, 'error': str(e)}

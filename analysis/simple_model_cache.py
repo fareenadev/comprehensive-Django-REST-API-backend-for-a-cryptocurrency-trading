@@ -147,8 +147,8 @@ class SimpleModelCache:
         
         return results
     
-    def download_essential_models(self):
-        """Download essential models only"""
+    def download_essential_models(self, progress_callback=None):
+        """Download essential models only with progress tracking"""
         essential_models = ['finbert', 'emotion_model']
         
         results = {
@@ -160,8 +160,17 @@ class SimpleModelCache:
             'total_size_mb': 0
         }
         
-        for model_key in essential_models:
+        for i, model_key in enumerate(essential_models):
             try:
+                # Report progress
+                if progress_callback:
+                    progress_callback({
+                        'model': model_key,
+                        'status': 'starting',
+                        'progress': (i / len(essential_models)) * 100,
+                        'message': f"Starting download of {model_key}..."
+                    })
+                
                 if self.model_info[model_key]['status'] == 'downloaded':
                     results['already_existed'] += 1
                     results['details'].append({
@@ -170,11 +179,35 @@ class SimpleModelCache:
                         'message': f"Model {model_key} already exists"
                     })
                     results['total_size_mb'] += self.model_info[model_key]['size_mb']
+                    
+                    if progress_callback:
+                        progress_callback({
+                            'model': model_key,
+                            'status': 'already_downloaded',
+                            'progress': ((i + 1) / len(essential_models)) * 100,
+                            'message': f"Model {model_key} already exists"
+                        })
                 else:
+                    if progress_callback:
+                        progress_callback({
+                            'model': model_key,
+                            'status': 'downloading',
+                            'progress': ((i + 0.5) / len(essential_models)) * 100,
+                            'message': f"Downloading {model_key} ({self.model_info[model_key]['size_mb']} MB)..."
+                        })
+                    
                     result = self.download_model_placeholder(model_key)
                     results['downloaded'] += 1
                     results['details'].append(result)
                     results['total_size_mb'] += result['size_mb']
+                    
+                    if progress_callback:
+                        progress_callback({
+                            'model': model_key,
+                            'status': 'completed',
+                            'progress': ((i + 1) / len(essential_models)) * 100,
+                            'message': f"Successfully downloaded {model_key}"
+                        })
                     
             except Exception as e:
                 results['errors'] += 1
@@ -183,6 +216,23 @@ class SimpleModelCache:
                     'model': model_key,
                     'error': str(e)
                 })
+                
+                if progress_callback:
+                    progress_callback({
+                        'model': model_key,
+                        'status': 'error',
+                        'progress': ((i + 1) / len(essential_models)) * 100,
+                        'message': f"Error downloading {model_key}: {str(e)}"
+                    })
+        
+        # Final progress update
+        if progress_callback:
+            progress_callback({
+                'model': 'all',
+                'status': 'completed',
+                'progress': 100,
+                'message': f"Download completed! {results['downloaded']} new models, {results['already_existed']} existing"
+            })
         
         return results
     

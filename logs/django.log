@@ -1689,3 +1689,11 @@ INFO 2025-09-17 09:39:30,334 autoreload 87320 140704384058176 Watching for file 
 INFO 2025-09-17 09:43:35,011 autoreload 99735 140704384058176 Watching for file changes with StatReloader
 INFO 2025-09-17 09:44:08,553 autoreload 99735 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/simple_model_cache.py changed, reloading.
 INFO 2025-09-17 09:44:11,776 autoreload 1945 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:59:23,241 autoreload 1945 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-17 09:59:27,403 autoreload 48838 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 10:04:38,694 autoreload 48838 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/collectors/__init__.py changed, reloading.
+INFO 2025-09-17 10:04:41,561 autoreload 64817 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 10:07:55,749 autoreload 64817 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/simple_model_cache.py changed, reloading.
+INFO 2025-09-17 10:07:58,931 autoreload 74847 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 10:12:47,629 autoreload 74847 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/cryptobot_backend/settings.py changed, reloading.
+INFO 2025-09-17 10:12:53,465 autoreload 89778 140704384058176 Watching for file changes with StatReloader

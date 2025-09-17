@@ -7,6 +7,8 @@ from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework import status, permissions
+from django.http import StreamingHttpResponse
+import json
 import logging
 import asyncio
 from typing import Dict, Any
@@ -14,6 +16,10 @@ from typing import Dict, Any
 from .analysis_service import TradingAnalysisService
 from .models import OHLCVData, TechnicalIndicators, MarketMetrics, PredictionResult, MarketSentiment, MarketExplanation
 from .simple_model_cache import get_model_cache
+from .structured_response_generator import get_response_generator
+from .bert_batch_processor import BERTProcessorService
+from model_llm.llama_extractor import LLaMAService
+from collectors.models import TextFeatures, TAFeatures
 
 logger = logging.getLogger(__name__)
 
@@ -528,8 +534,34 @@ def download_essential_models(request):
         
         logger.info("Downloading essential models")
         
-        # Download essential models
-        results = model_cache.download_essential_models()
+        # Check if streaming is requested
+        stream_progress = request.data.get('stream_progress', False)
+        
+        if stream_progress:
+            # Return streaming response with progress updates
+            def progress_generator():
+                progress_data = []
+                
+                def progress_callback(update):
+                    progress_data.append(update)
+                    yield f"data: {json.dumps(update)}\n\n"
+                
+                # Download with progress tracking
+                results = model_cache.download_essential_models(progress_callback)
+                
+                # Send final result
+                yield f"data: {json.dumps({'status': 'completed', 'results': results})}\n\n"
+            
+            response = StreamingHttpResponse(
+                progress_generator(),
+                content_type='text/event-stream'
+            )
+            response['Cache-Control'] = 'no-cache'
+            response['Connection'] = 'keep-alive'
+            return response
+        else:
+            # Regular download without streaming
+            results = model_cache.download_essential_models()
         
         return Response({
             'success': True,
@@ -684,4 +716,222 @@ def cleanup_models(request):
             'success': False,
             'error': str(e),
             'message': 'Failed to cleanup models'
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
+# ==================== COMPLETE PREDICTION PIPELINE ====================
+
+@api_view(['POST'])
+@permission_classes([permissions.IsAuthenticated])
+def complete_prediction(request):
+    """
+    Complete prediction pipeline with Discord/Telegram sentiment, BERT analysis, and LLaMA extraction
+    POST /api/analysis/predict/
+    Body: {"asset": "ETH", "horizon_hours": 24, "user_multiple": 2.0}
+    """
+    try:
+        # Parse request
+        asset = request.data.get('asset', 'ETH').upper()
+        horizon_hours = int(request.data.get('horizon_hours', 24))
+        user_multiple = request.data.get('user_multiple')
+        
+        if user_multiple:
+            user_multiple = float(user_multiple)
+        
+        logger.info(f"Complete prediction request: {asset}, {horizon_hours}h, {user_multiple}x")
+        
+        # Get current price (mock for now - replace with real API)
+        spot_price = 2847.32  # Mock ETH price
+        
+        # Get latest text features
+        latest_text_features = TextFeatures.objects.filter(
+            asset=asset,
+            bucket_type='1h'
+        ).order_by('-bucket_ts').first()
+        
+        # Get latest TA features  
+        latest_ta_features = TAFeatures.objects.filter(
+            asset=asset,
+            bucket_type='1h'
+        ).order_by('-bucket_ts').first()
+        
+        # Mock ML predictions (replace with real models)
+        # In production, this would use your trained LightGBM/XGBoost models
+        p10_logret = -0.08  # Bear case
+        p50_logret = 0.014  # Base case (~1.4% up)
+        p90_logret = 0.12   # Bull case
+        
+        prediction_up_pct = 63.4  # Calibrated probability
+        
+        # Build prediction data
+        prediction_data = {
+            'asset': asset,
+            'as_of_utc': timezone.now().strftime('%Y-%m-%d %H:%M UTC'),
+            'spot': spot_price,
+            'horizon_hours': horizon_hours,
+            'prediction_up_pct': prediction_up_pct,
+            'p10_logret': p10_logret,
+            'p50_logret': p50_logret,
+            'p90_logret': p90_logret,
+            'regime': {
+                'trend': latest_ta_features.regime_trend if latest_ta_features else 'range',
+                'vol': latest_ta_features.regime_vol if latest_ta_features else 'low'
+            }
+        }
+        
+        # Build signals data
+        signals = {
+            'stance_net': latest_text_features.stance_net if latest_text_features else 0.0,
+            'msg_count': latest_text_features.msg_count if latest_text_features else 0,
+            'quality': latest_text_features.quality if latest_text_features else 0.0,
+            'hype_fear': latest_text_features.hype_fear if latest_text_features else 0.0,
+            'topics': latest_text_features.values.get('topics', []) if latest_text_features else [],
+            'events': latest_text_features.values.get('events', []) if latest_text_features else [],
+            'technicals': {
+                'rsi_14': latest_ta_features.rsi_14 if latest_ta_features else None,
+                'macd_histogram': latest_ta_features.macd_histogram if latest_ta_features else None,
+                'volume_shock_zscore': latest_ta_features.volume_shock_zscore if latest_ta_features else None,
+            } if latest_ta_features else {}
+        }
+        
+        # Generate structured response
+        response_generator = get_response_generator()
+        
+        # Generate both full and compact responses
+        full_response = response_generator.generate_structured_response(
+            prediction_data, signals, user_multiple
+        )
+        
+        compact_response = response_generator.generate_compact_response(
+            prediction_data, signals, user_multiple
+        )
+        
+        # Generate JSON data
+        json_data = response_generator.generate_json_data(
+            prediction_data, signals, user_multiple
+        )
+        
+        return Response({
+            'success': True,
+            'data': {
+                'prediction': prediction_data,
+                'signals': signals,
+                'responses': {
+                    'full': full_response,
+                    'compact': compact_response,
+                    'json': json_data
+                }
+            },
+            'message': f"Complete prediction generated for {asset}"
+        }, status=status.HTTP_200_OK)
+        
+    except Exception as e:
+        logger.error(f"Error in complete_prediction: {e}")
+        return Response({
+            'success': False,
+            'error': str(e),
+            'message': 'Failed to generate prediction'
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
+@api_view(['GET'])
+@permission_classes([permissions.IsAuthenticated])
+def signals_latest(request):
+    """
+    Get latest text/TA features snapshot
+    GET /api/analysis/signals/latest/?asset=ETH
+    """
+    try:
+        asset = request.GET.get('asset', 'ETH').upper()
+        
+        # Get latest features
+        latest_text = TextFeatures.objects.filter(asset=asset).order_by('-bucket_ts').first()
+        latest_ta = TAFeatures.objects.filter(asset=asset).order_by('-bucket_ts').first()
+        
+        signals = {
+            'asset': asset,
+            'timestamp': timezone.now().isoformat(),
+            'text_features': {
+                'stance_net': latest_text.stance_net if latest_text else 0.0,
+                'hype_fear': latest_text.hype_fear if latest_text else 0.0,
+                'msg_count': latest_text.msg_count if latest_text else 0,
+                'unique_authors': latest_text.unique_authors if latest_text else 0,
+                'quality': latest_text.quality if latest_text else 0.0,
+                'last_update': latest_text.bucket_ts.isoformat() if latest_text else None,
+            },
+            'ta_features': {
+                'rsi_14': latest_ta.rsi_14 if latest_ta else None,
+                'macd_histogram': latest_ta.macd_histogram if latest_ta else None,
+                'regime_trend': latest_ta.regime_trend if latest_ta else 'range',
+                'regime_vol': latest_ta.regime_vol if latest_ta else 'low',
+                'last_update': latest_ta.bucket_ts.isoformat() if latest_ta else None,
+            }
+        }
+        
+        return Response({
+            'success': True,
+            'data': signals
+        }, status=status.HTTP_200_OK)
+        
+    except Exception as e:
+        logger.error(f"Error getting latest signals: {e}")
+        return Response({
+            'success': False,
+            'error': str(e)
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
+@api_view(['GET'])
+@permission_classes([permissions.IsAuthenticated])
+def health_check(request):
+    """
+    Health check endpoint
+    GET /api/analysis/health/
+    """
+    try:
+        # Check various system components
+        health_status = {
+            'timestamp': timezone.now().isoformat(),
+            'django': True,
+            'database': True,  # Assume healthy if we can execute this
+            'models': {
+                'cache_available': True,
+                'bert_available': False,  # Will be True when models are downloaded
+                'llama_available': False,  # Will be True when LLaMA.cpp server is running
+            },
+            'data_sources': {
+                'discord': False,  # Will be True when Discord is configured
+                'telegram': False,  # Will be True when Telegram is configured
+            }
+        }
+        
+        # Check model cache
+        try:
+            model_cache = get_model_cache()
+            cache_status = model_cache.get_status()
+            health_status['models']['cache_available'] = True
+            health_status['models']['downloaded_models'] = cache_status['downloaded']
+            health_status['models']['total_models'] = cache_status['total_models']
+        except Exception as e:
+            health_status['models']['cache_available'] = False
+            health_status['models']['error'] = str(e)
+        
+        # Check LLaMA service
+        try:
+            llama_service = LLaMAService()
+            # This would check if LLaMA.cpp server is running
+            health_status['models']['llama_available'] = False  # Mock for now
+        except Exception as e:
+            health_status['models']['llama_error'] = str(e)
+        
+        return Response({
+            'success': True,
+            'data': health_status
+        }, status=status.HTTP_200_OK)
+        
+    except Exception as e:
+        logger.error(f"Error in health check: {e}")
+        return Response({
+            'success': False,
+            'error': str(e)
         }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
