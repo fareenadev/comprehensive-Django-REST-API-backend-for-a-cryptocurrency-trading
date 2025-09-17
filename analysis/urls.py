@@ -15,4 +15,11 @@ urlpatterns = [
     path('status/', views.analysis_status, name='analysis-status'),
     path('train/', views.train_model, name='train-model'),
     path('performance/', views.model_performance, name='model-performance'),
+    
+    # Model management endpoints
+    path('models/download-all/', views.download_all_models, name='download-all-models'),
+    path('models/download-essential/', views.download_essential_models, name='download-essential-models'),
+    path('models/download/', views.download_single_model, name='download-single-model'),
+    path('models/status/', views.model_status, name='model-status'),
+    path('models/cleanup/', views.cleanup_models, name='cleanup-models'),
 ]

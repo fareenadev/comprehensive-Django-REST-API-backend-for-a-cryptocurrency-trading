@@ -1647,3 +1647,45 @@ INFO 2025-09-17 09:31:24,145 instantiator 61130 140704384058176 Writing /var/fol
 INFO 2025-09-17 09:31:24,145 instantiator 61129 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp8hyc3ay9/_remote_module_non_scriptable.py
 WARNING 2025-09-17 09:31:35,256 model_manager 61129 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
 WARNING 2025-09-17 09:31:35,593 model_manager 61130 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+INFO 2025-09-17 09:32:34,500 autoreload 61129 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-17 09:32:34,593 autoreload 61130 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-17 09:32:39,193 autoreload 66375 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:32:39,228 autoreload 66376 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:33:00,527 instantiator 66375 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpnu0cfwaf
+INFO 2025-09-17 09:33:00,528 instantiator 66375 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpnu0cfwaf/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:33:00,597 instantiator 66376 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpl6_uprg4
+INFO 2025-09-17 09:33:00,598 instantiator 66376 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpl6_uprg4/_remote_module_non_scriptable.py
+WARNING 2025-09-17 09:33:02,642 model_manager 66375 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+WARNING 2025-09-17 09:33:02,856 model_manager 66376 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+INFO 2025-09-17 09:36:11,763 instantiator 76978 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpj5l9c4zy
+INFO 2025-09-17 09:36:11,765 instantiator 76978 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpj5l9c4zy/_remote_module_non_scriptable.py
+WARNING 2025-09-17 09:36:17,620 model_manager 76978 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+INFO 2025-09-17 09:36:39,108 autoreload 66376 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-17 09:36:39,215 autoreload 66375 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-17 09:36:42,539 autoreload 78835 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:36:42,581 autoreload 78836 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:36:54,514 instantiator 79177 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpzbu2hj7u
+INFO 2025-09-17 09:36:54,516 instantiator 79177 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpzbu2hj7u/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:36:58,120 instantiator 78835 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpy3x2ac7x
+INFO 2025-09-17 09:36:58,122 instantiator 78835 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpy3x2ac7x/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:36:58,123 instantiator 78836 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpldtcdl1o
+INFO 2025-09-17 09:36:58,124 instantiator 78836 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpldtcdl1o/_remote_module_non_scriptable.py
+WARNING 2025-09-17 09:36:59,198 model_manager 79177 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+WARNING 2025-09-17 09:36:59,475 model_manager 78836 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+WARNING 2025-09-17 09:36:59,524 model_manager 78835 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+INFO 2025-09-17 09:37:20,226 instantiator 80590 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpmgxeaq3v
+INFO 2025-09-17 09:37:20,227 instantiator 80590 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpmgxeaq3v/_remote_module_non_scriptable.py
+WARNING 2025-09-17 09:37:23,759 model_manager 80590 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+INFO 2025-09-17 09:37:57,214 autoreload 78836 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/tokenizers/implementations/bert_wordpiece.py changed, reloading.
+INFO 2025-09-17 09:37:57,214 autoreload 78835 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/tokenizers/implementations/base_tokenizer.py changed, reloading.
+INFO 2025-09-17 09:38:01,299 autoreload 82831 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:38:01,309 autoreload 82832 140704384058176 Watching for file changes with StatReloader
+WARNING 2025-09-17 09:39:12,293 model_manager 82832 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+WARNING 2025-09-17 09:39:12,296 model_manager 82831 123145348734976 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+INFO 2025-09-17 09:39:25,985 autoreload 82831 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/sentence_transformers/datasets/NoDuplicatesDataLoader.py changed, reloading.
+INFO 2025-09-17 09:39:26,121 autoreload 82832 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/sentence_transformers/readers/TripletReader.py changed, reloading.
+INFO 2025-09-17 09:39:30,324 autoreload 87319 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:39:30,334 autoreload 87320 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:43:35,011 autoreload 99735 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:44:08,553 autoreload 99735 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/simple_model_cache.py changed, reloading.
+INFO 2025-09-17 09:44:11,776 autoreload 1945 140704384058176 Watching for file changes with StatReloader

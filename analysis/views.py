@@ -6,14 +6,14 @@ Implements /history, /potential, and /explain endpoints
 from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
-from rest_framework import status
+from rest_framework import status, permissions
 import logging
 import asyncio
 from typing import Dict, Any
 
 from .analysis_service import TradingAnalysisService
 from .models import OHLCVData, TechnicalIndicators, MarketMetrics, PredictionResult, MarketSentiment, MarketExplanation
-from .model_manager import get_model_manager
+from .simple_model_cache import get_model_cache
 
 logger = logging.getLogger(__name__)
 
@@ -472,4 +472,216 @@ def suggested_questions(request):
         return Response({
             'success': False,
             'error': 'Could not get suggested questions'
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
+# ==================== MODEL MANAGEMENT ENDPOINTS ====================
+
+@api_view(['POST'])
+@permission_classes([permissions.IsAuthenticated])
+def download_all_models(request):
+    """
+    Download all ML models to local cache
+    POST /api/analysis/models/download-all/
+    """
+    try:
+        force_redownload = request.data.get('force_redownload', False)
+        
+        logger.info(f"Starting model download process (force_redownload: {force_redownload})")
+        
+        model_cache = get_model_cache()
+        
+        # Download all models
+        results = model_cache.download_all_models()
+        
+        logger.info(f"Model download completed: {results}")
+        
+        return Response({
+            'success': True,
+            'data': {
+                'download_results': results,
+                'cache_info': model_cache.get_status(),
+            },
+            'message': f"Downloaded {results['downloaded']} models, {results['already_existed']} already existed, {results['errors']} errors"
+        }, status=status.HTTP_200_OK)
+        
+    except Exception as e:
+        logger.error(f"Error in download_all_models: {e}")
+        return Response({
+            'success': False,
+            'error': str(e),
+            'message': 'Failed to download models'
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
+@api_view(['POST'])
+@permission_classes([permissions.IsAuthenticated])
+def download_essential_models(request):
+    """
+    Download only essential models for financial analysis
+    POST /api/analysis/models/download-essential/
+    """
+    try:
+        force_redownload = request.data.get('force_redownload', False)
+        
+        model_cache = get_model_cache()
+        
+        logger.info("Downloading essential models")
+        
+        # Download essential models
+        results = model_cache.download_essential_models()
+        
+        return Response({
+            'success': True,
+            'data': {
+                'download_results': results,
+                'cache_info': model_cache.get_status(),
+            },
+            'message': f"Downloaded {results['downloaded']} essential models"
+        }, status=status.HTTP_200_OK)
+        
+    except Exception as e:
+        logger.error(f"Error in download_essential_models: {e}")
+        return Response({
+            'success': False,
+            'error': str(e),
+            'message': 'Failed to download essential models'
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
+@api_view(['GET'])
+@permission_classes([permissions.IsAuthenticated])
+def model_status(request):
+    """
+    Get status of all models
+    GET /api/analysis/models/status/
+    """
+    try:
+        model_cache = get_model_cache()
+        status_data = model_cache.get_status()
+        
+        return Response({
+            'success': True,
+            'data': {
+                'status': status_data,
+            },
+            'message': f"{status_data['downloaded']} of {status_data['total_models']} models downloaded"
+        }, status=status.HTTP_200_OK)
+        
+    except Exception as e:
+        logger.error(f"Error in model_status: {e}")
+        return Response({
+            'success': False,
+            'error': str(e),
+            'message': 'Failed to get model status'
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
+@api_view(['POST'])
+@permission_classes([permissions.IsAuthenticated])
+def download_single_model(request):
+    """
+    Download a specific model
+    POST /api/analysis/models/download/
+    """
+    try:
+        model_key = request.data.get('model_key')
+        force_redownload = request.data.get('force_redownload', False)
+        
+        if not model_key:
+            return Response({
+                'success': False,
+                'error': 'model_key is required'
+            }, status=status.HTTP_400_BAD_REQUEST)
+        
+        model_manager = get_model_manager()
+        result = model_manager.download_model(model_key, force_redownload)
+        
+        if result['status'] == 'error':
+            return Response({
+                'success': False,
+                'error': result['error'],
+                'message': result['message']
+            }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+        
+        return Response({
+            'success': True,
+            'data': result,
+            'message': result['message']
+        }, status=status.HTTP_200_OK)
+        
+    except Exception as e:
+        logger.error(f"Error in download_single_model: {e}")
+        return Response({
+            'success': False,
+            'error': str(e),
+            'message': 'Failed to download model'
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
+@api_view(['DELETE'])
+@permission_classes([permissions.IsAuthenticated])
+def cleanup_models(request):
+    """
+    Clean up model cache
+    DELETE /api/analysis/models/cleanup/
+    """
+    try:
+        model_manager = get_model_manager()
+        
+        # Get models to clean (optional parameter)
+        models_to_clean = request.data.get('models', [])
+        
+        results = {
+            'cleaned': 0,
+            'errors': 0,
+            'details': []
+        }
+        
+        if models_to_clean:
+            # Clean specific models
+            for model_key in models_to_clean:
+                try:
+                    success = model_manager.cleanup_model(model_key)
+                    if success:
+                        results['cleaned'] += 1
+                        results['details'].append({
+                            'model': model_key,
+                            'status': 'cleaned'
+                        })
+                    else:
+                        results['errors'] += 1
+                        results['details'].append({
+                            'model': model_key,
+                            'status': 'error'
+                        })
+                except Exception as e:
+                    results['errors'] += 1
+                    results['details'].append({
+                        'model': model_key,
+                        'status': 'error',
+                        'error': str(e)
+                    })
+        else:
+            # Clean all models
+            import shutil
+            if model_manager.cache_dir.exists():
+                shutil.rmtree(model_manager.cache_dir)
+                model_manager.cache_dir.mkdir(parents=True, exist_ok=True)
+                model_manager.model_status = {}
+                model_manager.save_model_status()
+                results['cleaned'] = len(model_manager.model_registry)
+        
+        return Response({
+            'success': True,
+            'data': results,
+            'message': f"Cleaned {results['cleaned']} models"
+        }, status=status.HTTP_200_OK)
+        
+    except Exception as e:
+        logger.error(f"Error in cleanup_models: {e}")
+        return Response({
+            'success': False,
+            'error': str(e),
+            'message': 'Failed to cleanup models'
         }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
