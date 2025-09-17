@@ -12,6 +12,7 @@ import json
 import logging
 import asyncio
 from typing import Dict, Any
+from django.utils import timezone
 
 from .analysis_service import TradingAnalysisService
 from .models import OHLCVData, TechnicalIndicators, MarketMetrics, PredictionResult, MarketSentiment, MarketExplanation
