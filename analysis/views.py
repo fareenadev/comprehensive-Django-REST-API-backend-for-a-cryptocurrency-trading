@@ -13,6 +13,7 @@ from typing import Dict, Any
 
 from .analysis_service import TradingAnalysisService
 from .models import OHLCVData, TechnicalIndicators, MarketMetrics, PredictionResult, MarketSentiment, MarketExplanation
+from .model_manager import get_model_manager
 
 logger = logging.getLogger(__name__)
 

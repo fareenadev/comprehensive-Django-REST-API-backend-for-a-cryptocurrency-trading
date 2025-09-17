@@ -1601,3 +1601,49 @@ WARNING 2025-09-17 09:09:56,329 advanced_ml_stack 87055 123145343053824 NGBoost 
 INFO 2025-09-17 09:14:42,983 autoreload 17183 140704384058176 Watching for file changes with StatReloader
 INFO 2025-09-17 09:14:56,737 instantiator 17183 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpkw8hzt3w
 INFO 2025-09-17 09:14:56,739 instantiator 17183 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpkw8hzt3w/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:15:55,616 basehttp 17183 123145380712448 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2025-09-17 09:15:58,531 basehttp 17183 123145380712448 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-17 09:15:58,937 basehttp 17183 123145380712448 "OPTIONS /api/chat_sessions/ HTTP/1.1" 200 0
+INFO 2025-09-17 09:16:06,090 basehttp 17183 123145380712448 "GET /api/chat_sessions/ HTTP/1.1" 200 7323
+INFO 2025-09-17 09:16:17,635 basehttp 17183 123145380712448 "OPTIONS /api/send_message/ HTTP/1.1" 200 0
+INFO 2025-09-17 09:16:19,871 basehttp 17183 123145380712448 "POST /api/send_message/ HTTP/1.1" 200 583
+INFO 2025-09-17 09:17:00,475 basehttp 17183 123145380712448 "OPTIONS /api/analysis/advisor/ HTTP/1.1" 200 0
+WARNING 2025-09-17 09:17:02,462 advanced_ml_stack 17183 123145380712448 NGBoost not available
+INFO 2025-09-17 09:18:04,263 autoreload 24812 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:18:21,050 instantiator 24812 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpupw30yf8
+INFO 2025-09-17 09:18:21,052 instantiator 24812 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpupw30yf8/_remote_module_non_scriptable.py
+WARNING 2025-09-17 09:18:43,391 log 24812 123145381593088 Method Not Allowed: /api/auth/login/
+WARNING 2025-09-17 09:18:43,392 basehttp 24812 123145381593088 "HEAD /api/auth/login/ HTTP/1.1" 405 0
+INFO 2025-09-17 09:18:52,624 autoreload 26561 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:18:52,970 basehttp 24812 123145381593088 "POST /api/auth/login/ HTTP/1.1" 200 802
+INFO 2025-09-17 09:19:07,254 instantiator 26561 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp0byagm44
+INFO 2025-09-17 09:19:07,255 instantiator 26561 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp0byagm44/_remote_module_non_scriptable.py
+WARNING 2025-09-17 09:19:07,456 advanced_ml_stack 24812 123145381593088 NGBoost not available
+INFO 2025-09-17 09:20:34,936 autoreload 30328 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:20:55,287 instantiator 30328 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpijhy_44c
+INFO 2025-09-17 09:20:55,288 instantiator 30328 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpijhy_44c/_remote_module_non_scriptable.py
+WARNING 2025-09-17 09:22:16,178 advanced_ml_stack 30328 123145494192128 NGBoost not available
+INFO 2025-09-17 09:24:57,966 autoreload 41505 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:25:11,863 instantiator 41505 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpg_ypmh2x
+INFO 2025-09-17 09:25:11,864 instantiator 41505 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpg_ypmh2x/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:25:36,380 instantiator 42796 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpwuavu0wj
+INFO 2025-09-17 09:25:36,381 instantiator 42796 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpwuavu0wj/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:25:49,004 autoreload 44308 140704384058176 Watching for file changes with StatReloader
+WARNING 2025-09-17 09:25:54,600 log 41505 123145505820672 Not Found: /
+WARNING 2025-09-17 09:25:54,600 basehttp 41505 123145505820672 "HEAD / HTTP/1.1" 404 0
+WARNING 2025-09-17 09:26:01,351 log 41505 123145505820672 Unauthorized: /api/analysis/advisor/
+WARNING 2025-09-17 09:26:01,352 basehttp 41505 123145505820672 "HEAD /api/analysis/advisor/ HTTP/1.1" 401 0
+INFO 2025-09-17 09:26:02,541 instantiator 44308 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmplams0vf_
+INFO 2025-09-17 09:26:02,543 instantiator 44308 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmplams0vf_/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:29:55,449 basehttp 41505 123145505820672 "POST /api/auth/login/ HTTP/1.1" 200 789
+INFO 2025-09-17 09:30:07,365 basehttp 41505 123145505820672 "GET /api/chat_sessions/ HTTP/1.1" 200 7839
+INFO 2025-09-17 09:31:07,723 autoreload 41505 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-17 09:31:07,731 autoreload 44308 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/views.py changed, reloading.
+INFO 2025-09-17 09:31:10,917 autoreload 61130 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:31:10,925 autoreload 61129 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:31:24,143 instantiator 61130 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp179a4exu
+INFO 2025-09-17 09:31:24,144 instantiator 61129 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp8hyc3ay9
+INFO 2025-09-17 09:31:24,145 instantiator 61130 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp179a4exu/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:31:24,145 instantiator 61129 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp8hyc3ay9/_remote_module_non_scriptable.py
+WARNING 2025-09-17 09:31:35,256 model_manager 61129 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
+WARNING 2025-09-17 09:31:35,593 model_manager 61130 140704384058176 ML model libraries not available: cannot import name 'cached_download' from 'huggingface_hub' (/Users/vt_dev/stock_bot/Stock_data/Django_Backend/.venv/lib/python3.9/site-packages/huggingface_hub/__init__.py)
