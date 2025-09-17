@@ -1705,3 +1705,11 @@ INFO 2025-09-17 11:09:43,798 autoreload 25394 140704384058176 /Users/vt_dev/stoc
 INFO 2025-09-17 11:09:48,403 autoreload 72922 140704384058176 Watching for file changes with StatReloader
 INFO 2025-09-17 11:11:38,027 autoreload 72922 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/structured_response_generator.py changed, reloading.
 INFO 2025-09-17 11:11:40,942 autoreload 79213 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 11:15:26,586 autoreload 79213 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/structured_response_generator.py changed, reloading.
+INFO 2025-09-17 11:15:29,744 autoreload 92199 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 11:16:28,775 autoreload 92199 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/structured_response_generator.py changed, reloading.
+INFO 2025-09-17 11:16:31,784 autoreload 95691 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 11:17:00,900 autoreload 95691 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/structured_response_generator.py changed, reloading.
+INFO 2025-09-17 11:17:03,961 autoreload 97470 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 11:18:01,095 autoreload 97470 140704384058176 /Users/vt_dev/stock_bot/Stock_data/Django_Backend/analysis/structured_response_generator.py changed, reloading.
+INFO 2025-09-17 11:18:03,050 autoreload 1059 140704384058176 Watching for file changes with StatReloader
