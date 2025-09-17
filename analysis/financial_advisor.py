@@ -726,36 +726,55 @@ class FinancialAdvisor:
     
     async def _answer_with_structured_format(self, symbol: str, timeframe_days: int, user_multiple: Optional[float] = None) -> Dict[str, Any]:
         """
-        Answer with the new structured format including Discord/Telegram sentiment
+        Answer with the new structured format including Discord/Telegram sentiment and real ML models
         """
         try:
             logger.info(f"Generating structured prediction for {symbol}, {timeframe_days} days, {user_multiple}x")
             
-            # Get current price (replace with real API)
-            current_price = 2847.32 if symbol == 'ETH' else 45000.0  # Mock prices
-            
-            # Mock prediction data (replace with real ML models)
+            # Use the enhanced signal stack for real predictions
             horizon_hours = timeframe_days * 24
             
-            # Generate mock predictions based on timeframe
+            # Call the enhanced signal stack with real ML models
+            prediction_result = await self.enhanced_signal_stack.generate_comprehensive_prediction(
+                symbol=symbol,
+                timeframe_days=timeframe_days,
+                user_multiple=user_multiple,
+                question_type='what_multiplier'
+            )
+            
+            # Check if enhanced prediction was successful
+            if prediction_result.get('success', False):
+                logger.info(f"Enhanced signal stack prediction successful for {symbol}")
+                
+                # Extract the response from the enhanced prediction
+                response_data = prediction_result.get('data', {})
+                full_response = response_data.get('responses', {}).get('full', '')
+                
+                if full_response:
+                    return {
+                        'success': True,
+                        'answer': full_response,
+                        'question_type': 'what_multiplier',
+                        'confidence': 'high',
+                        'data': response_data,
+                        'source': 'enhanced_signal_stack'
+                    }
+            
+            # If enhanced prediction failed, use fallback with real analysis
+            logger.warning(f"Enhanced prediction failed for {symbol}, using fallback analysis")
+            
+            # Get real analysis data
+            analysis_data = await self.analysis_service.get_potential_analysis(symbol, timeframe_days)
+            if analysis_data and 'error' not in analysis_data:
+                return await self._answer_what_multiplier_fallback(symbol, timeframe_days, analysis_data)
+            
+            # Final fallback with mock predictions
             if timeframe_days <= 3:
-                # Short-term: smaller moves
-                p10_logret = -0.05
-                p50_logret = 0.008  
-                p90_logret = 0.08
-                prediction_up_pct = 58.0
+                p10_logret, p50_logret, p90_logret, prediction_up_pct = -0.05, 0.008, 0.08, 58.0
             elif timeframe_days <= 7:
-                # Medium-term: moderate moves
-                p10_logret = -0.08
-                p50_logret = 0.014
-                p90_logret = 0.12
-                prediction_up_pct = 63.4
+                p10_logret, p50_logret, p90_logret, prediction_up_pct = -0.08, 0.014, 0.12, 63.4
             else:
-                # Long-term: larger potential moves
-                p10_logret = -0.15
-                p50_logret = 0.025
-                p90_logret = 0.20
-                prediction_up_pct = 67.0
+                p10_logret, p50_logret, p90_logret, prediction_up_pct = -0.15, 0.025, 0.20, 67.0
             
             prediction_data = {
                 'asset': symbol,
