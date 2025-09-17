@@ -1578,3 +1578,24 @@ INFO 2025-09-16 12:49:56,520 basehttp 6095 123145545576448 "GET /api/chat_sessio
 INFO 2025-09-16 12:50:17,302 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
 INFO 2025-09-16 12:50:23,272 basehttp 6095 123145595944960 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
 INFO 2025-09-16 12:50:29,219 basehttp 6095 123145545576448 "GET /api/chat_sessions/ HTTP/1.1" 200 4145
+INFO 2025-09-17 09:02:19,757 autoreload 86001 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:02:43,198 autoreload 87055 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:03:33,433 autoreload 89117 140704384058176 Watching for file changes with StatReloader
+INFO 2025-09-17 09:07:51,684 instantiator 89572 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp07y49zr8
+INFO 2025-09-17 09:07:51,685 instantiator 87055 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpks_s2fbj
+INFO 2025-09-17 09:07:51,684 instantiator 89117 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpuunhxefk
+INFO 2025-09-17 09:07:51,685 instantiator 86001 140704384058176 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpd8rlu2vx
+INFO 2025-09-17 09:07:51,686 instantiator 89117 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpuunhxefk/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:07:51,686 instantiator 86001 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpd8rlu2vx/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:07:51,686 instantiator 89572 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp07y49zr8/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:07:51,686 instantiator 87055 140704384058176 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmpks_s2fbj/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:08:16,380 autoreload 1183 140704384058176 Watching for file changes with StatReloader
+WARNING 2025-09-17 09:08:26,323 log 87055 123145343053824 Method Not Allowed: /api/auth/login/
+WARNING 2025-09-17 09:08:26,325 basehttp 87055 123145343053824 "HEAD /api/auth/login/ HTTP/1.1" 405 0
+WARNING 2025-09-17 09:08:34,377 log 87055 123145343053824 Bad Request: /api/auth/login/
+WARNING 2025-09-17 09:08:34,378 basehttp 87055 123145343053824 "POST /api/auth/login/ HTTP/1.1" 400 37
+INFO 2025-09-17 09:08:38,540 instantiator 1183 123145535672320 Created a temporary directory at /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp3jbnujho
+INFO 2025-09-17 09:08:38,542 instantiator 1183 123145535672320 Writing /var/folders/gx/3prn8c5j2sn84qvn6x5dj05r0000gn/T/tmp3jbnujho/_remote_module_non_scriptable.py
+INFO 2025-09-17 09:09:23,627 basehttp 87055 123145343053824 "POST /api/auth/login/ HTTP/1.1" 200 802
+WARNING 2025-09-17 09:09:56,329 advanced_ml_stack 87055 123145343053824 NGBoost not available
+INFO 2025-09-17 09:14:42,983 autoreload 17183 140704384058176 Watching for file changes with StatReloader
