@@ -4,7 +4,7 @@ URLs for accounts app
 
 from django.urls import path
 from rest_framework_simplejwt.views import TokenRefreshView
-from . import views
+from . import views, test_views
 
 urlpatterns = [
     # Authentication
@@ -21,4 +21,8 @@ urlpatterns = [
     # Payment methods
     path('payment-methods/', views.PaymentMethodListCreateView.as_view(), name='payment-methods'),
     path('payment-methods/<int:pk>/', views.PaymentMethodDetailView.as_view(), name='payment-method-detail'),
+    
+    # Debug endpoints (remove in production)
+    path('debug-login/', test_views.debug_login_test, name='debug-login'),
+    path('create-test-user/', test_views.create_test_user, name='create-test-user'),
 ]

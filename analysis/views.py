@@ -875,6 +875,63 @@ def signals_latest(request):
         }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
 
 
+@api_view(['POST'])
+@permission_classes([permissions.IsAuthenticated])
+def analyze_unknown_market_data(request):
+    """
+    Enhanced analysis for UNKNOWN market data using ML models and LLaMA.cpp
+    POST /api/analysis/analyze-unknown/
+    Body: {"symbol": "BTC", "market_data": {"market_regime": "UNKNOWN", "volatility": "UNKNOWN", "trend": "UNKNOWN"}}
+    """
+    try:
+        symbol = request.data.get('symbol', '').upper()
+        market_data = request.data.get('market_data', {})
+        
+        if not symbol:
+            return Response({
+                'success': False,
+                'error': 'Symbol is required'
+            }, status=status.HTTP_400_BAD_REQUEST)
+        
+        # Import enhanced analysis service
+        from .enhanced_analysis_service import EnhancedAnalysisService
+        
+        # Initialize enhanced analysis service
+        enhanced_service = EnhancedAnalysisService()
+        
+        # Run async analysis
+        loop = asyncio.new_event_loop()
+        asyncio.set_event_loop(loop)
+        try:
+            result = loop.run_until_complete(
+                enhanced_service.analyze_unknown_market_data(symbol, market_data)
+            )
+        finally:
+            loop.close()
+        
+        if result.get('success'):
+            return Response({
+                'success': True,
+                'data': result['data'],
+                'method': result.get('method', 'enhanced_analysis'),
+                'llama_enhanced': result.get('llama_analysis', False)
+            }, status=status.HTTP_200_OK)
+        else:
+            return Response({
+                'success': False,
+                'error': result.get('error', 'Analysis failed'),
+                'data': result.get('data', {})
+            }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+        
+    except Exception as e:
+        logger.error(f"Error in unknown market data analysis: {e}")
+        return Response({
+            'success': False,
+            'error': str(e),
+            'message': 'Failed to analyze unknown market data'
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
+
+
 @api_view(['GET'])
 @permission_classes([permissions.IsAuthenticated])
 def health_check(request):

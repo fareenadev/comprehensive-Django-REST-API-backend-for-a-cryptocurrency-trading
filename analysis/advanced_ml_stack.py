@@ -351,7 +351,8 @@ class EnhancedSignalStack:
         self.cache_duration = timedelta(hours=6)
     
     async def generate_comprehensive_prediction(self, symbol: str, timeframe_days: int, 
-                                             question_type: str = 'what_multiplier') -> Dict[str, Any]:
+                                             question_type: str = 'what_multiplier',
+                                             user_multiple: Optional[float] = None) -> Dict[str, Any]:
         """
         Generate comprehensive prediction using complete signal stack
         """
